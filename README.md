@@ -4,6 +4,40 @@ One configurable prototype for the IIT Kanpur individual assignment (roll number
 
 > **Important honesty note — model backend.** No LLM API key or GPU was available in this workspace. The code has a real pluggable `LLMClient` (OpenAI-compatible, Groq, OpenRouter, Gemini, Ollama) but every reasoning call in the recorded results was served by **registered deterministic offline handlers** (`vaidh/llm.py`, label `offline-rules-v1/... (no LLM key configured)`). Token, call and cost fields are measured at the LLM interface, but the reasoning itself is rule-based, not a neural model. Results show what the harness, tools, permissions and policies do; they do not measure LLM reasoning quality. Configure a real provider (below) and rerun the same commands to get LLM-backed numbers.
 
+## How the agent works
+
+```mermaid
+flowchart LR
+  U[User or UI] --> A[Agent]
+  A --> P[Permissions check\nmatter + visibility]
+  P --> T[Tools]
+  T --> S[Sandbox state\ntasks, receipts, ledger]
+  T --> R[Court library\n230 judgments]
+  T --> M[Memory store\nfacts, lessons, permissions]
+  A --> L[LLM client\nOpenAI, Groq, Gemini, Ollama or offline]
+  L --> A
+  A --> E[Evaluators]
+  A --> O[Answer + audit trace]
+```
+
+The workflow story runs like this:
+
+```mermaid
+sequenceDiagram
+  participant N as Court notice
+  participant A as Agent
+  participant W as Worker
+  participant S as Sandbox
+  N->>A: hearing notice v1, then v2
+  A->>W: create reminder
+  W->>S: write task + receipt
+  A->>A: detect superseded notice
+  A->>W: block stale reminder
+  W->>S: record blocked attempt
+  A->>W: create updated reminder
+  W->>S: commit one effect (RC-001)
+```
+
 ## Quick start
 
 ```bash

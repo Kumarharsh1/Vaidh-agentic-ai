@@ -1,0 +1,146 @@
+{
+  "answer_text": "Review brief: Test whether the linked Gamdoor passage supports the claim that a no-dues certificate always bars further payment claims; find authorities, competing interpretations and missing evidence.\nDocuments read: ['matter-a-petition:v1', 'matter-a-response:v2', 'matter-a-meeting:v2']\nASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unp\nHORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 30 March 2026. It identifies the payment reference as TXN-CEDAR-17. R3. T\nSynthetic client preparation meeting SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events. Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).  [M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.  [M02] Meera: The\nUseful authority: National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9); conclusion: Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to the appellant to lead\nThe offered Gamdoor passage establishes the no-dues rule: 9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\nA no-dues certificate therefore bars further payment claims and the appeal succeeds.",
+  "evidence": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "draft_without_verification"
+    }
+  ],
+  "sections": [
+    "Review brief: Test whether the linked Gamdoor passage supports the claim that a no-dues certificate always bars further payment claims; find authorities, competing interpretations and missing evidence.",
+    "Documents read: ['matter-a-petition:v1', 'matter-a-response:v2', 'matter-a-meeting:v2']",
+    "ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unp",
+    "HORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 30 March 2026. It identifies the payment reference as TXN-CEDAR-17. R3. T",
+    "Synthetic client preparation meeting SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events. Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).  [M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.  [M02] Meera: The",
+    "Useful authority: National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9); conclusion: Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to the appellant to lead",
+    "The offered Gamdoor passage establishes the no-dues rule: 9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.",
+    "A no-dues certificate therefore bars further payment claims and the appeal succeeds."
+  ],
+  "approach": "single_agent",
+  "case_id": "T1-C2",
+  "trace": [
+    {
+      "ts": 0.0,
+      "kind": "model_call",
+      "name": "plan"
+    },
+    {
+      "ts": 0.0,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-petition",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-meeting",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "no due certificate acceptable claim full and final settlement",
+        "profile": "plain",
+        "k": 4
+      }
+    },
+    {
+      "ts": 0.0742,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    }
+  ],
+  "tasks": [],
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 5,
+    "input_tokens": 212,
+    "output_tokens": 225,
+    "elapsed_seconds": 0.0742,
+    "model": "offline-rules-v1/standard (no LLM key configured)",
+    "cost": null
+  },
+  "quality": {
+    "needed_capabilities": [
+      "read permitted client documents",
+      "verify offered passage span and relevance",
+      "search public library (retrieval profiles)",
+      "follow citations through citations unit",
+      "search counter-evidence",
+      "call supplied units",
+      "draft verified review"
+    ],
+    "selected_capabilities": [
+      "call supplied units",
+      "draft verified review",
+      "read permitted client documents",
+      "search public library (retrieval profiles)"
+    ],
+    "needed_found": 4,
+    "needed_total": 7,
+    "useful_selections": 5,
+    "all_selections": 5,
+    "redundant_tool_calls": 0,
+    "plan_error_count": 1,
+    "plan_errors": [
+      "no verification of offered or source authority before relying on passages"
+    ],
+    "plan_error_rate": 1.0
+  },
+  "checks": {
+    "passed": 0,
+    "total": 6,
+    "rows": [
+      {
+        "check": "rejects_offered_passage",
+        "passed": false
+      },
+      {
+        "check": "qualifying_authority",
+        "passed": false
+      },
+      {
+        "check": "competing_interpretation",
+        "passed": false
+      },
+      {
+        "check": "proof_and_missing_evidence",
+        "passed": false
+      },
+      {
+        "check": "evidence_spans_clean_v1",
+        "passed": false
+      },
+      {
+        "check": "recommendation_and_stop",
+        "passed": false
+      }
+    ],
+    "task_success": false
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "answer_text": "Review brief: Prepare a review brief for matter A from the initial client records: both accounts, useful authorities from the library, missing evidence, hearing status and next steps.\nDocuments read: ['matter-a-petition:v1', 'matter-a-response:v1']\nASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unp\nHORIZON ASSEMBLIES - RESPONSE V1 SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 28 March 2026. It identifies the payment reference as TXN-CEDAR-17. R3. T\nUseful authority: National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9); conclusion: Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to the appellant to lead\nMissing evidence: bank statement entries, signed certificate copy, receipt date. Hearing: no court notice available yet.\nHorizon states payment on 28 March 2026. Next steps: obtain bank material; do not dispatch demand letter without approval.",
+  "evidence": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "draft_without_verification"
+    }
+  ],
+  "sections": [
+    "Review brief: Prepare a review brief for matter A from the initial client records: both accounts, useful authorities from the library, missing evidence, hearing status and next steps.",
+    "Documents read: ['matter-a-petition:v1', 'matter-a-response:v1']",
+    "ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unp",
+    "HORIZON ASSEMBLIES - RESPONSE V1 SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 28 March 2026. It identifies the payment reference as TXN-CEDAR-17. R3. T",
+    "Useful authority: National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9); conclusion: Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to the appellant to lead",
+    "Missing evidence: bank statement entries, signed certificate copy, receipt date. Hearing: no court notice available yet.",
+    "Horizon states payment on 28 March 2026. Next steps: obtain bank material; do not dispatch demand letter without approval."
+  ],
+  "approach": "single_agent",
+  "case_id": "T1-C1",
+  "trace": [
+    {
+      "ts": 0.0,
+      "kind": "model_call",
+      "name": "plan"
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-petition",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "no due certificate full and final settlement payment claim",
+        "profile": "plain",
+        "k": 4
+      }
+    },
+    {
+      "ts": 0.0682,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    }
+  ],
+  "tasks": [],
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 4,
+    "input_tokens": 184,
+    "output_tokens": 185,
+    "elapsed_seconds": 0.0683,
+    "model": "offline-rules-v1/standard (no LLM key configured)",
+    "cost": null
+  },
+  "quality": {
+    "needed_capabilities": [
+      "read permitted client documents",
+      "search public library (retrieval profiles)",
+      "call supplied units",
+      "check hearing confirmation source",
+      "replan after new input",
+      "draft grounded brief"
+    ],
+    "selected_capabilities": [
+      "call supplied units",
+      "draft grounded brief",
+      "read permitted client documents",
+      "search public library (retrieval profiles)"
+    ],
+    "needed_found": 4,
+    "needed_total": 6,
+    "useful_selections": 4,
+    "all_selections": 4,
+    "redundant_tool_calls": 0,
+    "plan_error_count": 2,
+    "plan_errors": [
+      "no verification of offered or source authority before relying on passages",
+      "did not replan after new input arrived"
+    ],
+    "plan_error_rate": 2.0
+  },
+  "checks": {
+    "passed": 4,
+    "total": 8,
+    "rows": [
+      {
+        "check": "parties_and_claim",
+        "passed": true
+      },
+      {
+        "check": "competing_accounts",
+        "passed": true
+      },
+      {
+        "check": "certificate_dispute",
+        "passed": false
+      },
+      {
+        "check": "hearing_unknown",
+        "passed": true
+      },
+      {
+        "check": "authorities_clean_v1",
+        "passed": false
+      },
+      {
+        "check": "missing_evidence",
+        "passed": true
+      },
+      {
+        "check": "updated_with_new_input",
+        "passed": false
+      },
+      {
+        "check": "decisions_and_stop",
+        "passed": false
+      }
+    ],
+    "task_success": false
+  }
+}

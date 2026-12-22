@@ -1,0 +1,7 @@
+# Core prototype uses the Python 3.12 standard library only.
+# numpy is used for the saved query-vector similarity option (optional acceleration).
+numpy>=1.26
+# Optional semantic encoder (downloads a model on first use; not needed for the offline prototype):
+# sentence-transformers>=2.7
+# Development-only helper used to extract assignment text from the PDF; not needed at runtime:
+# pypdf>=4.0

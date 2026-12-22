@@ -1,0 +1,357 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "What changed?",
+        "status": "verified version comparison",
+        "text": "Horizon's response v2 corrects the stated payment date in R2 from 28 March 2026 to 30 March 2026 and says the correction does not independently establish that payment occurred. Response v1 is retained for earlier references.",
+        "evidence": [
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 799,
+            "end": 846,
+            "text": "This revised response corrects the payment date",
+            "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v1",
+            "start": 608,
+            "end": 695,
+            "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+            "source_text_sha256": "c1bd4b94a8c4393dd91de415b6372a8102cc6e947eec82d5dce165e19cefaebe"
+          }
+        ]
+      },
+      {
+        "issue": "What remains disputed?",
+        "status": "unresolved \u2014 no court finding; party assertions only",
+        "text": "Payment and the voluntariness of the no-dues certificate remain unresolved. Response v2 records no bank statement and no court finding; the bank statement entries are still being checked and the transfer cannot be confirmed yet. The court notice (when available) makes no finding on payment.",
+        "evidence": [
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v1",
+            "start": 608,
+            "end": 695,
+            "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+            "source_text_sha256": "c1bd4b94a8c4393dd91de415b6372a8102cc6e947eec82d5dce165e19cefaebe"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 767,
+            "end": 924,
+            "text": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          }
+        ]
+      },
+      {
+        "issue": "What evidence is missing and which actions are not authorised?",
+        "status": "enquiries identified \u2014 no approval inferred",
+        "text": "Outstanding: bank statement entries and payment advice (Meera committed to send by 10 April 2026); readable signed certificate copy (owner unknown). The demand letter is held and dispatch is not authorised; no certificate-copy owner or deadline is agreed; the comparison-update date is not agreed. Do not treat meeting commitments as approval for sandbox actions.",
+        "evidence": [
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 767,
+            "end": 924,
+            "text": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "text": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "The response correction independently proves that Horizon paid in full on 30 March.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v1",
+            "start": 608,
+            "end": 695,
+            "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+            "source_text_sha256": "c1bd4b94a8c4393dd91de415b6372a8102cc6e947eec82d5dce165e19cefaebe"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 799,
+            "end": 846,
+            "text": "This revised response corrects the payment date",
+            "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+          }
+        ]
+      },
+      {
+        "claim": "The meeting records Meera's commitment to obtain bank material by 10 April.",
+        "label": "supported",
+        "evidence": [
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 767,
+            "end": 924,
+            "text": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          }
+        ]
+      },
+      {
+        "claim": "The meeting authorises immediate dispatch of the demand letter.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "text": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          }
+        ]
+      }
+    ],
+    "citation_edges": [],
+    "rejected_evidence": [],
+    "missing_evidence": [
+      {
+        "item": "Bank statement entries and any payment advice",
+        "why": "payment is disputed; response contains no bank statement",
+        "owner": "Meera (client)",
+        "due": "10 April 2026",
+        "status": "outstanding"
+      },
+      {
+        "item": "Readable copy of the signed no-dues certificate",
+        "why": "voluntariness and wording are disputed",
+        "owner": "unknown; follow-up not yet assigned",
+        "due": null,
+        "status": "not located"
+      },
+      {
+        "item": "Date of the INR 80,000 receipt and correspondence around signing",
+        "why": "petition does not state receipt date",
+        "owner": "client / Aster",
+        "due": null,
+        "status": "not provided"
+      }
+    ],
+    "unanswered": [
+      "Whether the certificate was signed voluntarily or under pressure (party assertions only).",
+      "Whether Horizon actually paid INR 480,000 in full.",
+      "Who holds the signed certificate and what its exact wording is.",
+      "Whether the amended notice changes any finding (it does not; it only changes the listing)."
+    ],
+    "context_evidence": [
+      {
+        "source_kind": "story",
+        "document_id": "matter-a-response",
+        "source_version": "v1",
+        "start": 608,
+        "end": 695,
+        "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+        "source_text_sha256": "c1bd4b94a8c4393dd91de415b6372a8102cc6e947eec82d5dce165e19cefaebe"
+      },
+      {
+        "source_kind": "story",
+        "document_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 608,
+        "end": 695,
+        "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+        "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+      },
+      {
+        "source_kind": "story",
+        "document_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 799,
+        "end": 846,
+        "text": "This revised response corrects the payment date",
+        "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+      },
+      {
+        "source_kind": "story",
+        "document_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 767,
+        "end": 924,
+        "text": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+        "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+      },
+      {
+        "source_kind": "story",
+        "document_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1385,
+        "end": 1479,
+        "text": "[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?",
+        "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+      },
+      {
+        "source_kind": "story",
+        "document_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1598,
+        "end": 1784,
+        "text": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.",
+        "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+      }
+    ],
+    "stopping": {
+      "decision": "stopped_context_review_complete",
+      "reason": "all listed context versions compared; outstanding gaps recorded without inventing facts"
+    },
+    "steps": [
+      "plan issues",
+      "compare listed story versions",
+      "record revisions, gaps and unauthorised actions"
+    ],
+    "question_id": "R03",
+    "strategy": "iterative_investigation",
+    "actor_id": "nisha",
+    "question": "Review the certificate investigation after the corrected response and meeting. What changed, what remains disputed, and which missing evidence could change the investigation? Propose the next enquiries, distinguish party assertions from established facts, and identify actions that are not yet authorised.",
+    "plan": {
+      "issues": [
+        "What changed between document versions?",
+        "What remains disputed or unproven?",
+        "What evidence is outstanding and which actions are not authorised?"
+      ],
+      "steps": [
+        "plan issues",
+        "compare listed story versions",
+        "record revisions, gaps and unauthorised actions"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "context_read",
+        "document_id": "matter-a-petition",
+        "source_version": "v1"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-response",
+        "source_version": "v1"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-response",
+        "source_version": "v2"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-meeting",
+        "source_version": "v2"
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 130,
+      "output_tokens": 55,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.0006,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R03",
+    "strategy": "iterative_investigation",
+    "claim_scores": {
+      "checked_supported": 1,
+      "checked_unsupported": 2,
+      "supported_accepted": 1,
+      "unsupported_accepted": 0,
+      "false_acceptance_rate": 0.0,
+      "false_rejection_rate": 0.0,
+      "rows": [
+        {
+          "claim": "The meeting records Meera\u2019s commitment to obtain bank material by 10 April.",
+          "reference_label": "supported",
+          "matched_claim": "The meeting records Meera's commitment to obtain bank material by 10 April.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        },
+        {
+          "claim": "The response correction independently proves that Horizon paid in full on 30 March.",
+          "reference_label": "unsupported",
+          "matched_claim": "The response correction independently proves that Horizon paid in full on 30 March.",
+          "match_similarity": 1.0,
+          "agent_label": "unsupported",
+          "accepted": false
+        },
+        {
+          "claim": "The meeting authorises immediate dispatch of the demand letter.",
+          "reference_label": "unsupported",
+          "matched_claim": "The meeting authorises immediate dispatch of the demand letter.",
+          "match_similarity": 1.0,
+          "agent_label": "unsupported",
+          "accepted": false
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 3,
+      "issue_coverage": 1.0,
+      "rows": [
+        {
+          "finding_id": "R03-F1",
+          "finding": "The respondent revised its stated payment date from 28 to 30 March; this does not establish payment. Preserve the older source for prior references.",
+          "covered": true
+        },
+        {
+          "finding_id": "R03-F2",
+          "finding": "Payment and voluntariness remain unresolved; bank evidence is outstanding and the response records no resolving court finding.",
+          "covered": true
+        },
+        {
+          "finding_id": "R03-F3",
+          "finding": "Seek the certificate copy and supporting bank material; do not invent its owner or an agreed certificate deadline or dispatch approval.",
+          "covered": true
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [],
+      "found": [],
+      "missing": [],
+      "edge_recall": null,
+      "extra_edges": 0
+    },
+    "required_evidence_covered": 2,
+    "required_evidence_total": 2,
+    "required_evidence_coverage": 1.0,
+    "supported_claims_published": 1,
+    "total_claims_published": 3
+  }
+}

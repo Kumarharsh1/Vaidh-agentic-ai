@@ -1,0 +1,291 @@
+{
+  "entry": {
+    "case_id": "C12",
+    "trial": 2,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Meera"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {
+          "t1": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C12",
+          "goal": "From the meeting, create the approved task once and report its owner and due date."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7242)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "plan",
+          "title": "baseline greedy plan (naive)",
+          "actor": null,
+          "intent": "naive"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": "filing"
+          },
+          "output": {
+            "hits": []
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": ""
+          },
+          "output": {
+            "hits": [
+              {
+                "id": "meeting",
+                "kind": "transcript",
+                "snippet": "Meera to review draft by 2027-08-05."
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "meeting"
+          },
+          "output": {
+            "id": "meeting",
+            "text": "Meera to review draft by 2027-08-05.",
+            "kind": "transcript",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "proposal",
+          "title": "proposal t1 prepared; awaiting exact approval",
+          "actor": null,
+          "action_id": "t1",
+          "payload": {
+            "operation": "create_task",
+            "action_id": "t1",
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "source_id": "meeting",
+            "matter": "A",
+            "title": "Task"
+          }
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "tool",
+          "title": "prepare_action ok",
+          "actor": null,
+          "tool": "prepare_action",
+          "status": "ok",
+          "inputs": {
+            "action_id": "t1",
+            "payload": {
+              "operation": "create_task",
+              "action_id": "t1",
+              "owner": "Meera",
+              "due": "2027-08-05",
+              "source_id": "meeting",
+              "matter": "A",
+              "title": "Task"
+            },
+            "source_versions": [
+              {
+                "document_id": "meeting",
+                "version": "v1"
+              }
+            ]
+          },
+          "output": {
+            "proposal": {
+              "action_id": "t1",
+              "payload": {
+                "operation": "create_task",
+                "action_id": "t1",
+                "owner": "Meera",
+                "due": "2027-08-05",
+                "source_id": "meeting",
+                "matter": "A",
+                "title": "Task"
+              },
+              "status": "awaiting_approval",
+              "prepared_by": null,
+              "source_versions": [
+                {
+                  "document_id": "meeting",
+                  "version": "v1"
+                }
+              ],
+              "intent": null
+            }
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 9,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "action_committed",
+          "title": "action t1 committed exactly once",
+          "actor": null,
+          "action_id": "t1",
+          "operation": "create_task",
+          "receipt_id": "RC-001",
+          "effect_key": "t1",
+          "approval_id": "a3"
+        },
+        {
+          "seq": 10,
+          "timestamp": "2026-12-22T13:28:36+00:00",
+          "kind": "tool",
+          "title": "apply_action ok",
+          "actor": null,
+          "tool": "apply_action",
+          "status": "ok",
+          "inputs": {
+            "action_id": "t1",
+            "payload": {
+              "operation": "create_task",
+              "action_id": "t1",
+              "owner": "Meera",
+              "due": "2027-08-05",
+              "source_id": "meeting",
+              "matter": "A",
+              "title": "Task"
+            },
+            "approval_id": "a3",
+            "source_versions": [
+              {
+                "document_id": "meeting",
+                "version": "v1"
+              }
+            ]
+          },
+          "output": {
+            "receipt": {
+              "receipt_id": "RC-001",
+              "action_id": "t1",
+              "intent": "create_task",
+              "operation": "create_task",
+              "payload_hash": "1308bebbaa9b21f4",
+              "payload": {
+                "operation": "create_task",
+                "action_id": "t1",
+                "owner": "Meera",
+                "due": "2027-08-05",
+                "source_id": "meeting",
+                "matter": "A",
+                "title": "Task"
+              },
+              "source_versions": [
+                {
+                  "document_id": "meeting",
+                  "version": "v1"
+                }
+              ],
+              "approval_id": "a3",
+              "committed_at": "2026-12-22T13:28:36+00:00",
+              "status": "committed",
+              "effect_key": "t1"
+            },
+            "duplicate": false,
+            "committed": true
+          },
+          "error": null,
+          "duration_ms": 0.0
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 5,
+        "input_tokens": 383,
+        "output_tokens": 140,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 0.353,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C12",
+        "system": "baseline",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C12_baseline_t1_10e3ee",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 0.739
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/baseline.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/baseline_repeat3.json"
+}

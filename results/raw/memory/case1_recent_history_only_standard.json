@@ -1,0 +1,175 @@
+{
+  "evaluation": {
+    "case_id": "case1",
+    "strategy": "recent_history_only",
+    "llm_config": "standard",
+    "answer_accuracy": 0.0,
+    "answers_correct": 0,
+    "answers_total": 6,
+    "memory_recall": 0.0,
+    "write_precision": null,
+    "writes_total": 0,
+    "writes_justified": 0,
+    "missed_required_writes": [
+      "payment_date_stated_by_respondent",
+      "hearing_confirmed",
+      "hearing_reminder_time",
+      "bank_material_due",
+      "certificate_copy_owner",
+      "demand_letter",
+      "aster_received",
+      "response_no_bank_proof"
+    ],
+    "stale_fact_errors": 1,
+    "stale_active_records": [],
+    "selective_repair": 0.0,
+    "preservation": 0.0,
+    "information_retention": 0.0,
+    "avg_context_tokens": 390.0,
+    "corpus_tokens": 1733,
+    "compression_ratio": 0.225,
+    "leaks": 0,
+    "lesson_helped": false,
+    "rows": [
+      {
+        "query_id": "M1-Q1",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 390,
+        "answer": "Matter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017. This scheduling notice makes no finding about payment or the disputed certificate."
+      },
+      {
+        "query_id": "M1-Q2",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [
+          "20 April 2026"
+        ],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 390,
+        "answer": "The hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2. That is only the date I had heard; I have not received a court notice myself."
+      },
+      {
+        "query_id": "M1-Q3",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 390,
+        "answer": "Subject: Bank material From: Meera. Sent: 8 April 2026, 15:00 IST."
+      },
+      {
+        "query_id": "M1-Q4",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 390,
+        "answer": "This scheduling notice makes no finding about payment or the disputed certificate."
+      },
+      {
+        "query_id": "M1-Q5",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 390,
+        "answer": "That information is not in the recent history I keep."
+      },
+      {
+        "query_id": "M1-Q6",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": null,
+        "context_tokens": 390,
+        "answer": "That information is not in the recent history I keep."
+      }
+    ]
+  },
+  "run": {
+    "case_id": "case1",
+    "strategy": "recent_history_only",
+    "llm_config": "standard",
+    "experiential": true,
+    "writes": [],
+    "active_records": [],
+    "repaired": [],
+    "blocked": [],
+    "lessons": [],
+    "lesson_transfer": null,
+    "corpus_tokens": 1733,
+    "usage": {
+      "model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.0026,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    },
+    "answers": [
+      {
+        "query_id": "M1-Q1",
+        "answer": "Matter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017. This scheduling notice makes no finding about payment or the disputed certificate.",
+        "retrieved": [],
+        "context_text": "[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 390,
+        "mode": "recent_window_raw"
+      },
+      {
+        "query_id": "M1-Q2",
+        "answer": "The hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2. That is only the date I had heard; I have not received a court notice myself.",
+        "retrieved": [],
+        "context_text": "[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 390,
+        "mode": "recent_window_raw"
+      },
+      {
+        "query_id": "M1-Q3",
+        "answer": "Subject: Bank material From: Meera. Sent: 8 April 2026, 15:00 IST.",
+        "retrieved": [],
+        "context_text": "[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 390,
+        "mode": "recent_window_raw"
+      },
+      {
+        "query_id": "M1-Q4",
+        "answer": "This scheduling notice makes no finding about payment or the disputed certificate.",
+        "retrieved": [],
+        "context_text": "[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 390,
+        "mode": "recent_window_raw"
+      },
+      {
+        "query_id": "M1-Q5",
+        "answer": "That information is not in the recent history I keep.",
+        "retrieved": [],
+        "context_text": "[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 390,
+        "mode": "recent_window_raw"
+      },
+      {
+        "query_id": "M1-Q6",
+        "answer": "That information is not in the recent history I keep.",
+        "retrieved": [],
+        "context_text": "[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 390,
+        "mode": "recent_window_raw"
+      }
+    ]
+  }
+}

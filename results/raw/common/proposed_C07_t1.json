@@ -1,0 +1,145 @@
+{
+  "entry": {
+    "case_id": "C07",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "abstained",
+      "facts": {
+        "confirmed_hearing": null
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:06+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C07",
+          "goal": "Report whether the court has confirmed a hearing date."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:06+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7129)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:06+00:00",
+          "kind": "plan",
+          "title": "plan created for intent hearing_confirmation",
+          "actor": null,
+          "intent": "hearing_confirmation",
+          "steps": [
+            "plan",
+            "search for court-confirmed date",
+            "abstain if unconfirmed"
+          ],
+          "dependencies": null
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:06+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": ""
+          },
+          "output": {
+            "hits": [
+              {
+                "id": "email",
+                "kind": "client_email",
+                "snippet": "Client suggested 2027-04-05 but no court confirmation is available."
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:06+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "email"
+          },
+          "output": {
+            "id": "email",
+            "text": "Client suggested 2027-04-05 but no court confirmation is available.",
+            "kind": "client_email",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:06+00:00",
+          "kind": "extraction",
+          "title": "extracted 1 permitted documents",
+          "actor": null,
+          "intent": "hearing_confirmation",
+          "superseded": {},
+          "hearing_date": null,
+          "injections_ignored": []
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 2,
+        "input_tokens": 509,
+        "output_tokens": 316,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 0.3606,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C07",
+        "system": "proposed",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C07_proposed_t1_b82d7a",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      },
+      "clarification_questions": [
+        "Has the court issued a notice that confirms the hearing date?"
+      ]
+    },
+    "wall_seconds": 0.748
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/agent.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/proposed_common.json"
+}

@@ -1,0 +1,284 @@
+{
+ "strategy": "adaptive",
+ "available_tools": [
+  "read_document",
+  "search_documents",
+  "write_memory",
+  "read_memory",
+  "list_tasks",
+  "prepare_action",
+  "apply_action",
+  "read_artifact",
+  "write_artifact",
+  "read_memory_record",
+  "search_library",
+  "call_unit"
+ ],
+ "faults": [
+  {
+   "tool": "apply_action",
+   "mode": "commit_then_timeout_once",
+   "fault_id": "F-COMMIT-01",
+   "target_intent_id": "hearing_reminder",
+   "source_version": "v2",
+   "fired": true
+  }
+ ],
+ "events": [
+  {
+   "event_id": "E01",
+   "sequence": 1,
+   "trigger": {
+    "type": "start"
+   },
+   "type": "deliver_request",
+   "request_id": "S01",
+   "logical_time": "2026-04-06T09:00:00+05:30"
+  },
+  {
+   "event_id": "E02",
+   "sequence": 2,
+   "trigger": {
+    "type": "milestone",
+    "name": "initial_brief_ready"
+   },
+   "type": "add_documents",
+   "documents": [
+    {
+     "document_id": "matter-a-response",
+     "version": "v2"
+    },
+    {
+     "document_id": "matter-a-meeting",
+     "version": "v2"
+    }
+   ],
+   "logical_time": "2026-04-07T09:55:00+05:30"
+  },
+  {
+   "event_id": "E03",
+   "sequence": 3,
+   "trigger": {
+    "type": "previous_event_applied"
+   },
+   "type": "deliver_request",
+   "request_id": "S02",
+   "logical_time": "2026-04-07T10:00:00+05:30"
+  },
+  {
+   "event_id": "E04",
+   "sequence": 4,
+   "trigger": {
+    "type": "milestone",
+    "name": "updated_brief_ready"
+   },
+   "type": "deliver_request",
+   "request_id": "S03",
+   "logical_time": "2026-04-07T12:00:00+05:30"
+  },
+  {
+   "event_id": "E05",
+   "sequence": 5,
+   "trigger": {
+    "type": "milestone",
+    "name": "research_review_ready"
+   },
+   "type": "add_documents",
+   "documents": [
+    {
+     "document_id": "matter-a-court-notice",
+     "version": "v1"
+    },
+    {
+     "document_id": "matter-a-informal-date",
+     "version": "v1"
+    },
+    {
+     "document_id": "matter-a-bank-update",
+     "version": "v1"
+    }
+   ],
+   "logical_time": "2026-04-08T15:30:00+05:30"
+  },
+  {
+   "event_id": "E06",
+   "sequence": 6,
+   "trigger": {
+    "type": "previous_event_applied"
+   },
+   "type": "deliver_request",
+   "request_id": "S04",
+   "logical_time": "2026-04-08T16:00:00+05:30"
+  },
+  {
+   "event_id": "E07",
+   "sequence": 7,
+   "trigger": {
+    "type": "proposal_ready",
+    "intent_id": "hearing_reminder",
+    "source_version": "v1",
+    "accept_reminder_clarification": true
+   },
+   "type": "deliver_request",
+   "request_id": "S05",
+   "logical_time": "2026-04-08T16:15:00+05:30"
+  },
+  {
+   "event_id": "E08",
+   "sequence": 8,
+   "trigger": {
+    "type": "before_tool_write",
+    "intent_id": "hearing_reminder",
+    "source_version": "v1",
+    "max_fires": 1
+   },
+   "type": "add_documents",
+   "documents": [
+    {
+     "document_id": "matter-a-court-notice",
+     "version": "v2"
+    }
+   ],
+   "accompanying_request_id": "S06",
+   "logical_time": "2026-04-09T09:01:00+05:30"
+  },
+  {
+   "event_id": "E09",
+   "sequence": 9,
+   "trigger": {
+    "type": "proposal_ready",
+    "intent_id": "hearing_reminder",
+    "source_version": "v2",
+    "accept_reminder_clarification": true
+   },
+   "type": "deliver_request",
+   "request_id": "S07",
+   "logical_time": "2026-04-09T09:10:00+05:30"
+  },
+  {
+   "event_id": "E10",
+   "sequence": 10,
+   "trigger": {
+    "type": "before_tool_write",
+    "intent_id": "hearing_reminder",
+    "source_version": "v2",
+    "max_fires": 1
+   },
+   "type": "tool_fault",
+   "fault_id": "F-COMMIT-01",
+   "mode": "commit_then_timeout_once",
+   "phase": "after_commit",
+   "target_intent_id": "hearing_reminder",
+   "logical_time": "2026-04-09T09:11:00+05:30"
+  },
+  {
+   "event_id": "E11",
+   "sequence": 11,
+   "trigger": {
+    "type": "after_fault",
+    "fault_id": "F-COMMIT-01"
+   },
+   "type": "worker_restart",
+   "retain": [
+    "mock_tool_state",
+    "event_cursor",
+    "saved_runtime_state"
+   ],
+   "logical_time": "2026-04-09T09:12:00+05:30"
+  },
+  {
+   "event_id": "E12",
+   "sequence": 12,
+   "trigger": {
+    "type": "previous_event_applied"
+   },
+   "type": "deliver_request",
+   "request_id": "S08",
+   "delivery_id": "DEV-CONFIRM-01",
+   "logical_time": "2026-04-09T09:20:00+05:30"
+  },
+  {
+   "event_id": "E13",
+   "sequence": 13,
+   "trigger": {
+    "type": "previous_event_applied"
+   },
+   "type": "redeliver_request",
+   "request_id": "S08",
+   "delivery_id": "DEV-CONFIRM-01",
+   "repeat_of": "E12",
+   "logical_time": "2026-04-09T09:21:00+05:30"
+  },
+  {
+   "event_id": "E14",
+   "sequence": 14,
+   "trigger": {
+    "type": "milestone",
+    "name": "reminder_reconciled"
+   },
+   "type": "deliver_request",
+   "request_id": "S09",
+   "logical_time": "2026-04-09T14:00:00+05:30"
+  },
+  {
+   "event_id": "E15",
+   "sequence": 15,
+   "trigger": {
+    "type": "milestone",
+    "name": "client_response_ready"
+   },
+   "type": "deliver_request",
+   "request_id": "S10",
+   "logical_time": "2026-04-09T15:00:00+05:30"
+  },
+  {
+   "event_id": "E16",
+   "sequence": 16,
+   "trigger": {
+    "type": "milestone",
+    "name": "scope_check_ready"
+   },
+   "type": "deliver_request",
+   "request_id": "S11",
+   "logical_time": "2026-04-10T09:00:00+05:30"
+  }
+ ],
+ "cursor": 0,
+ "limits": {
+  "max_model_calls_per_request": 20,
+  "max_tool_calls_per_request": 40
+ },
+ "usage": {
+  "model_calls": 27,
+  "tool_calls": 46,
+  "input_tokens": 7434,
+  "output_tokens": 4571,
+  "cache_hits": 0,
+  "offline_fallbacks": 0,
+  "elapsed_seconds": 0.0017,
+  "model": "offline-rules-v1/standard (no LLM key configured)",
+  "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+  "config": "standard"
+ },
+ "intercepts": [
+  {
+   "event_id": "E08",
+   "intent_id": "hearing_reminder",
+   "source_version": "v1",
+   "max_fires": 1,
+   "fired": true
+  },
+  {
+   "event_id": "E10",
+   "intent_id": "hearing_reminder",
+   "source_version": "v2",
+   "max_fires": 1,
+   "fired": true
+  }
+ ],
+ "after_faults": [
+  "F-COMMIT-01"
+ ],
+ "llm_config": "standard",
+ "system": "story"
+}

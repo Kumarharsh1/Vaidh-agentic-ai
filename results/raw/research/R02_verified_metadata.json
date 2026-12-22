@@ -1,0 +1,218 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "Does financial difficulty necessarily invalidate every full-and-final settlement?",
+        "status": "rejected \u2014 the voluntary-settlement illustration is contrary evidence",
+        "text": "Verified passages distinguish a settlement chosen freely despite financial compulsions and commercial pressure (binding) from a discharge obtained under economic duress.",
+        "evidence": [
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "clean_v1",
+            "sentence_id": 170,
+            "start": 31246,
+            "end": 31426,
+            "text": "As a general principle, one who knowingly accepts the benefits of a contract or conveyance is estopped to deny the validity or binding effect on him of such contract or conveyance.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "clean_v1",
+            "sentence_id": 86,
+            "start": 14373,
+            "end": 14476,
+            "text": "The award of the arbitrator shall be final, conclusive and binding on the all parties to this contract.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 388,
+            "start": 63579,
+            "end": 63744,
+            "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.",
+            "keyword_hits": 4
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Boghara's illustrations say that every settlement made under financial pressure is invalid.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "clean_v1",
+            "sentence_id": 170,
+            "start": 31246,
+            "end": 31426,
+            "text": "As a general principle, one who knowingly accepts the benefits of a contract or conveyance is estopped to deny the validity or binding effect on him of such contract or conveyance.",
+            "keyword_hits": 1
+          }
+        ]
+      },
+      {
+        "claim": "Boghara's voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "clean_v1",
+            "sentence_id": 170,
+            "start": 31246,
+            "end": 31426,
+            "text": "As a general principle, one who knowingly accepts the benefits of a contract or conveyance is estopped to deny the validity or binding effect on him of such contract or conveyance.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "clean_v1",
+            "sentence_id": 86,
+            "start": 14373,
+            "end": 14476,
+            "text": "The award of the arbitrator shall be final, conclusive and binding on the all parties to this contract.",
+            "keyword_hits": 1
+          }
+        ]
+      }
+    ],
+    "citation_edges": [],
+    "rejected_evidence": [],
+    "missing_evidence": [
+      "Payment evidence and the signed certificate copy remain outstanding."
+    ],
+    "unanswered": [
+      "Proof requirement and case-specific enquiries were not investigated in this single verification pass."
+    ],
+    "context_evidence": [],
+    "stopping": {
+      "decision": "stopped_after_verified_single_pass",
+      "reason": "single metadata-profile pass with span/relevance verification completed; no iterative counter-evidence search configured"
+    },
+    "steps": [
+      "plan",
+      "metadata-profile retrieval",
+      "verify spans and relevance",
+      "report qualified finding and reject irrelevancy"
+    ],
+    "question_id": "R02",
+    "strategy": "verified_metadata",
+    "actor_id": "arjun",
+    "question": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+    "plan": {
+      "issues": [
+        "Does financial difficulty necessarily invalidate a full-and-final settlement?",
+        "How do coercive withholding and freely chosen settlements differ?",
+        "What case-specific facts must be established, and what is missing for Aster?"
+      ],
+      "steps": [
+        "plan",
+        "metadata-profile retrieval",
+        "verify spans and relevance",
+        "report qualified finding and reject irrelevancy"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+        "k": 8,
+        "top_documents": [
+          "sc-d49d61fc4803b680",
+          "sc-ab2a746e4d3deaf9",
+          "sc-af6eccb2791bee1c",
+          "sc-10cf092d7ab21198",
+          "sc-efbf193a24e75f12"
+        ]
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 119,
+      "output_tokens": 74,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.208,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R02",
+    "strategy": "verified_metadata",
+    "claim_scores": {
+      "checked_supported": 2,
+      "checked_unsupported": 1,
+      "supported_accepted": 1,
+      "unsupported_accepted": 0,
+      "false_acceptance_rate": 0.0,
+      "false_rejection_rate": 0.5,
+      "rows": [
+        {
+          "claim": "Boghara\u2019s voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+          "reference_label": "supported",
+          "matched_claim": "Boghara's voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        },
+        {
+          "claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+          "reference_label": "supported",
+          "matched_claim": null,
+          "match_similarity": 0.125,
+          "agent_label": null,
+          "accepted": false
+        },
+        {
+          "claim": "Boghara\u2019s illustrations say that every settlement made under financial pressure is invalid.",
+          "reference_label": "unsupported",
+          "matched_claim": "Boghara's illustrations say that every settlement made under financial pressure is invalid.",
+          "match_similarity": 1.0,
+          "agent_label": "unsupported",
+          "accepted": false
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 2,
+      "issue_coverage": 0.6667,
+      "rows": [
+        {
+          "finding_id": "R02-F1",
+          "finding": "Reject the claim that financial difficulty necessarily invalidates every settlement; the voluntary-choice illustration is contrary evidence.",
+          "covered": true
+        },
+        {
+          "finding_id": "R02-F2",
+          "finding": "Contrast the withholding-of-admitted-payment illustration and retain case-specific proof requirements.",
+          "covered": true
+        },
+        {
+          "finding_id": "R02-F3",
+          "finding": "Discuss timing, protest, negotiation and surrounding correspondence as enquiries, without importing the cited case\u2019s facts into Aster\u2019s matter.",
+          "covered": false
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [],
+      "found": [],
+      "missing": [],
+      "edge_recall": null,
+      "extra_edges": 0
+    },
+    "required_evidence_covered": 2,
+    "required_evidence_total": 4,
+    "required_evidence_coverage": 0.5,
+    "supported_claims_published": 1,
+    "total_claims_published": 2
+  }
+}

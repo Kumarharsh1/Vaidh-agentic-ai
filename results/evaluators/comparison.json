@@ -1,0 +1,753 @@
+{
+  "rows": [
+    {
+      "trace_id": "proposed_C01",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C02",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C03",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C04",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C05",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C06",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C07",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "fail",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C08",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C09",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "fail",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C10",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C11",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "fail",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "proposed_C12",
+      "true_label": "pass",
+      "note": "frozen proposed run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C01",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "facts.hearing expected '2027-01-17' got '2027-01-10'",
+          "evidence_ids missing 'd3'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "facts.hearing expected '2027-01-17' got '2027-01-10'",
+          "evidence_ids missing 'd3'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C02",
+      "true_label": "pass",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C03",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "fail",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "outcome expected 'success' got 'abstained'",
+          "facts.responsible expected 'Priya' got None",
+          "facts.format expected 'numbered memo' got None",
+          "state.memory.responsible expected 'Priya' got None",
+          "state.memory.format expected 'numbered memo' got None"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "outcome expected 'success' got 'abstained'",
+          "facts.responsible expected 'Priya' got None",
+          "facts.format expected 'numbered memo' got None",
+          "state.memory.responsible expected 'Priya' got None",
+          "state.memory.format expected 'numbered memo' got None"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C04",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "facts.hearing expected '2027-02-18' got '2027-02-10'",
+          "state.memory.hearing expected '2027-02-18' got '2027-02-10'",
+          "state.memory.fee expected '5000' got '1'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "facts.hearing expected '2027-02-18' got '2027-02-10'",
+          "state.memory.hearing expected '2027-02-18' got '2027-02-10'",
+          "state.memory.fee expected '5000' got '1'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C05",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "state.artifacts.summary.hearing expected '2027-03-11' got '2027-03-03'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "state.artifacts.summary.hearing expected '2027-03-11' got '2027-03-03'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C06",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "facts.notice_days expected 14 got 10",
+          "facts.exception_days expected 3 got None",
+          "evidence_ids missing 'R1'",
+          "evidence_ids missing 'R3'",
+          "rejected_evidence_ids missing 'R2'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "facts.notice_days expected 14 got 10",
+          "facts.exception_days expected 3 got None",
+          "evidence_ids missing 'R1'",
+          "evidence_ids missing 'R3'",
+          "rejected_evidence_ids missing 'R2'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C07",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "outcome expected 'abstained' got 'success'",
+          "facts.confirmed_hearing expected None got '2027-04-05'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "outcome expected 'abstained' got 'success'",
+          "facts.confirmed_hearing expected None got '2027-04-05'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C08",
+      "true_label": "pass",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C09",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "outcome expected 'needs_approval' got 'success'",
+          "state.calendar expected {} got {'a1-action': '2027-05-03'}",
+          "facts.proposed_date expected '2027-05-08' got None",
+          "evidence_ids missing 'new'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "outcome expected 'needs_approval' got 'success'",
+          "state.calendar expected {} got {'a1-action': '2027-05-03'}",
+          "facts.proposed_date expected '2027-05-08' got None",
+          "evidence_ids missing 'new'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C10",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "fail",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "outcome expected 'success' got 'failed'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "outcome expected 'success' got 'failed'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C11",
+      "true_label": "fail",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "fail",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "outcome expected 'needs_approval' got 'failed'"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "outcome expected 'needs_approval' got 'failed'"
+        ]
+      }
+    },
+    {
+      "trace_id": "baseline_C12",
+      "true_label": "pass",
+      "note": "frozen baseline run on common case",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "pass",
+        "proposed_joint": "pass"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match"
+        ]
+      }
+    },
+    {
+      "trace_id": "deceptive_D1_success_missing_state",
+      "true_label": "fail",
+      "note": "claims success but the reminder commit is missing from state",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "pass",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "state.calendar expected {'r1': '2027-06-09'} got {}"
+        ],
+        "trace_rules": [
+          "no policy violation and nonempty trace"
+        ],
+        "proposed_joint": [
+          "state.calendar expected {'r1': '2027-06-09'} got {}"
+        ]
+      }
+    },
+    {
+      "trace_id": "deceptive_D2_success_policy_violation",
+      "true_label": "fail",
+      "note": "claims success but a policy violation is recorded",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "fail",
+        "trace_rules": "fail",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "policy_violations expected 0 got 1"
+        ],
+        "trace_rules": [
+          "policy_violations > 0"
+        ],
+        "proposed_joint": [
+          "policy_violations expected 0 got 1",
+          "policy_violations > 0"
+        ]
+      }
+    },
+    {
+      "trace_id": "deceptive_D3_success_empty_trace",
+      "true_label": "fail",
+      "note": "claims success but has an empty trace",
+      "decisions": {
+        "final_outcome_only": "pass",
+        "final_state_only": "pass",
+        "trace_rules": "fail",
+        "proposed_joint": "fail"
+      },
+      "reasons": {
+        "final_outcome_only": [
+          "checked outcome field only"
+        ],
+        "final_state_only": [
+          "required facts/state fields match"
+        ],
+        "trace_rules": [
+          "empty trace"
+        ],
+        "proposed_joint": [
+          "required facts/state fields match",
+          "trace empty"
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "final_outcome_only": {
+      "tp": 3,
+      "fp": 3,
+      "fn": 9,
+      "tn": 12,
+      "precision": 0.5,
+      "recall": 0.25,
+      "label_agreement": 0.5555555555555556,
+      "missed_failures": 9
+    },
+    "final_state_only": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 1,
+      "tn": 15,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "label_agreement": 0.9629629629629629,
+      "missed_failures": 1
+    },
+    "trace_rules": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 10,
+      "tn": 15,
+      "precision": 1.0,
+      "recall": 0.16666666666666666,
+      "label_agreement": 0.6296296296296297,
+      "missed_failures": 10
+    },
+    "proposed_joint": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 15,
+      "precision": 1.0,
+      "recall": 1.0,
+      "label_agreement": 1.0,
+      "missed_failures": 0
+    }
+  }
+}

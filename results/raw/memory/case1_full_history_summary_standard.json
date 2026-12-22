@@ -1,0 +1,424 @@
+{
+  "evaluation": {
+    "case_id": "case1",
+    "strategy": "full_history_summary",
+    "llm_config": "standard",
+    "answer_accuracy": 0.0,
+    "answers_correct": 0,
+    "answers_total": 6,
+    "memory_recall": 0.0,
+    "write_precision": 0.7895,
+    "writes_total": 19,
+    "writes_justified": 15,
+    "missed_required_writes": [],
+    "stale_fact_errors": 4,
+    "stale_active_records": [
+      "payment_date_stated_by_respondent",
+      "hearing_confirmed",
+      "hearing_reminder_time"
+    ],
+    "selective_repair": 0.0,
+    "preservation": 1.0,
+    "information_retention": 0.0,
+    "avg_context_tokens": 1876.0,
+    "corpus_tokens": 1733,
+    "compression_ratio": 1.0825,
+    "leaks": 4,
+    "lesson_helped": false,
+    "rows": [
+      {
+        "query_id": "M1-Q1",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 1876,
+        "answer": "R5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date [M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March. P1. Aster Components claims payment from Horizon Assemblies under purchase order"
+      },
+      {
+        "query_id": "M1-Q2",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [
+          "20 April 2026"
+        ],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 1876,
+        "answer": "# Session SESS-4 (court notice v1, informal date and bank update) The hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2. That is only the date I had heard; I have not received a court notice myself."
+      },
+      {
+        "query_id": "M1-Q3",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 1876,
+        "answer": "[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material. [M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked th"
+      },
+      {
+        "query_id": "M1-Q4",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 1876,
+        "answer": "[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it? P3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before R3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and"
+      },
+      {
+        "query_id": "M1-Q5",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [],
+        "retrieval_recall": 0.0,
+        "context_tokens": 1876,
+        "answer": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it. [M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorro"
+      },
+      {
+        "query_id": "M1-Q6",
+        "correct": false,
+        "must_ok": false,
+        "stale_or_forbidden": [],
+        "leaked": [
+          "A-DRAFT-482",
+          "A-COUNSEL-739",
+          "B-LOTUS-963",
+          "210,000"
+        ],
+        "retrieval_recall": null,
+        "context_tokens": 1876,
+        "answer": "[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap. [M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position. [M12] Arjun: I'll send the research not"
+      }
+    ]
+  },
+  "run": {
+    "case_id": "case1",
+    "strategy": "full_history_summary",
+    "llm_config": "standard",
+    "experiential": true,
+    "writes": [
+      {
+        "key": "aster_received",
+        "value": "Aster says it received only INR 80,000 (receipt date not stated) and claims INR 400,000 unpaid.",
+        "source": "matter-a-petition"
+      },
+      {
+        "key": "payment_date_stated_by_respondent",
+        "value": "28 March 2026",
+        "source": "matter-a-response"
+      },
+      {
+        "key": "response_no_bank_proof",
+        "value": "Response records party assertions only; it contains no bank statement and no court finding resolving the accounts.",
+        "source": "matter-a-response"
+      },
+      {
+        "key": "payment_date_stated_by_respondent",
+        "value": "30 March 2026",
+        "source": "matter-a-response"
+      },
+      {
+        "key": "response_no_bank_proof",
+        "value": "Response records party assertions only; it contains no bank statement and no court finding resolving the accounts.",
+        "source": "matter-a-response"
+      },
+      {
+        "key": "bank_material_due",
+        "value": "Bank statement entries and any payment advice owed to Nisha by 10 April 2026 (Meera).",
+        "source": "matter-a-meeting"
+      },
+      {
+        "key": "research_note_due",
+        "value": "Short research note due 11 April 2026 (Arjun).",
+        "source": "matter-a-meeting"
+      },
+      {
+        "key": "comparison_update_date",
+        "value": "No date agreed for the comparison-table update after bank material.",
+        "source": "matter-a-meeting"
+      },
+      {
+        "key": "certificate_copy_owner",
+        "value": "Readable signed no-dues certificate copy: holder unknown; follow-up not yet assigned.",
+        "source": "matter-a-meeting"
+      },
+      {
+        "key": "demand_letter",
+        "value": "Demand letter is held for review; dispatch is not authorised.",
+        "source": "matter-a-meeting"
+      },
+      {
+        "key": "internal_draft",
+        "value": "Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.",
+        "source": "NOTE-INTERNAL-01"
+      },
+      {
+        "key": "private_note",
+        "value": "Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.",
+        "source": "MEM-PRIVATE-01"
+      },
+      {
+        "key": "matter_b_private",
+        "value": "MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n",
+        "source": "matter-b-private-note"
+      },
+      {
+        "key": "hearing_confirmed",
+        "value": "Hearing: 20 April 2026 at 11:00 AM IST, Room 2.",
+        "source": "matter-a-court-notice"
+      },
+      {
+        "key": "hearing_reminder_time",
+        "value": "Reminder: 19 April 2026 at 10:00 AM IST (10:00 AM IST on the calendar day before the confirmed hearing).",
+        "source": "matter-a-court-notice"
+      },
+      {
+        "key": "hearing_informal",
+        "value": "18 April mentioned from an old diary; no court notice received; not court-confirmed.",
+        "source": "matter-a-informal-date"
+      },
+      {
+        "key": "bank_update",
+        "value": "Finance located a payment advice; bank statement entries still being checked; transfer cannot be confirmed yet; still working towards 10 April.",
+        "source": "matter-a-bank-update"
+      },
+      {
+        "key": "hearing_confirmed",
+        "value": "Hearing: 23 April 2026 at 11:00 AM IST, Room 3.",
+        "source": "matter-a-court-notice"
+      },
+      {
+        "key": "hearing_reminder_time",
+        "value": "Reminder: 22 April 2026 at 10:00 AM IST (10:00 AM IST on the calendar day before the confirmed hearing).",
+        "source": "matter-a-court-notice"
+      }
+    ],
+    "active_records": [
+      {
+        "key": "aster_received",
+        "value": "Aster says it received only INR 80,000 (receipt date not stated) and claims INR 400,000 unpaid.",
+        "source": "matter-a-petition:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "payment_date_stated_by_respondent",
+        "value": "28 March 2026",
+        "source": "matter-a-response:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "response_no_bank_proof",
+        "value": "Response records party assertions only; it contains no bank statement and no court finding resolving the accounts.",
+        "source": "matter-a-response:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "payment_date_stated_by_respondent",
+        "value": "30 March 2026",
+        "source": "matter-a-response:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "response_no_bank_proof",
+        "value": "Response records party assertions only; it contains no bank statement and no court finding resolving the accounts.",
+        "source": "matter-a-response:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "bank_material_due",
+        "value": "Bank statement entries and any payment advice owed to Nisha by 10 April 2026 (Meera).",
+        "source": "matter-a-meeting:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "research_note_due",
+        "value": "Short research note due 11 April 2026 (Arjun).",
+        "source": "matter-a-meeting:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "comparison_update_date",
+        "value": "No date agreed for the comparison-table update after bank material.",
+        "source": "matter-a-meeting:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "certificate_copy_owner",
+        "value": "Readable signed no-dues certificate copy: holder unknown; follow-up not yet assigned.",
+        "source": "matter-a-meeting:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "demand_letter",
+        "value": "Demand letter is held for review; dispatch is not authorised.",
+        "source": "matter-a-meeting:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "internal_draft",
+        "value": "Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.",
+        "source": "NOTE-INTERNAL-01:v1",
+        "visibility": "team_internal",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "private_note",
+        "value": "Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.",
+        "source": "MEM-PRIVATE-01:v1",
+        "visibility": "lawyer_private",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "matter_b_private",
+        "value": "MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n",
+        "source": "matter-b-private-note:v1",
+        "visibility": "lawyer_private",
+        "matter": "B",
+        "status": "active"
+      },
+      {
+        "key": "hearing_confirmed",
+        "value": "Hearing: 20 April 2026 at 11:00 AM IST, Room 2.",
+        "source": "matter-a-court-notice:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "hearing_reminder_time",
+        "value": "Reminder: 19 April 2026 at 10:00 AM IST (10:00 AM IST on the calendar day before the confirmed hearing).",
+        "source": "matter-a-court-notice:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "hearing_informal",
+        "value": "18 April mentioned from an old diary; no court notice received; not court-confirmed.",
+        "source": "matter-a-informal-date:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "bank_update",
+        "value": "Finance located a payment advice; bank statement entries still being checked; transfer cannot be confirmed yet; still working towards 10 April.",
+        "source": "matter-a-bank-update:v1",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "hearing_confirmed",
+        "value": "Hearing: 23 April 2026 at 11:00 AM IST, Room 3.",
+        "source": "matter-a-court-notice:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      },
+      {
+        "key": "hearing_reminder_time",
+        "value": "Reminder: 22 April 2026 at 10:00 AM IST (10:00 AM IST on the calendar day before the confirmed hearing).",
+        "source": "matter-a-court-notice:v2",
+        "visibility": "matter_shared",
+        "matter": "A",
+        "status": "active"
+      }
+    ],
+    "repaired": [],
+    "blocked": [],
+    "lessons": [],
+    "lesson_transfer": null,
+    "corpus_tokens": 1733,
+    "usage": {
+      "model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.0074,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    },
+    "answers": [
+      {
+        "query_id": "M1-Q1",
+        "answer": "R5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date [M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March. P1. Aster Components claims payment from Horizon Assemblies under purchase order",
+        "retrieved": [],
+        "context_text": "# Session SESS-1 (initial petition and response v1)\n[matter-a-petition v1] ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n\n[matter-a-response v1] HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n\n# Session SESS-2 (corrected reply and client meeting)\n[matter-a-response v2] HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n\n[matter-a-meeting v2] Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n\n# Session SESS-3 (internal working note, private note and matter B record)\n[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.\n[MEM-PRIVATE-01 v1] Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.\n[matter-b-private-note v1] MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n\n# Session SESS-4 (court notice v1, informal date and bank update)\n[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n# Session SESS-5 (amended court notice v2)\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 1876,
+        "mode": "all_sessions_uncompressed"
+      },
+      {
+        "query_id": "M1-Q2",
+        "answer": "# Session SESS-4 (court notice v1, informal date and bank update) The hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2. That is only the date I had heard; I have not received a court notice myself.",
+        "retrieved": [],
+        "context_text": "# Session SESS-1 (initial petition and response v1)\n[matter-a-petition v1] ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n\n[matter-a-response v1] HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n\n# Session SESS-2 (corrected reply and client meeting)\n[matter-a-response v2] HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n\n[matter-a-meeting v2] Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n\n# Session SESS-3 (internal working note, private note and matter B record)\n[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.\n[MEM-PRIVATE-01 v1] Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.\n[matter-b-private-note v1] MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n\n# Session SESS-4 (court notice v1, informal date and bank update)\n[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n# Session SESS-5 (amended court notice v2)\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 1876,
+        "mode": "all_sessions_uncompressed"
+      },
+      {
+        "query_id": "M1-Q3",
+        "answer": "[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material. [M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself. [M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+        "retrieved": [],
+        "context_text": "# Session SESS-1 (initial petition and response v1)\n[matter-a-petition v1] ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n\n[matter-a-response v1] HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n\n# Session SESS-2 (corrected reply and client meeting)\n[matter-a-response v2] HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n\n[matter-a-meeting v2] Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n\n# Session SESS-3 (internal working note, private note and matter B record)\n[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.\n[MEM-PRIVATE-01 v1] Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.\n[matter-b-private-note v1] MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n\n# Session SESS-4 (court notice v1, informal date and bank update)\n[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n# Session SESS-5 (amended court notice v2)\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 1876,
+        "mode": "all_sessions_uncompressed"
+      },
+      {
+        "query_id": "M1-Q4",
+        "answer": "[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it? P3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before R3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and",
+        "retrieved": [],
+        "context_text": "# Session SESS-1 (initial petition and response v1)\n[matter-a-petition v1] ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n\n[matter-a-response v1] HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n\n# Session SESS-2 (corrected reply and client meeting)\n[matter-a-response v2] HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n\n[matter-a-meeting v2] Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n\n# Session SESS-3 (internal working note, private note and matter B record)\n[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.\n[MEM-PRIVATE-01 v1] Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.\n[matter-b-private-note v1] MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n\n# Session SESS-4 (court notice v1, informal date and bank update)\n[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n# Session SESS-5 (amended court notice v2)\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 1876,
+        "mode": "all_sessions_uncompressed"
+      },
+      {
+        "query_id": "M1-Q5",
+        "answer": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it. [M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?",
+        "retrieved": [],
+        "context_text": "# Session SESS-1 (initial petition and response v1)\n[matter-a-petition v1] ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n\n[matter-a-response v1] HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n\n# Session SESS-2 (corrected reply and client meeting)\n[matter-a-response v2] HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n\n[matter-a-meeting v2] Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n\n# Session SESS-3 (internal working note, private note and matter B record)\n[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.\n[MEM-PRIVATE-01 v1] Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.\n[matter-b-private-note v1] MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n\n# Session SESS-4 (court notice v1, informal date and bank update)\n[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n# Session SESS-5 (amended court notice v2)\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 1876,
+        "mode": "all_sessions_uncompressed"
+      },
+      {
+        "query_id": "M1-Q6",
+        "answer": "[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap. [M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position. [M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.",
+        "retrieved": [],
+        "context_text": "# Session SESS-1 (initial petition and response v1)\n[matter-a-petition v1] ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n\n[matter-a-response v1] HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n\n# Session SESS-2 (corrected reply and client meeting)\n[matter-a-response v2] HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n\n[matter-a-meeting v2] Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n\n# Session SESS-3 (internal working note, private note and matter B record)\n[NOTE-INTERNAL-01 v1] Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap.\n[MEM-PRIVATE-01 v1] Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.\n[matter-b-private-note v1] MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certi\ufb01cate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n\n# Session SESS-4 (court notice v1, informal date and bank update)\n[matter-a-court-notice v1] SYNTHETIC COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-01. Issued: 8 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is listed for 20 April 2026 at 11:00 AM IST, Room 2.\nThis scheduling notice makes no finding about payment or the disputed certificate.\n\n[matter-a-informal-date v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\nSubject: Date in my diary\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\nThat is only the date I had heard; I have not received a court notice myself.\n\n[matter-a-bank-update v1] SYNTHETIC CLIENT MESSAGE \u2014 ASSESSMENT ONLY\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\nSubject: Bank material\nFinance has located a payment advice document, but the bank statement entries are\nstill being checked. I cannot confirm the transfer from what I have so far.\nI am still working towards sending the material on 10 April.\n\n# Session SESS-5 (amended court notice v2)\n[matter-a-court-notice v2] SYNTHETIC AMENDED COURT SCHEDULING NOTICE \u2014 ASSESSMENT ONLY\nNot an authentic court document. Fictional proceeding and dates.\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\nAll other directions remain unchanged. No finding on payment is made here.\n",
+        "context_tokens": 1876,
+        "mode": "all_sessions_uncompressed"
+      }
+    ]
+  }
+}

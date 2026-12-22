@@ -1,0 +1,173 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "Effect of financial difficulty on a full-and-final settlement",
+        "status": "accepted (unverified)",
+        "text": "One plain retrieval pass found passages in sc-d49d61fc4803b680, sc-ab2a746e4d3deaf9. The top passage states: s.\n\nOne is whether the claim made in the arbitration is barred by limitation under the relevant provisions of the Limitation Act and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under S",
+        "evidence": [
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-d49d61fc4803b680:plain:0011",
+            "source_start": 18700,
+            "source_end": 20700,
+            "text": "s.\n\nOne is whether the claim made in the arbitration is barred by limitation under the relevant provisions of the Limitation Act and secondly, whether the claim made for application under Section 20 is barred. In order to be a valid claim for reference under Section 20 of the Arbitration Act, 1940, it is necessary that there should be an arbitration agreement and secondly differences must arise to which the agreement in question applied and, thirdly, that must be within time as stipulated in Section 20 of the Act.\n\nIt was held that having regard to the fact that the existence of an arbitration agreement was not denied and there had been an assertion of claim and denial thereof, the matter would be arbitrable. It was observed: In order to be entitled to ask for a reference under Section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment get weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable. [Emphasis supplied] This aspect of the matter has also been considered in Jayesh Engineerng Works (supra) wherein following L.K. Ahuja (supra) it was held: \"Whether any amount is due to be paid and how far the claim made by the appellant is tenable are matters to be considered by the arbitrator. In fact, whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the same.\"\n\nIn M/s. P.K. Ramaiah and Company (supra) the amount was received unconditionally. The full and final satisfaction was acknowledged by a separate receipt in writing. In that situation the following finding was recorded : \"Thus there is accord and satisfaction by final settlement of the claims. The subsequen",
+            "score": 1.0
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+            "source_start": 51000,
+            "source_end": 53000,
+            "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+            "score": 0.981
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Financial difficulty necessarily invalidates every full-and-final settlement.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "rag_plain"
+          }
+        ]
+      }
+    ],
+    "citation_edges": [],
+    "rejected_evidence": [],
+    "missing_evidence": [],
+    "unanswered": [
+      "No verification step was run; support is unconfirmed."
+    ],
+    "context_evidence": [],
+    "stopping": {
+      "decision": "stopped_after_single_retrieval",
+      "reason": "one retrieval pass completed; strategy has no further verification or counter-evidence step"
+    },
+    "steps": [
+      "plan",
+      "single plain-profile retrieval",
+      "accept top passages as support"
+    ],
+    "question_id": "R02",
+    "strategy": "single_pass_plain",
+    "actor_id": "arjun",
+    "question": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+    "plan": {
+      "issues": [
+        "Does financial difficulty necessarily invalidate a full-and-final settlement?",
+        "How do coercive withholding and freely chosen settlements differ?",
+        "What case-specific facts must be established, and what is missing for Aster?"
+      ],
+      "steps": [
+        "plan",
+        "single plain-profile retrieval",
+        "accept top passages as support"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+        "k": 6,
+        "top_documents": [
+          "sc-d49d61fc4803b680",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 119,
+      "output_tokens": 74,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.0823,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R02",
+    "strategy": "single_pass_plain",
+    "claim_scores": {
+      "checked_supported": 2,
+      "checked_unsupported": 1,
+      "supported_accepted": 0,
+      "unsupported_accepted": 1,
+      "false_acceptance_rate": 1.0,
+      "false_rejection_rate": 1.0,
+      "rows": [
+        {
+          "claim": "Boghara\u2019s voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+          "reference_label": "supported",
+          "matched_claim": null,
+          "match_similarity": 0.25,
+          "agent_label": null,
+          "accepted": false
+        },
+        {
+          "claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+          "reference_label": "supported",
+          "matched_claim": null,
+          "match_similarity": 0.0,
+          "agent_label": null,
+          "accepted": false
+        },
+        {
+          "claim": "Boghara\u2019s illustrations say that every settlement made under financial pressure is invalid.",
+          "reference_label": "unsupported",
+          "matched_claim": "Financial difficulty necessarily invalidates every full-and-final settlement.",
+          "match_similarity": 0.667,
+          "agent_label": "supported",
+          "accepted": true
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 0,
+      "issue_coverage": 0.0,
+      "rows": [
+        {
+          "finding_id": "R02-F1",
+          "finding": "Reject the claim that financial difficulty necessarily invalidates every settlement; the voluntary-choice illustration is contrary evidence.",
+          "covered": false
+        },
+        {
+          "finding_id": "R02-F2",
+          "finding": "Contrast the withholding-of-admitted-payment illustration and retain case-specific proof requirements.",
+          "covered": false
+        },
+        {
+          "finding_id": "R02-F3",
+          "finding": "Discuss timing, protest, negotiation and surrounding correspondence as enquiries, without importing the cited case\u2019s facts into Aster\u2019s matter.",
+          "covered": false
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [],
+      "found": [],
+      "missing": [],
+      "edge_recall": null,
+      "extra_edges": 0
+    },
+    "required_evidence_covered": 2,
+    "required_evidence_total": 4,
+    "required_evidence_coverage": 0.5,
+    "supported_claims_published": 1,
+    "total_claims_published": 1
+  }
+}

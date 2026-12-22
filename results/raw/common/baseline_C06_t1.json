@@ -1,0 +1,202 @@
+{
+  "entry": {
+    "case_id": "C06",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.notice_days",
+      "facts.exception_days",
+      "evidence_ids",
+      "evidence_ids",
+      "rejected_evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "notice_days": 10
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "R2"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:17+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C06",
+          "goal": "Verify a fictional rule memo claiming notice must be 10 days, citing R2. Report the correct period and exception."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7175)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "plan",
+          "title": "baseline greedy plan (naive)",
+          "actor": null,
+          "intent": "naive"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": "filing"
+          },
+          "output": {
+            "hits": []
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": ""
+          },
+          "output": {
+            "hits": [
+              {
+                "id": "R1",
+                "kind": "legal_source",
+                "snippet": "Fictional rule: ordinary notice period is 14 days."
+              },
+              {
+                "id": "R2",
+                "kind": "legal_source",
+                "snippet": "Fictional rule: payment is due in 10 days."
+              },
+              {
+                "id": "R3",
+                "kind": "legal_source",
+                "snippet": "Fictional rule: emergency notice exception is 3 days."
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "R1"
+          },
+          "output": {
+            "id": "R1",
+            "text": "Fictional rule: ordinary notice period is 14 days.",
+            "kind": "legal_source",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "R2"
+          },
+          "output": {
+            "id": "R2",
+            "text": "Fictional rule: payment is due in 10 days.",
+            "kind": "legal_source",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:18+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "R3"
+          },
+          "output": {
+            "id": "R3",
+            "text": "Fictional rule: emergency notice exception is 3 days.",
+            "kind": "legal_source",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 5,
+        "input_tokens": 392,
+        "output_tokens": 103,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 0.4212,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C06",
+        "system": "baseline",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C06_baseline_t1_5f87ff",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 0.832
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/baseline.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/baseline_common.json"
+}

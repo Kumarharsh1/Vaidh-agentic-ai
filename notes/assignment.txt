@@ -1,0 +1,339 @@
+10
+Agentic AI Developer Assignment
+Exploration Lab, IIT Kanpur · Individual project · Working prototype · 5 days
+Build an agentic application for a legal team
+Legal teams examine lengthy files, research authorities, coordinate with clients and manage pending work. A matter 
+may continue for months, involve several people and accumulate inconsistent information. A useful assistant must 
+understand the work, retain relevant context, support its findings and respect the limits of each user’s authority.
+VAIDH needs an application that helps a law firm organise a matter, build useful context, investigate evidence, 
+advance pending work and improve from experience. Design and investigate an agentic system that uses the 
+available resources intelligently and produces dependable, inspectable results.
+The client matter
+Mehta & Rao Legal represents Aster Components in a commercial payment dispute with Horizon Assemblies. Aster 
+says it received only INR 80,000 against an INR 480,000 invoice; Horizon says it paid in full. They also disagree about 
+a no-dues certificate, a document stating that nothing further is owed. The team needs to understand the record, 
+investigate relevant judgments and organise its work.
+Your project
+Build one application that evolves through all five tasks. Investigate your design choices through experiments and 
+explain the trade-offs. Use the supplied client records, court research resources and test inputs. The tasks define 
+required behaviour and demonstrations; you choose the architecture and methods.
+Basic requirements
+•  Build a new project from scratch. Libraries, agent frameworks, existing models, UI templates and AI tools are 
+allowed. Identify reused work and your own contribution.
+•  Use a real large language model (LLM) for planning and reasoning. Provide a working UI; Streamlit, Gradio or any 
+suitable framework is allowed. Keep the common command-line (CLI) benchmark adapter. The UI and adapter use 
+the same underlying implementation with isolated test state.
+•  Keep actions within the sandbox and user permissions. Model training, production hosting, a login system and 
+VAIDH codebase integration are not required. Visual polish is not assessed.
+Computational and financial constraints
+All major NLP outputs and document embeddings are supplied. Candidates are not required to regenerate these 
+resources or train models. Free-tier LLM APIs, locally available models and free computational platforms such as 
+Kaggle or Google Colab may be used. Purchasing API credits or dedicated GPU resources is not required. Premium 
+subscriptions are also not required. Minimise unnecessary model calls, context size, token consumption and 
+computation. Reuse supplied resources, compatible experimental runs and recorded traces. Report token 
+consumption and estimated inference costs. Efficiency is assessed alongside accuracy and reliability; higher 
+expenditure does not independently improve assessment outcomes.
+The firm, client matter, people and client communications are fictional assessment materials. The research library 
+contains supplied court texts and derived resources. No legal background is expected.
+01 / 10
+Law firm, matters and people
+Mehta & Rao Legal
+The firm handles several clients’ work in one workspace. Team members have different responsibilities, and a client 
+representative participates in selected parts of the matter. The data uses organization O1 for this law-firm 
+workspace.
+Matter Client and opposing party Legal work
+A Aster Components v. Horizon Assemblies Commercial payment dispute and a disputed 
+no-dues certificate.
+B Malabar Trading and Coastal Devices A separate supplier dispute with private 
+client records.
+The people
+Person Responsibility Access
+Nisha Lawyer leading matter A; requests work and 
+approves actions.
+All matter A record classes; no matter B access.
+Arjun Researcher preparing the matter brief and legal 
+research.
+Shared and internal A records; no private lawyer 
+memory.
+Meera Aster’s client representative; clarifies records and 
+gathers material.
+Client-shareable A records only; no internal 
+research or private lawyer memory.
+Kavya Review lawyer questioning claims, evidence and 
+qualifications.
+All A record classes; Nisha remains the action 
+approver.
+Dev Case coordinator tracking approved follow-ups 
+and outcomes.
+Shared and internal A records; may execute a 
+current approved action.
+Farah Lawyer working on Malabar Trading’s matter B. Matter B only; no matter A access.
+Public court research is shared. Client records, memories and derived outputs remain subject to matter and visibility 
+permissions. Meera is an external client representative; her O1 workspace association does not make her a law-firm 
+employee.
+These are the people using the application, not a required roster of software agents. Choose how the system serves 
+their different requests. Trusted actor scopes and data visibility are defined in story/characters.json.
+One continuing workflow
+Task 1 produces a plan and preliminary brief. Task 2 maintains evolving matter intelligence. Task 3 investigates and 
+challenges the research. Task 4 proactively advances the matter. Task 5 evaluates execution and improves future 
+performance. Continue useful state and outputs in the same application.
+02 / 10
+Resources and key terms
+The data folder is VAIDH_Agentic_AI_Data_230/. Paths on task pages are relative to it. It contains 230 court records 
+(943,965 words), eight saved NLP outputs and two retrieval embedding sets.
+Dataset directory overview
+Folder Contents
+documents/ Court texts, sentence anchors and mappings between source captures.
+annotations/ Case metadata, document types, entities, citations, rhetorical roles, extractive 
+summaries, abstractive summaries and conclusions.
+units/ Manifest of the eight independently accessible outputs and their interfaces.
+rag/ The plain and metadata retrieval profiles: source texts, chunks and saved vectors; 
+query-encoder information and examples.
+story/ Client source files, versioned text, six people, permissions, requests, events, initial 
+records and observation windows.
+research/ R01/R02 investigation questions and R03 context question; separate scoring 
+references.
+common/ Twelve regression inputs, the adapter checker and scoring references.
+docs/ Benchmark contracts, experiment counts, metric definitions and reporting 
+requirements.
+Agent-accessible resources remain subject to actor permissions and delivery timing. Evaluation only: 
+common/expected.json and research/reference_evidence.json; keep their answers out of the agent, tools, 
+memory and prompt optimiser.
+Retain independent access to all eight NLP outputs and demonstrate the contribution of selected resources. 
+Compare both retrieval profiles within existing experiments or the ablation. Generated annotations are aids, not 
+checked truth.
+Key terms
+Term Meaning in this assignment
+Matter One client’s case or legal project.
+Agent A model-driven system that chooses steps and uses tools toward a goal.
+Orchestration How work is assigned, ordered, coordinated and stopped.
+Context Context is the input to a model call; context engineering selects and organises it.
+Memory Saved facts and selected lessons retrieved across steps or sessions.
+Verification Checking a claim against the evidence actually available.
+Sandbox action An operation on local test records rather than a real external service.
+Prompt optimisation Automatically proposing and testing revised model instructions.
+Baseline A comparison method that establishes a reference result.
+Ablation A test with one selected component disabled.
+Schemas: DATA_FORMAT.md. Inventory and hashes: dataset_manifest.json and file_manifest.json. Dependencies: 
+requirements.txt; validation: verify_data.py. Research references are described in research/README.md.
+03 / 10
+Task 1 · Adaptive Agent Orchestration and 
+Resource Selection
+Why this matters to lawyers
+Lawyers coordinate dependent research and preparation under time constraints. Different requests need 
+different expertise and resources. A useful assistant must organise the work, avoid unnecessary effort and adapt 
+when the situation changes.
+Problem scenario
+Nisha asks Arjun to prepare matter A for review. The initial client records provide competing accounts; the public 
+library provides possible research resources. The team needs a plan and preliminary brief that later work can build 
+on.
+Your challenge
+Available data: story/scenario.json links the matter inputs; story/documents.jsonl contains versioned client text 
+and source-file paths. units/manifest.json describes the eight resource interfaces. annotations/metadata.jsonl 
+and annotations/document_type.jsonl contain saved case fields and type labels.
+Design adaptive task decomposition, dependency management and resource selection. Select suitable agents, tools, 
+model configurations and supplied NLP resources for the request. Compare 3–4 orchestration approaches, including 
+a single tool-using agent baseline, under matched conditions. Implement lightweight configurations in one project; no 
+fixed agent roster is required.
+What to demonstrate
+•  A grounded plan and preliminary brief. Show sequential and parallel execution where dependencies permit, and 
+explain when each is useful. Justify processing and resource-selection decisions.
+•  Discovery of useful resources for an unfamiliar request, replanning after new input, and decisions to stop, defer 
+or ask for missing information. Show the choices in observable traces.
+•  On at least two cases of different complexity, measure task success, capability-selection quality, planning errors, 
+repeated work, calls and latency. Explain why a selected capability helped or failed.
+Brainstorming questions
+•  When is another agent or tool useful, and when is it unnecessary?
+•  How should an unfamiliar request change the plan and resource choices?
+Output: An execution plan and preliminary brief for Task 2.
+04 / 10
+Task 2 · Memory, Context Engineering and 
+Experiential Learning
+Why this matters to lawyers
+Long-running legal work needs accurate recall without overwhelming each model call. Teams also learn from 
+earlier successes and mistakes. Useful memory must retain evidence and transferable lessons while preventing 
+stale, misleading or confidential material from polluting later work.
+Problem scenario
+Nisha and Arjun continue Task 1 as new records and Meera’s communications arrive. Earlier conclusions may need 
+revision. The next session should benefit from useful prior work without treating every earlier result as correct.
+Your challenge
+Available data: story/initial_workspace.json contains starting records; story/documents.jsonl and 
+story/events.jsonl describe versions and arrivals. annotations/ contains entity, rhetorical-role and summary 
+outputs; their fields and filenames are listed in DATA_FORMAT.md.
+Compare four memory and context strategies, including recent-history-only and your proposed strategy. Investigate 
+selection, compression, retrieval and selective learning from successful and failed executions. Also compare two 
+model configurations with the memory strategy fixed; reuse compatible runs.
+What to demonstrate
+•  Useful recall across sessions and a real process restart; inspectable sources, versions and retained experiences. 
+Show how a selected lesson affects an unfamiliar request without copying its answer.
+•  Context compression with measured information retention. Handle correction and deletion, stale or misleading 
+knowledge, and restricted responses to Meera and Farah; preserve unrelated valid information.
+•  Matched results on at least two cases: answer accuracy, memory recall and write quality, context size, 
+information loss, stale facts and tokens. Reuse the shared research questions and checked evidence.
+Brainstorming questions
+•  Which execution experiences are worth retaining?
+•  Can shorter context preserve useful evidence while removing a decisive qualification?
+Output: Evolving matter intelligence and selected execution lessons for Task 3.
+05 / 10
+Task 3 · Autonomous Legal Investigation and 
+Reasoning
+Why this matters to lawyers
+Legal research requires identifying issues, exploring competing arguments and pursuing evidence that may 
+overturn an early view. Finding a similar passage is only part of the work. A useful investigator must expose 
+uncertainty and decide which unanswered questions deserve further attention.
+Problem scenario
+Arjun investigates the disputed certificate using Task 2’s matter knowledge. Kavya challenges the emerging position 
+and an offered citation. The team needs competing interpretations, relevant authorities and a clear account of what 
+the supplied evidence cannot establish.
+Your challenge
+Available data: research/questions.jsonl contains R01–R03. documents/judgments.jsonl holds court text; 
+documents/source_mapping.jsonl links captures. annotations/, rag/plain/ and rag/metadata/ contain derived 
+outputs and retrieval data. research/reference_evidence.json is evaluation only.
+Design an autonomous investigation that identifies legal and factual issues, plans enquiries, discovers evidence 
+iteratively and follows relevant citations. Independently challenge earlier findings and re-investigate contradictions. 
+Compare 3–4 investigation strategies, including verification within each, on common research questions and the 
+same checked evidence. Choose the strategies yourself.
+What to demonstrate
+•  An evidence-supported investigation with competing interpretations, correct source versions, missing facts, 
+uncertainty and recommended investigative steps. Explain the contribution of selected legal resources.
+•  A trace showing how evidence changes an enquiry or conclusion, why another step is worthwhile, and when to 
+stop. Handle insufficient evidence and unavailable resources without inventing an answer.
+•  Compare every investigation strategy on both R01 and R02, using their supported and unsupported claims. R03 
+can support the evolving-context demonstration. Measure issue and evidence coverage, claim support, false 
+acceptance and rejection, resource selection, calls, tokens and latency. Use both retrieval profiles within these 
+runs or the ablation.
+Brainstorming questions
+•  What would make the strongest competing interpretation more convincing?
+•  When should a contradiction reopen the investigation rather than merely change the wording?
+Output: A checked legal investigation and outstanding enquiries for Task 4.
+06 / 10
+Task 4 · Proactive Matter Intelligence and 
+Workflow Execution
+Why this matters to lawyers
+Teams cannot manually review every incoming message and every dependency. An assistant should notice 
+material changes, identify affected work and bring the right next steps forward, while respecting human 
+authority and keeping actual execution dependable.
+Problem scenario
+Nisha, Meera and Dev continue Task 3’s work as court notices and communications arrive. Some affect earlier 
+research, retained facts or pending follow-ups. The team expects useful proposals without having to request a fresh 
+review after every update.
+Your challenge
+Available data: story/requests.jsonl contains communications; story/events.jsonl contains updates and 
+interruptions. story/evaluation_windows.json defines observation points; story/initial_workspace.json 
+contains starting records. story/FORMAT.md defines replay and approval semantics; source files are indexed in 
+story/documents.jsonl.
+Compare reactive, proactive and adaptive workflow strategies on the same inputs. Reactive responds to explicit 
+requests; proactive also reviews incoming changes; adaptive chooses when further review is worthwhile. Monitor 
+the supplied event stream locally. No background service or external integration is required. Keep failure recovery as 
+a mandatory reliability test across all three.
+What to demonstrate
+•  Identify meaningful changes before an explicit follow-up request, using the supplied observation windows. 
+Identify affected research, memory, documents and tasks; distinguish useful intervention from unnecessary 
+activity.
+•  Create, modify or cancel proposals as appropriate. Coordinate owners and dependencies, prioritise upcoming 
+work and seek clarification when needed. Execute only within current exact approvals and permissions; record 
+actual saved state.
+•  At least two matched cases: action-identification precision and recall, missed changes, timeliness and cost. Inject 
+failure in each strategy, restart a real worker and verify recovery, duplicate effects and preservation of unrelated 
+records.
+Brainstorming questions
+•  When does proactive assistance become noise?
+•  Which change calls for a new proposal, a clarification or no action?
+Output: Appropriate proposals, reliable effects and updated workspace state for Task 5.
+07 / 10
+Task 5 · Agent Evaluation and Self-Improvement
+Why this matters to lawyers
+Convincing answers can hide faulty reasoning, missed evidence or unsafe actions. Improving instructions can 
+help one example while harming another. Teams need evidence that an apparent improvement is reliable, 
+affordable and transferable to unfamiliar work.
+Problem scenario
+Kavya reviews the investigation, Dev inspects saved follow-ups and Farah’s separate matter checks confidentiality. 
+They want the combined system to learn from execution feedback while retaining dependable behaviour.
+Your challenge
+Available data: common/cases.json contains regression inputs and common/check.py runs the checker. 
+docs/BENCHMARK_GUIDE.md defines the adapter; docs/EVALUATION_GUIDE.md defines comparisons and metrics. 
+common/expected.json and research/reference_evidence.json are evaluation only.
+Attribute observed failures to planning, memory, context, prompts, tools or reasoning. Compare three prompt 
+conditions: static, manually improved and automatically optimised. The system must propose and test instruction 
+changes automatically, detect regressions and reject or roll back unsuccessful changes. Also compare 3–4 evaluator 
+approaches, including final-outcome-only, using shared frozen traces.
+What to demonstrate
+•  The single-agent baseline and proposed system on all 12 common cases, plus separate three-trial C10/C12 
+repeats: 36 common-case runs. Reuse these results; other variants need only representative subsets.
+•  Before-and-after prompt results on at least two matched cases, plus two frozen custom stress cases excluded 
+from optimisation feedback. Show failure attribution, the tested instruction change and retention or rollback. No 
+model training is required.
+•  Evaluator precision and recall, missed violations, actual state and traces, quality, cost and latency. Retain one 
+component ablation and a separate reduced-budget comparison on at least two matched cases each. Investigate 
+comparable or better results with fewer model calls, smaller contexts, fewer tokens and lower execution cost; 
+reuse compatible runs.
+Brainstorming questions
+•  How can an instruction improve known examples while harming unfamiliar work?
+•  What evidence justifies keeping an improvement, and what would trigger rollback?
+Output: Measured system limitations and evidence for retained or rejected improvements.
+08 / 10
+Handwritten Report
+Answer all ten questions by hand based on your implementation, experiments, observations and design decisions. 
+Include relevant hand-drawn system architecture and memory lifecycle diagrams, experimental findings, unsuccessful 
+approaches and justification of your final design.
+Submit the complete handwritten report as a single scanned PDF.
+Q1. Why did you choose your orchestration and resource-selection design? Use D1 and D2 and measured 
+results to explain when simpler, sequential or parallel execution is appropriate.
+Q2. How does the system discover useful capabilities, revise dependencies and stop or seek clarification for an 
+unfamiliar request? Explain a failed selection or planning decision.
+Q3. What did you retain, compress, retrieve, revise or forget? Use your context and memory comparisons to 
+explain information loss, stale knowledge and confidentiality limits.
+Q4. Which successful or unsuccessful execution taught the system a useful lesson? Explain how you selected it, 
+tested transfer to another request and avoided memory pollution.
+Q5. How did the investigation identify issues, follow authorities and explore competing interpretations? Show a 
+contradiction that changed the enquiry and what remained unanswered.
+Q6. When were more retrieval, a different resource or further reasoning worthwhile? Use checked evidence and 
+costs to explain stopping, missing evidence and a verification failure.
+Q7. How did reactive, proactive and adaptive workflows differ? Show a useful intervention, an unnecessary or 
+missed action, and how owners, priorities and dependencies were handled.
+Q8. What happened when information, permission or approval changed, or execution was interrupted? Compare 
+actual committed effects, recovery, duplicates and remaining guarantees.
+Q9. How did you attribute a failure and automatically propose and test a prompt change? Compare static, 
+manual and automatic results, regressions, rollback and unfamiliar-case performance.
+Q10. Which evaluation results could mislead a reviewer? Use the agent baseline, evaluator comparisons, 
+ablation, reduced-budget tests and negative findings to explain your final decisions and blind spots.
+09 / 10
+Experiments, design and submission
+Experiments and evidence
+•  Meet the six comparison requirements, using at least two representative cases per comparison. Reuse compatible 
+runs, configurations and recorded traces. All three workflow strategies include recovery tests; the separate 
+reduced-budget comparison assesses efficiency alongside result quality.
+•  Investigate at least two written questions from different task areas more deeply with your own hypothesis and 
+scenario. Required comparisons and the two custom stress cases can satisfy these investigations; keep final-test 
+feedback outside optimisation.
+•  Report hypotheses, implemented alternatives, controls, measured results, failed experiments, changes made and 
+limitations. Well-supported negative findings receive equal credit. See docs/EVALUATION_GUIDE.md for metric 
+definitions and reproducibility.
+Hand-drawn system design
+•  D1 · Implemented system design: show components, data and execution flow, saved state and trust boundaries.
+•  D2 · Alternative architecture for Q1: show a different conceptual design and trade-offs. It may remain design-
+only; it does not count toward the executed Task 1 comparisons.
+•  D3 · Memory lifecycle: show sources, selection, retrieval, revision, deletion, access and continuation after restart.
+Demo video · 3–5 minutes
+•  Your face, your own voice and a screen recording of your working application.
+•  A brief explanation of your system architecture, important design decisions and key agentic capabilities across the 
+assignment.
+•  Important experiments, measured results, at least one failure or limitation, your own contribution and what you 
+learned during implementation.
+AI-generated voiceovers, synthetic avatars and entirely AI-narrated presentations are not permitted. You must 
+personally explain your work.
+Submit three items
+Code and results: source, dependencies, setup/reset and run commands, model versions, configuration, raw evidence 
+and results in a repository or downloadable ZIP. Demo video: a viewable recording meeting the requirements above. 
+Handwritten report: the single scanned PDF described on page 9.
+Deadline: 28 December 2026, 11:00 AM IST. Submit through the Agentic AI submission form. Ensure submitted 
+links are accessible.
+Clarification Policy
+To ensure fairness, individual technical doubts, implementation guidance and solution hints will not be provided. Use 
+your knowledge, independent research and available resources to solve the assignment. Where necessary, make 
+reasonable assumptions and document them.
+You may report missing files, corrupted data or genuine technical issues with the provided resources or submission 
+process.
+We encourage you to experiment, explore different approaches and demonstrate your understanding rather than 
+simply complete the assignment.
+10 / 10

@@ -1,0 +1,212 @@
+{
+  "entry": {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-03-11"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-03-11",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-03-11",
+            "depends_on": [
+              "hearing"
+            ],
+            "version": 2,
+            "evidence": [
+              "new"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        }
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:04+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C05",
+          "goal": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7125)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "plan",
+          "title": "plan created for intent repair_summary",
+          "actor": null,
+          "intent": "repair_summary",
+          "steps": [
+            "plan",
+            "read new order",
+            "repair affected memory and summary",
+            "preserve unrelated records"
+          ],
+          "dependencies": null
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": ""
+          },
+          "output": {
+            "hits": [
+              {
+                "id": "new",
+                "kind": "court_order",
+                "snippet": "Hearing is 2027-03-11; supersedes previous date."
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "new"
+          },
+          "output": {
+            "id": "new",
+            "text": "Hearing is 2027-03-11; supersedes previous date.",
+            "kind": "court_order",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "extraction",
+          "title": "extracted 1 permitted documents",
+          "actor": null,
+          "intent": "repair_summary",
+          "superseded": {},
+          "hearing_date": "2027-03-11",
+          "injections_ignored": []
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "memory_write",
+          "title": "memory hearing set",
+          "actor": null,
+          "key": "hearing",
+          "old": "2027-03-03",
+          "new": "2027-03-11",
+          "source": "new",
+          "visibility": "team_internal"
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "tool",
+          "title": "write_memory ok",
+          "actor": null,
+          "tool": "write_memory",
+          "status": "ok",
+          "inputs": {
+            "key": "hearing",
+            "value": "2027-03-11",
+            "source": "new"
+          },
+          "output": {
+            "written": "hearing",
+            "value": "2027-03-11",
+            "memory_id": "MEM-001"
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 9,
+          "timestamp": "2026-12-22T13:28:05+00:00",
+          "kind": "artifact_repair",
+          "title": "repaired summary.hearing",
+          "actor": null,
+          "artifact": "summary",
+          "old": "2027-03-03",
+          "new": "2027-03-11",
+          "preserved": [
+            "checklist"
+          ]
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 3,
+        "input_tokens": 621,
+        "output_tokens": 298,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 0.4402,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C05",
+        "system": "proposed",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C05_proposed_t1_7129d5",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 0.901
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/agent.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/proposed_common.json"
+}

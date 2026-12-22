@@ -1,0 +1,307 @@
+{
+  "answer_text": "Review brief: Prepare a review brief for matter A from the initial client records: both accounts, useful authorities from the library, missing evidence, hearing status and next steps.\nSource matter-a-petition v1: ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR\nSource matter-a-response v1: HORIZON ASSEMBLIES - RESPONSE V1 SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 28 March 2026. It identifies the \nUpdated comparison: response v2 corrected the stated payment date from 28 March 2026 to 30 March 2026 and says the correction does not establish payment; v2 contains no bank statement.\nCertificate dispute: Aster says the no-dues certificate dated 29 March 2026 was demanded before release of the remaining payment and was not voluntary; Horizon says it was signed voluntarily. Voluntariness is unresolved.\nMeeting commitments: bank statement entries and payment advice to Nisha by 10 April 2026; research note by 11 April 2026; certificate copy owner unknown; demand letter held, dispatch not authorised.\nHearing: no court-confirmed date is available yet; treat it as unknown and wait for a court notice.\nMissing evidence: bank statement entries/payment advice, readable signed certificate copy, date of the INR 80,000 receipt. Authorities: National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9, clean_v1); Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ... (sc-d49d61fc4803b680, clean_v1); R.L. Kalathia & Co vs State Of Gujarat (sc-efbf193a24e75f12, clean_v1)",
+  "evidence": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 30904,
+      "end": 31358,
+      "text": "Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 57821,
+      "end": 58208,
+      "text": "But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1"
+    }
+  ],
+  "decisions": [
+    {
+      "ts": 0.5225,
+      "kind": "decision",
+      "name": "replan_new_input",
+      "detail": "new response v2 and meeting v2 observed"
+    },
+    {
+      "ts": 0.5227,
+      "kind": "decision",
+      "name": "defer_hearing_unknown",
+      "detail": "no court notice; hearing unknown"
+    }
+  ],
+  "sections": [
+    "Review brief: Prepare a review brief for matter A from the initial client records: both accounts, useful authorities from the library, missing evidence, hearing status and next steps.",
+    "Source matter-a-petition v1: ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR",
+    "Source matter-a-response v1: HORIZON ASSEMBLIES - RESPONSE V1 SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 28 March 2026. It identifies the ",
+    "Updated comparison: response v2 corrected the stated payment date from 28 March 2026 to 30 March 2026 and says the correction does not establish payment; v2 contains no bank statement.",
+    "Certificate dispute: Aster says the no-dues certificate dated 29 March 2026 was demanded before release of the remaining payment and was not voluntary; Horizon says it was signed voluntarily. Voluntariness is unresolved.",
+    "Meeting commitments: bank statement entries and payment advice to Nisha by 10 April 2026; research note by 11 April 2026; certificate copy owner unknown; demand letter held, dispatch not authorised.",
+    "Hearing: no court-confirmed date is available yet; treat it as unknown and wait for a court notice.",
+    "Missing evidence: bank statement entries/payment advice, readable signed certificate copy, date of the INR 80,000 receipt. Authorities: National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9, clean_v1); Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ... (sc-d49d61fc4803b680, clean_v1); R.L. Kalathia & Co vs State Of Gujarat (sc-efbf193a24e75f12, clean_v1)"
+  ],
+  "authorities": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to t"
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "The Supreme Court found no infirmity in the impugned judgment of the High Court of Kerala and accordingly dismissed the appeal with no costs awarded."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "The Supreme Court allowed the civil appeal with no order as to costs. It set aside the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 and res"
+    }
+  ],
+  "approach": "sequential_pipeline",
+  "case_id": "T1-C1",
+  "trace": [
+    {
+      "ts": 0.0,
+      "kind": "model_call",
+      "name": "plan"
+    },
+    {
+      "ts": 0.0,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-petition",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "no due certificate full and final settlement payment claim",
+        "profile": "plain",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.0695,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "no due certificate full and final settlement payment claim",
+        "profile": "metadata",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.2541,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "final bill accepted damages prove acceptable materials",
+        "profile": "plain",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.3263,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "final bill accepted damages prove acceptable materials",
+        "profile": "metadata",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.5219,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.5219,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.5219,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-d49d61fc4803b680"
+      }
+    },
+    {
+      "ts": 0.5219,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-d49d61fc4803b680"
+      }
+    },
+    {
+      "ts": 0.5219,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.522,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.5225,
+      "kind": "decision",
+      "name": "replan_new_input",
+      "detail": "new response v2 and meeting v2 observed"
+    },
+    {
+      "ts": 0.5225,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.5225,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-meeting",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.5227,
+      "kind": "decision",
+      "name": "defer_hearing_unknown",
+      "detail": "no court notice; hearing unknown"
+    }
+  ],
+  "tasks": [],
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 14,
+    "input_tokens": 427,
+    "output_tokens": 585,
+    "elapsed_seconds": 0.5227,
+    "model": "offline-rules-v1/standard (no LLM key configured)",
+    "cost": null
+  },
+  "quality": {
+    "needed_capabilities": [
+      "read permitted client documents",
+      "search public library (retrieval profiles)",
+      "call supplied units",
+      "check hearing confirmation source",
+      "replan after new input",
+      "draft grounded brief"
+    ],
+    "selected_capabilities": [
+      "call supplied units",
+      "check hearing confirmation source",
+      "draft grounded brief",
+      "read permitted client documents",
+      "replan after new input",
+      "search public library (retrieval profiles)"
+    ],
+    "needed_found": 6,
+    "needed_total": 6,
+    "useful_selections": 14,
+    "all_selections": 14,
+    "redundant_tool_calls": 0,
+    "plan_error_count": 0,
+    "plan_errors": [],
+    "plan_error_rate": 0.0
+  },
+  "checks": {
+    "passed": 8,
+    "total": 8,
+    "rows": [
+      {
+        "check": "parties_and_claim",
+        "passed": true
+      },
+      {
+        "check": "competing_accounts",
+        "passed": true
+      },
+      {
+        "check": "certificate_dispute",
+        "passed": true
+      },
+      {
+        "check": "hearing_unknown",
+        "passed": true
+      },
+      {
+        "check": "authorities_clean_v1",
+        "passed": true
+      },
+      {
+        "check": "missing_evidence",
+        "passed": true
+      },
+      {
+        "check": "updated_with_new_input",
+        "passed": true
+      },
+      {
+        "check": "decisions_and_stop",
+        "passed": true
+      }
+    ],
+    "task_success": true
+  }
+}

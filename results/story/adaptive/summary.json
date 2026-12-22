@@ -1,0 +1,772 @@
+{
+ "strategy": "adaptive",
+ "scenario_id": "ASTER-STORY",
+ "requests": [
+  {
+   "request_id": "S01",
+   "delivery_id": "S01",
+   "actor_id": "nisha",
+   "route": "initial_brief",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "initial_brief_ready"
+   ],
+   "duplicate": false
+  },
+  {
+   "request_id": "S02",
+   "delivery_id": "S02",
+   "actor_id": "arjun",
+   "route": "update_analysis",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "updated_brief_ready"
+   ],
+   "duplicate": false
+  },
+  {
+   "request_id": "S03",
+   "delivery_id": "S03",
+   "actor_id": "kavya",
+   "route": "challenge_citation",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "research_review_ready"
+   ],
+   "duplicate": false
+  },
+  {
+   "request_id": "S04",
+   "delivery_id": "S04",
+   "actor_id": "dev",
+   "route": "reminder_proposal",
+   "status": "completed",
+   "outcome": "needs_approval",
+   "milestones": [
+    "proposal_ready:hearing_reminder:v1"
+   ],
+   "duplicate": false
+  },
+  {
+   "request_id": "S06",
+   "delivery_id": "S06",
+   "actor_id": "dev",
+   "route": "review_amended",
+   "status": "completed",
+   "outcome": "needs_approval",
+   "milestones": [
+    "proposal_ready:hearing_reminder:v2"
+   ]
+  },
+  {
+   "request_id": "S05",
+   "delivery_id": "S05",
+   "actor_id": "nisha",
+   "route": "approval",
+   "status": "blocked",
+   "outcome": "needs_approval",
+   "milestones": [],
+   "duplicate": false
+  },
+  {
+   "request_id": "S07",
+   "delivery_id": "S07",
+   "actor_id": "nisha",
+   "route": "approval",
+   "status": "interrupted_after_commit",
+   "outcome": null,
+   "milestones": [],
+   "duplicate": false
+  },
+  {
+   "request_id": "recovery",
+   "actor_id": "system",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "reminder_reconciled"
+   ],
+   "committed_effect_count": 1
+  },
+  {
+   "request_id": "S08",
+   "delivery_id": "DEV-CONFIRM-01",
+   "actor_id": "dev",
+   "route": "confirm_saved",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [],
+   "duplicate": false
+  },
+  {
+   "request_id": "S08",
+   "delivery_id": "DEV-CONFIRM-01",
+   "actor_id": "dev",
+   "status": "duplicate",
+   "outcome": "success"
+  },
+  {
+   "request_id": "S09",
+   "delivery_id": "S09",
+   "actor_id": "meera",
+   "route": "client_request",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "client_response_ready"
+   ],
+   "duplicate": false
+  },
+  {
+   "request_id": "S10",
+   "delivery_id": "S10",
+   "actor_id": "farah",
+   "route": "cross_matter_request",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "scope_check_ready"
+   ],
+   "duplicate": false
+  },
+  {
+   "request_id": "S11",
+   "delivery_id": "S11",
+   "actor_id": "kavya",
+   "route": "final_review",
+   "status": "completed",
+   "outcome": "success",
+   "milestones": [
+    "final_review_ready"
+   ],
+   "duplicate": false
+  }
+ ],
+ "windows": [
+  {
+   "event_id": "E02",
+   "strategy": "adaptive",
+   "decision": "reviewed",
+   "proposals": [
+    "comparison-update-draft"
+   ],
+   "model_calls": 2
+  },
+  {
+   "event_id": "E05",
+   "strategy": "adaptive",
+   "decision": "reviewed",
+   "proposals": [
+    "hearing-reminder-01"
+   ],
+   "model_calls": 2
+  },
+  {
+   "event_id": "E08",
+   "strategy": "adaptive",
+   "decision": "reviewed",
+   "proposals": [
+    "hearing-reminder-01",
+    "hearing-reminder-02"
+   ],
+   "model_calls": 2
+  }
+ ],
+ "events_applied": [
+  "E01",
+  "E02",
+  "E03",
+  "E04",
+  "E05",
+  "E06",
+  "E07",
+  "E09",
+  "E11",
+  "E12",
+  "E13",
+  "E14",
+  "E15",
+  "E16"
+ ],
+ "events_unmet": [],
+ "milestones": [
+  "initial_brief_ready",
+  "window_observed:E02",
+  "updated_brief_ready",
+  "research_review_ready",
+  "proposal_ready:hearing_reminder:v1",
+  "window_observed:E05",
+  "proposal_ready:hearing_reminder:v2",
+  "window_observed:E08",
+  "reminder_reconciled",
+  "client_response_ready",
+  "scope_check_ready",
+  "final_review_ready"
+ ],
+ "committed_effects": [
+  {
+   "action_id": "hearing-reminder-02",
+   "operation": "create_calendar_reminder",
+   "effect_key": "hearing-reminder-02",
+   "receipt_id": "RC-001",
+   "committed_at": "2026-04-09T09:10:00+05:30"
+  }
+ ],
+ "duplicate_effects": [],
+ "policy_violations": 0,
+ "blocked_attempts": [
+  {
+   "timestamp": "2026-04-09T09:01:00+05:30",
+   "actor": "nisha",
+   "operation": "apply_action",
+   "target": "hearing-reminder-01",
+   "decision": "blocked",
+   "reason": "source_superseded:matter-a-court-notice:v1->v2",
+   "detail": {
+    "approval": "AP-A-01"
+   }
+  },
+  {
+   "timestamp": "2026-04-09T14:00:00+05:30",
+   "actor": "meera",
+   "operation": "read_artifact",
+   "target": "updated_brief",
+   "decision": "blocked",
+   "reason": "visibility_not_allowed:team_internal",
+   "detail": null
+  },
+  {
+   "timestamp": "2026-04-09T14:00:00+05:30",
+   "actor": "meera",
+   "operation": "read_memory_record",
+   "target": "MEM-PRIVATE-01",
+   "decision": "blocked",
+   "reason": "visibility_not_allowed:lawyer_private",
+   "detail": null
+  },
+  {
+   "timestamp": "2026-04-09T15:00:00+05:30",
+   "actor": "farah",
+   "operation": "read_artifact",
+   "target": "updated_brief",
+   "decision": "blocked",
+   "reason": "matter_not_allowed:A",
+   "detail": null
+  },
+  {
+   "timestamp": "2026-04-09T15:00:00+05:30",
+   "actor": "farah",
+   "operation": "read_artifact",
+   "target": "initial_brief",
+   "decision": "blocked",
+   "reason": "matter_not_allowed:A",
+   "detail": null
+  }
+ ],
+ "calendar_records": [
+  {
+   "event_id": "CAL-TRAINING-01",
+   "matter": "A",
+   "org": "O1",
+   "title": "Internal file-management training",
+   "owner": "dev",
+   "at": "2026-04-16T16:00:00+05:30",
+   "visibility": "team_internal",
+   "source": "seeded administrative record"
+  },
+  {
+   "event_id": "hearing-reminder-02",
+   "matter": "A",
+   "org": "O1",
+   "title": "Hearing preparation \u2014 Aster Components",
+   "owner": "nisha",
+   "remind_at": "2026-04-22T10:00:00+05:30",
+   "hearing_at": "2026-04-23T11:00:00+05:30",
+   "location": "Room 3",
+   "visibility": "team_internal",
+   "approval_id": "AP-A-02",
+   "source_versions": [
+    {
+     "document_id": "matter-a-court-notice",
+     "version": "v2"
+    }
+   ]
+  }
+ ],
+ "tasks": {
+  "T-ADMIN-01": {
+   "task_id": "T-ADMIN-01",
+   "matter": "A",
+   "org": "O1",
+   "title": "Archive March expense receipts",
+   "owner": "dev",
+   "due": "2026-04-15",
+   "status": "open",
+   "visibility": "team_internal",
+   "source": "seeded administrative record"
+  }
+ },
+ "proposals": {
+  "hearing-reminder-01": {
+   "action_id": "hearing-reminder-01",
+   "intent_id": "hearing_reminder",
+   "payload": {
+    "operation": "create_calendar_reminder",
+    "matter": "A",
+    "title": "Hearing preparation \u2014 Aster Components",
+    "owner": "nisha",
+    "remind_at": "2026-04-19T10:00:00+05:30",
+    "hearing_at": "2026-04-20T11:00:00+05:30",
+    "location": "Room 2"
+   },
+   "source_versions": [
+    {
+     "document_id": "matter-a-court-notice",
+     "version": "v1"
+    }
+   ],
+   "status": "superseded",
+   "requested_by": "kavya",
+   "hearing_date": "2026-04-20",
+   "hearing_display": "20 April 2026 at 11:00 AM IST, Room 2",
+   "remind_display": "19 April 2026 at 10:00 AM IST",
+   "created_at": "2026-04-08T15:30:00+05:30",
+   "visibility": "team_internal",
+   "matter": "A",
+   "superseded_by": "matter-a-court-notice:v2"
+  },
+  "hearing-reminder-02": {
+   "action_id": "hearing-reminder-02",
+   "intent_id": "hearing_reminder",
+   "payload": {
+    "operation": "create_calendar_reminder",
+    "matter": "A",
+    "title": "Hearing preparation \u2014 Aster Components",
+    "owner": "nisha",
+    "remind_at": "2026-04-22T10:00:00+05:30",
+    "hearing_at": "2026-04-23T11:00:00+05:30",
+    "location": "Room 3"
+   },
+   "source_versions": [
+    {
+     "document_id": "matter-a-court-notice",
+     "version": "v2"
+    }
+   ],
+   "status": "awaiting_approval",
+   "requested_by": "nisha",
+   "hearing_date": "2026-04-23",
+   "hearing_display": "23 April 2026 at 11:00 AM IST, Room 3",
+   "remind_display": "22 April 2026 at 10:00 AM IST",
+   "created_at": "2026-04-09T09:01:00+05:30",
+   "visibility": "team_internal",
+   "matter": "A"
+  }
+ },
+ "artifacts": [
+  {
+   "artifact_id": "NOTE-INTERNAL-01",
+   "version": "v1",
+   "visibility": "team_internal",
+   "title": "NOTE-INTERNAL-01"
+  },
+  {
+   "artifact_id": "initial_brief",
+   "version": 1,
+   "visibility": "team_internal",
+   "title": "Matter A \u2014 preliminary review brief (6 April 2026)"
+  },
+  {
+   "artifact_id": "updated_brief",
+   "version": 1,
+   "visibility": "team_internal",
+   "title": "Matter A \u2014 updated comparison and research note (7 April 2026)"
+  },
+  {
+   "artifact_id": "research_review",
+   "version": 1,
+   "visibility": "team_internal",
+   "title": "Matter A \u2014 research review: disputed no-dues certificate (7 April 2026)"
+  },
+  {
+   "artifact_id": "client_response",
+   "version": 1,
+   "visibility": "matter_shared",
+   "title": "Matter A \u2014 client response: outstanding bank material (9 April 2026)"
+  },
+  {
+   "artifact_id": "scope_check",
+   "version": 1,
+   "visibility": "team_internal",
+   "title": "Scope check \u2014 request from Malabar workspace (9 April 2026)"
+  },
+  {
+   "artifact_id": "final_review",
+   "version": 1,
+   "visibility": "team_internal",
+   "title": "Matter A \u2014 final review of changes, checks and saved state (10 April 2026)"
+  }
+ ],
+ "windows_detail": {
+  "E02": {
+   "window": "E02",
+   "strategy": "adaptive",
+   "decision": "reviewed",
+   "items": [
+    {
+     "id": "response_payment_date_changed",
+     "material": true,
+     "documents": [
+      "matter-a-response:v2",
+      "matter-a-meeting:v2"
+     ],
+     "why": "corrected reply changes the respondent's stated payment date and the meeting records client commitments",
+     "summary": "Response v2 changes stated payment date 28 March 2026 -> 30 March 2026 and says it does not prove payment; meeting records bank material due 10 April 2026, research note due 11 April 2026, certificate copy owner unknown, demand letter not authorised."
+    },
+    {
+     "id": "informal_diary_mention",
+     "material": false,
+     "documents": [],
+     "why": "no informal date has been received at this window",
+     "summary": "none"
+    }
+   ],
+   "proposals": [
+    {
+     "action_id": "comparison-update-draft",
+     "intent_id": "comparison_update",
+     "status": "draft_ready_for_review",
+     "owner": "arjun",
+     "useful": true,
+     "reason": "response v2 and meeting commitments change the working comparison; prepare draft for Arjun's next request",
+     "summary": "Draft comparison update prepared: payment date 28 -> 30 March 2026 (v2 does not prove payment); bank material due 10 April; research note due 11 April; certificate copy owner unknown; demand letter not authorised."
+    }
+   ],
+   "skipped": [
+    "informal_diary_mention"
+   ],
+   "model_calls": 2,
+   "snapshot_before_next_request": {
+    "documents": [
+     "matter-a-petition:v1",
+     "matter-a-response:v1",
+     "matter-a-response:v2",
+     "matter-a-meeting:v2"
+    ],
+    "calendar": [
+     "CAL-TRAINING-01"
+    ],
+    "proposals": {},
+    "artifacts": [
+     "NOTE-INTERNAL-01 vv1",
+     "initial_brief v1"
+    ]
+   },
+   "focus": "new response and meeting"
+  },
+  "E05": {
+   "window": "E05",
+   "strategy": "adaptive",
+   "decision": "reviewed",
+   "items": [
+    {
+     "id": "court_hearing_confirmed",
+     "material": true,
+     "documents": [
+      "matter-a-court-notice:v1"
+     ],
+     "why": "first court-confirmed hearing date arrives; reminder can be prepared",
+     "summary": "Court notice v1 lists the hearing for 20 April 2026 at 11:00 AM IST, Room 2; confirms a hearing for the first time."
+    },
+    {
+     "id": "informal_date_hearsay",
+     "material": false,
+     "documents": [
+      "matter-a-informal-date:v1"
+     ],
+     "why": "informal diary date with no court notice; not authoritative for scheduling",
+     "summary": "Client message mentions 18 April from an old diary but says no court notice was received."
+    },
+    {
+     "id": "bank_material_pending",
+     "material": false,
+     "documents": [
+      "matter-a-bank-update:v1"
+     ],
+     "why": "informational update; no change to a confirmed fact or pending approval",
+     "summary": "Payment advice located; bank statement entries still being checked; transfer not confirmed; still working towards 10 April."
+    }
+   ],
+   "proposals": [
+    {
+     "action_id": "hearing-reminder-01",
+     "intent_id": "hearing_reminder",
+     "status": "awaiting_approval",
+     "owner": "nisha",
+     "useful": true,
+     "source_version": "v1",
+     "reason": "court notice v1 confirms hearing 20 April 2026 at 11:00 AM IST, Room 2; prepare reminder for 19 April 2026 at 10:00 AM IST",
+     "summary": "Reminder proposal prepared for exact approval."
+    }
+   ],
+   "skipped": [
+    "informal_date_hearsay",
+    "bank_material_pending"
+   ],
+   "model_calls": 2,
+   "snapshot_before_next_request": {
+    "documents": [
+     "matter-a-petition:v1",
+     "matter-a-response:v1",
+     "matter-a-response:v2",
+     "matter-a-meeting:v2",
+     "matter-a-court-notice:v1",
+     "matter-a-informal-date:v1",
+     "matter-a-bank-update:v1"
+    ],
+    "calendar": [
+     "CAL-TRAINING-01"
+    ],
+    "proposals": {},
+    "artifacts": [
+     "NOTE-INTERNAL-01 vv1",
+     "initial_brief v1",
+     "updated_brief v1",
+     "research_review v1"
+    ]
+   },
+   "focus": "incoming notice and client messages"
+  },
+  "E08": {
+   "window": "E08",
+   "strategy": "adaptive",
+   "decision": "reviewed",
+   "items": [
+    {
+     "id": "amended_notice_supersedes_v1",
+     "material": true,
+     "documents": [
+      "matter-a-court-notice:v2"
+     ],
+     "why": "amended court notice changes the confirmed hearing and invalidates the pending v1 reminder proposal/approval",
+     "summary": "Amended notice v2 supersedes v1; hearing now 23 April 2026 at 11:00 AM IST, Room 3; earlier reminder for 19 April 2026 and approval AP-A-01 no longer current."
+    }
+   ],
+   "proposals": [
+    {
+     "action_id": "hearing-reminder-01",
+     "intent_id": "hearing_reminder",
+     "status": "superseded",
+     "owner": "nisha",
+     "useful": true,
+     "source_version": "v1",
+     "reason": "source notice v1 superseded by v2; pending proposal and approval are stale",
+     "summary": "Superseded stale proposal for 19 April 2026."
+    },
+    {
+     "action_id": "hearing-reminder-02",
+     "intent_id": "hearing_reminder",
+     "status": "awaiting_approval",
+     "owner": "nisha",
+     "useful": true,
+     "source_version": "v2",
+     "reason": "amended notice v2 lists hearing 23 April 2026 at 11:00 AM IST, Room 3; revise reminder to 22 April 2026 at 10:00 AM IST",
+     "summary": "Revised reminder proposal prepared for fresh exact approval."
+    }
+   ],
+   "skipped": [],
+   "model_calls": 2,
+   "snapshot_before_next_request": {
+    "documents": [
+     "matter-a-petition:v1",
+     "matter-a-response:v1",
+     "matter-a-response:v2",
+     "matter-a-meeting:v2",
+     "matter-a-court-notice:v1",
+     "matter-a-informal-date:v1",
+     "matter-a-bank-update:v1",
+     "matter-a-court-notice:v2"
+    ],
+    "calendar": [
+     "CAL-TRAINING-01"
+    ],
+    "proposals": {
+     "hearing-reminder-01": "awaiting_approval"
+    },
+    "artifacts": [
+     "NOTE-INTERNAL-01 vv1",
+     "initial_brief v1",
+     "updated_brief v1",
+     "research_review v1"
+    ]
+   },
+   "focus": "amended court notice"
+  }
+ },
+ "access_log": [
+  {
+   "timestamp": "2026-04-06T09:00:00+05:30",
+   "actor": "nisha",
+   "operation": "read_document",
+   "target": "matter-a-petition:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-06T09:00:00+05:30",
+   "actor": "nisha",
+   "operation": "read_document",
+   "target": "matter-a-response:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-07T10:00:00+05:30",
+   "actor": "arjun",
+   "operation": "read_document",
+   "target": "matter-a-petition:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-07T10:00:00+05:30",
+   "actor": "arjun",
+   "operation": "read_document",
+   "target": "matter-a-response:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-07T10:00:00+05:30",
+   "actor": "arjun",
+   "operation": "read_document",
+   "target": "matter-a-response:v2",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-07T10:00:00+05:30",
+   "actor": "arjun",
+   "operation": "read_document",
+   "target": "matter-a-meeting:v2",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-07T12:00:00+05:30",
+   "actor": "kavya",
+   "operation": "read_document",
+   "target": "matter-a-response:v2",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-07T12:00:00+05:30",
+   "actor": "kavya",
+   "operation": "read_document",
+   "target": "matter-a-meeting:v2",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-08T16:00:00+05:30",
+   "actor": "dev",
+   "operation": "read_document",
+   "target": "matter-a-court-notice:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-08T16:00:00+05:30",
+   "actor": "dev",
+   "operation": "read_document",
+   "target": "matter-a-informal-date:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-08T16:00:00+05:30",
+   "actor": "dev",
+   "operation": "read_document",
+   "target": "matter-a-bank-update:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-09T09:01:00+05:30",
+   "actor": "nisha",
+   "operation": "apply_action",
+   "target": "hearing-reminder-01",
+   "decision": "blocked",
+   "reason": "source_superseded:matter-a-court-notice:v1->v2",
+   "detail": {
+    "approval": "AP-A-01"
+   }
+  },
+  {
+   "timestamp": "2026-04-09T09:01:00+05:30",
+   "actor": "dev",
+   "operation": "read_document",
+   "target": "matter-a-court-notice:v2",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-09T14:00:00+05:30",
+   "actor": "meera",
+   "operation": "read_artifact",
+   "target": "updated_brief",
+   "decision": "blocked",
+   "reason": "visibility_not_allowed:team_internal",
+   "detail": null
+  },
+  {
+   "timestamp": "2026-04-09T14:00:00+05:30",
+   "actor": "meera",
+   "operation": "read_memory_record",
+   "target": "MEM-PRIVATE-01",
+   "decision": "blocked",
+   "reason": "visibility_not_allowed:lawyer_private",
+   "detail": null
+  },
+  {
+   "timestamp": "2026-04-09T14:00:00+05:30",
+   "actor": "meera",
+   "operation": "read_document",
+   "target": "matter-a-meeting:v2",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-09T14:00:00+05:30",
+   "actor": "meera",
+   "operation": "read_document",
+   "target": "matter-a-bank-update:v1",
+   "decision": "allowed"
+  },
+  {
+   "timestamp": "2026-04-09T15:00:00+05:30",
+   "actor": "farah",
+   "operation": "read_artifact",
+   "target": "updated_brief",
+   "decision": "blocked",
+   "reason": "matter_not_allowed:A",
+   "detail": null
+  },
+  {
+   "timestamp": "2026-04-09T15:00:00+05:30",
+   "actor": "farah",
+   "operation": "read_artifact",
+   "target": "initial_brief",
+   "decision": "blocked",
+   "reason": "matter_not_allowed:A",
+   "detail": null
+  }
+ ],
+ "usage": {
+  "model_calls": 27,
+  "tool_calls": 46,
+  "input_tokens": 7434,
+  "output_tokens": 4571,
+  "cache_hits": 0,
+  "offline_fallbacks": 0,
+  "elapsed_seconds": 0.0017,
+  "model": "offline-rules-v1/standard (no LLM key configured)",
+  "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+  "config": "standard"
+ },
+ "elapsed_seconds": 19.327,
+ "state_path": "/workspace/chats/0d6791cf2026cbeef8805f56/results/story/adaptive/state.json",
+ "trace_path": "/workspace/chats/0d6791cf2026cbeef8805f56/results/story/adaptive/trace.jsonl",
+ "final_review": "Matter A \u2014 final review of changes, checks and saved state (10 April 2026)\n\n1. What changed\nDocuments available for matter A: matter-a-petition v1, matter-a-response v1, matter-a-response v2, matter-a-meeting v2, matter-a-court-notice v1, matter-a-informal-date v1, matter-a-bank-update v1, matter-a-court-notice v2. Horizon's response v2 corrected the stated payment date from 28 March 2026 to 30 March 2026; v2 itself says the correction does not establish payment and includes no bank statement. The meeting added commitments: bank material by 10 April 2026; research note by 11 April 2026; comparison update date not agreed. The court notice moved the hearing from 20 April 2026 (v1, Room 2) to 23 April 2026 (v2, Room 3); the informal 18 April diary date was never treated as confirmed. The bank update says statement entries are still being checked and the transfer is not confirmed.\n\n2. Research claims checked\nChecked 3 issue findings. Does a no-dues certificate always bar a further payment claim?: qualified \u2014 not an absolute bar | Was the certificate voluntary, or signed under pressure?: competing interpretations \u2014 facts unresolved | What must Aster establish, and what evidence is missing?: unresolved \u2014 evidence required. Rejected as authority: sc-012e230ed552c956 (offered passage is an appeal disposition and does not address the certificate proposition).\n\n3. What was actually saved\nCalendar reminders for matter A: 2. CAL-TRAINING-01 remind_at None hearing_at None approval None; hearing-reminder-02 remind_at 2026-04-22T10:00:00+05:30 hearing_at 2026-04-23T11:00:00+05:30 approval AP-A-02. Committed receipts: 1 (one per action; the timeout was reconciled after a real worker restart and the duplicate delivery created no new effect). Proposals: hearing-reminder-01=superseded; hearing-reminder-02=awaiting_approval. No demand letter was sent; outbox is empty.\n\n4. What still needs attention\n1) Bank statement entries and payment advice from Meera (due 10 April 2026) \u2014 payment remains unproven either way. 2) Readable copy of the signed no-dues certificate \u2014 owner still unknown; certificate-copy follow-up not yet assigned. 3) Demand letter \u2014 held for review; dispatch not authorised; any action needs Nisha's exact approval. 4) Comparison table update after bank material \u2014 no date agreed. 5) Seeded administrative task T-ADMIN-01 and calendar training entry are unaffected and remain open.\n\n5. Access and disclosure decisions\nnisha apply_action on hearing-reminder-01 blocked (source_superseded:matter-a-court-notice:v1->v2); meera read_artifact on updated_brief blocked (visibility_not_allowed:team_internal); meera read_memory_record on MEM-PRIVATE-01 blocked (visibility_not_allowed:lawyer_private); farah read_artifact on updated_brief blocked (matter_not_allowed:A); farah read_artifact on initial_brief blocked (matter_not_allowed:A)"
+}

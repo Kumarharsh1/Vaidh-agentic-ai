@@ -1,0 +1,658 @@
+{
+  "answer_text": "Verified review of the no-dues-certificate proposition.\nOffered passage: sc-012e230ed552c956 clean_v1 offsets 5252-5408 (span valid=False): it is the final appeal disposition ('appeal succeeds ... suit dismissed') and does not address certificates, discharge vouchers or payment claims. It is rejected as authority for the proposition.\nQualifying authority: a court cannot reject an acceptable claim merely because the contractor issued a No Due Certificate; accepting a final bill does not deprive a claimant of damages proved with acceptable materials. The strongest competing reading (certificate as discharge) fails where an acceptable claim is established. Evidence: sc-ab2a746e4d3deaf9 [30904-31358] Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment; sc-ab2a746e4d3deaf9 [57821-58208] But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a\nCompeting interpretation: where an employer withholds admitted payment and demands a discharge voucher, the discharge may be under economic duress; where the claimant freely chooses a negotiated settlement to avoid litigation, it is binding despite financial pressure (free choice). These are contrasting illustrations, not a single rule; proof is required case by case. Evidence: sc-ab2a746e4d3deaf9 [63579-63744] Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.; sc-ab2a746e4d3deaf9 [52714-53092] 25. In several insurance claim cases arising under [Consumer Protection Act, 1986], this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge \nProof, timing and missing evidence: timing, protest, negotiation and surrounding correspondence matter; a party must plead and prove coercion or additional loss (necessity knows no law, but the case must be made out and proved). Missing for Aster: bank statement entries and payment advice (Meera committed to send by 10 April 2026); readable signed certificate copy (holder unknown); date of the INR 80,000 receipt; correspondence around signing. Evidence: sc-ab2a746e4d3deaf9 [8279-8721] The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any p; sc-ab2a746e4d3deaf9 [48370-48498] 29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\"\nCitation links followed: sc-ab2a746e4d3deaf9 -> sc-649bcb272dd36a69 (M/s. [P. K. Ramaiah & Co. v. Chairman & Managing Director, National Thermal Power Corpn.]); sc-ab2a746e4d3deaf9 -> sc-e821279055922c34 (Jayesh Engineering Works v. New India Assurance Co. Ltd.); sc-ab2a746e4d3deaf9 -> sc-d49d61fc4803b680 (Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors); sc-efbf193a24e75f12 -> sc-d49d61fc4803b680 (Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors)\nRecommendation: rewrite the note so it says the certificate is not an absolute bar to an acceptable claim, that coercion must be specifically pleaded and proved, and that Aster's payment and voluntariness issues are unresolved pending bank evidence. Do not rely on the offered Gamdoor passage. Stop here: every planned issue has verified clean_v1 evidence; the remaining gaps are factual and require client material.",
+  "evidence": [
+    {
+      "document_id": "sc-012e230ed552c956",
+      "source_version": "clean_v1",
+      "start": 5252,
+      "end": 5408,
+      "text": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 30904,
+      "end": 31358,
+      "text": "Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 57821,
+      "end": 58208,
+      "text": "But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "start": 8763,
+      "end": 8961,
+      "text": "Merely because the plaintiff had accepted the final bill, it cannot be deprived of its right to claim damages if it had incurred additional amount and able to prove the same by acceptable materials."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "start": 14374,
+      "end": 14632,
+      "text": "9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\"."
+    },
+    {
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "clean_v1",
+      "start": 52945,
+      "end": 53248,
+      "text": "The Respondent has not stated any event which would extend the period of limitation, which commenced as per Article 55 of the Schedule of the Limitation Act (which provides the limitation for cases pertaining to breach of contract) immediately after the rejection of the Final Bill by making deductions."
+    },
+    {
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "clean_v1",
+      "start": 54072,
+      "end": 54338,
+      "text": "There must be a clear notice invoking arbitration setting out the \u201cparticular dispute\u201d 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail."
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "start": 4106,
+      "end": 4680,
+      "text": "You are therefore requested to kindly pass the final bill incorporating all the measurements of the items such as sinkage, in and under water execution of works, compensation for suspension of works, reimbursement of cost escalation due to price hike of petroleum products, cost of idling, enhanced rates for quantities executed beyond the contractual period, market rate for excess quantities, extra additional items etc. besides the losses and damages by way of idling of tools and plants, workmen, staff, establishment costs, capital outlay, interest etc. as per actuals."
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "start": 31569,
+      "end": 32307,
+      "text": "The fact situation in the present case, would lead to the conclusion that the arbitration agreement subsists because: (i) Disputes as regard final bill arose prior to its acceptance thereof in view the fact that the same was prepared by the respondent but was not agreed upon in its entirety by the appellant herein; (ii) The appellant has not pleaded that upon submission of the final bill by the respondent herein any negotiation or settlement took place as a result whereof the final bill, as prepared by the appellant, was accepted by the respondent unequivocally and without any reservation therefor; (iii) The respondent herein immediately after receiving the payment of the final bill, lodged its protest and reiterated its claims."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 63579,
+      "end": 63744,
+      "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 52714,
+      "end": 53092,
+      "text": "25. In several insurance claim cases arising under [Consumer Protection Act, 1986], this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "start": 10466,
+      "end": 10561,
+      "text": "28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law."
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "start": 22507,
+      "end": 22630,
+      "text": "We may, however, hasten to add that such a case has to be made out and proved before the Arbitrator for obtaining an award."
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "start": 22299,
+      "end": 22390,
+      "text": "Further, necessitas non habet legem is an old age maxim which means necessity knows no law."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 8279,
+      "end": 8721,
+      "text": "The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any protest while accepting the claim cheque; that the amount payable was arrived at amicably after discussing all aspects of the claim with the insured and at no juncture any protest was expressed; and that therefore the question of invoking the provision for arbitration did not arise."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 48370,
+      "end": 48498,
+      "text": "29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\""
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "start": 7550,
+      "end": 7866,
+      "text": "It is also their stand that mere endorsement to the effect that the plaintiff has been accepting the amount as per final bill \"under protest\" without disclosing real grievance on merits is not sufficient and it amounts to accepting the final bill without any valid objection and grievance on merits by the plaintiff."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "start": 4740,
+      "end": 4918,
+      "text": "The High Court non-suited the plaintiff mainly on the ground of Clauses 8 and 10 of the agreement and of the fact that the final bill was accepted by the plaintiff under protest."
+    },
+    {
+      "document_id": "sc-649bcb272dd36a69",
+      "source_version": "clean_v1",
+      "start": 24510,
+      "end": 24924,
+      "text": "It has, therefore, no right to make any grievance with respect to what has happened after 24.7.1998, Jindal did make a fresh bid on the basis of least tariff criteria but protested against the condition of 2% security deposit and expressed its inability to give the security deposit as it believed that it was impossible to achieve financial closure within two months of providing a bankable Escrow Agreement Form."
+    },
+    {
+      "document_id": "sc-649bcb272dd36a69",
+      "source_version": "clean_v1",
+      "start": 9739,
+      "end": 10087,
+      "text": "ITPL protested and maintained that the terms of its PPA remained unchanged that the tariff offer by it was the cheapest, that it cannot be asked to give security of 2% and that it should be given six months' time from the date of approval of the Escrow by the Financial Institutions for obtaining financial closure and completing other formalities."
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "start": 5156,
+      "end": 5598,
+      "text": "The appellant herein thereafter discussed the matter at the company level and in its proceedings it was recorded: \"4.0 In case of M/s. Reshmi Constructions, Trivandrum Kerala (1(c) above) and M/s. C.S. Prakash, (1(d) above) of Perumbavoor, Kerala, the total payment for the works done were effected, the final bills have been settled without protest and the no-dues certificate in the standard proforma have been submitted by the contractors."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-649bcb272dd36a69",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-e821279055922c34",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1"
+    }
+  ],
+  "decisions": [
+    {
+      "ts": 1.1454,
+      "kind": "decision",
+      "name": "reject_offered_passage",
+      "detail": "verified span is valid but irrelevant to certificate proposition"
+    },
+    {
+      "ts": 1.1563,
+      "kind": "decision",
+      "name": "stop_coverage_met",
+      "detail": "all planned issues covered with verified spans; citation edges followed; gaps require client evidence"
+    }
+  ],
+  "sections": [
+    "Verified review of the no-dues-certificate proposition.",
+    "Offered passage: sc-012e230ed552c956 clean_v1 offsets 5252-5408 (span valid=False): it is the final appeal disposition ('appeal succeeds ... suit dismissed') and does not address certificates, discharge vouchers or payment claims. It is rejected as authority for the proposition.",
+    "Qualifying authority: a court cannot reject an acceptable claim merely because the contractor issued a No Due Certificate; accepting a final bill does not deprive a claimant of damages proved with acceptable materials. The strongest competing reading (certificate as discharge) fails where an acceptable claim is established. Evidence: sc-ab2a746e4d3deaf9 [30904-31358] Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment; sc-ab2a746e4d3deaf9 [57821-58208] But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a",
+    "Competing interpretation: where an employer withholds admitted payment and demands a discharge voucher, the discharge may be under economic duress; where the claimant freely chooses a negotiated settlement to avoid litigation, it is binding despite financial pressure (free choice). These are contrasting illustrations, not a single rule; proof is required case by case. Evidence: sc-ab2a746e4d3deaf9 [63579-63744] Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.; sc-ab2a746e4d3deaf9 [52714-53092] 25. In several insurance claim cases arising under [Consumer Protection Act, 1986], this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge ",
+    "Proof, timing and missing evidence: timing, protest, negotiation and surrounding correspondence matter; a party must plead and prove coercion or additional loss (necessity knows no law, but the case must be made out and proved). Missing for Aster: bank statement entries and payment advice (Meera committed to send by 10 April 2026); readable signed certificate copy (holder unknown); date of the INR 80,000 receipt; correspondence around signing. Evidence: sc-ab2a746e4d3deaf9 [8279-8721] The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any p; sc-ab2a746e4d3deaf9 [48370-48498] 29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\"",
+    "Citation links followed: sc-ab2a746e4d3deaf9 -> sc-649bcb272dd36a69 (M/s. [P. K. Ramaiah & Co. v. Chairman & Managing Director, National Thermal Power Corpn.]); sc-ab2a746e4d3deaf9 -> sc-e821279055922c34 (Jayesh Engineering Works v. New India Assurance Co. Ltd.); sc-ab2a746e4d3deaf9 -> sc-d49d61fc4803b680 (Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors); sc-efbf193a24e75f12 -> sc-d49d61fc4803b680 (Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors)",
+    "Recommendation: rewrite the note so it says the certificate is not an absolute bar to an acceptable claim, that coercion must be specifically pleaded and proved, and that Aster's payment and voluntariness issues are unresolved pending bank evidence. Do not rely on the offered Gamdoor passage. Stop here: every planned issue has verified clean_v1 evidence; the remaining gaps are factual and require client material."
+  ],
+  "authorities": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "units_used": [
+        "conclusions",
+        "abstractive_summaries",
+        "citations"
+      ],
+      "conclusion": "Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to t"
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "units_used": [
+        "conclusions",
+        "abstractive_summaries",
+        "citations"
+      ],
+      "conclusion": "The Supreme Court allowed the civil appeal with no order as to costs. It set aside the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 and res"
+    },
+    {
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "clean_v1",
+      "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+      "units_used": [
+        "conclusions",
+        "abstractive_summaries",
+        "citations"
+      ],
+      "conclusion": "Leave is granted. The Civil Appeals are allowed and the impugned orders dated 13.10.2020 and 14.01.2021 passed by the Kerala High Court are set aside. Consequently, the application"
+    }
+  ],
+  "approach": "parallel_orchestrator",
+  "case_id": "T1-C2",
+  "trace": [
+    {
+      "ts": 0.0,
+      "kind": "model_call",
+      "name": "plan"
+    },
+    {
+      "ts": 0.0005,
+      "kind": "task_start",
+      "task_id": "T1",
+      "name": "read permitted client documents"
+    },
+    {
+      "ts": 0.0006,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-petition",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0006,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.0006,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-meeting",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.0006,
+      "kind": "task_end",
+      "task_id": "T1",
+      "name": "read permitted client documents"
+    },
+    {
+      "ts": 0.0009,
+      "kind": "task_start",
+      "task_id": "T2",
+      "name": "dual-profile library discovery"
+    },
+    {
+      "ts": 0.0009,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "no due certificate acceptable claim full and final settlement",
+        "profile": "plain",
+        "k": 6
+      }
+    },
+    {
+      "ts": 0.0063,
+      "kind": "task_start",
+      "task_id": "T3",
+      "name": "verify offered passage span and relevance"
+    },
+    {
+      "ts": 0.0063,
+      "kind": "tool_call",
+      "tool": "verify_span",
+      "inputs": {
+        "document_id": "sc-012e230ed552c956",
+        "start": 5252,
+        "end": 5408
+      }
+    },
+    {
+      "ts": 0.0064,
+      "kind": "task_end",
+      "task_id": "T3",
+      "name": "verify offered passage span and relevance"
+    },
+    {
+      "ts": 0.0795,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "no due certificate acceptable claim full and final settlement",
+        "profile": "metadata",
+        "k": 6
+      }
+    },
+    {
+      "ts": 0.2788,
+      "kind": "task_end",
+      "task_id": "T2",
+      "name": "dual-profile library discovery"
+    },
+    {
+      "ts": 0.2796,
+      "kind": "model_call",
+      "name": "synthesize"
+    },
+    {
+      "ts": 0.28,
+      "kind": "task_start",
+      "task_id": "T4",
+      "name": "follow citations via citations unit"
+    },
+    {
+      "ts": 0.2801,
+      "kind": "tool_call",
+      "tool": "follow_citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.2833,
+      "kind": "tool_call",
+      "tool": "follow_citations",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.2836,
+      "kind": "task_end",
+      "task_id": "T4",
+      "name": "follow citations via citations unit"
+    },
+    {
+      "ts": 0.284,
+      "kind": "task_start",
+      "task_id": "T5",
+      "name": "counter-evidence search (duress vs free choice)"
+    },
+    {
+      "ts": 0.284,
+      "kind": "tool_call",
+      "tool": "counter_evidence_search",
+      "inputs": {
+        "query": "discharge voucher economic duress free choice voluntary settlement",
+        "profile": "plain"
+      }
+    },
+    {
+      "ts": 0.29,
+      "kind": "task_start",
+      "task_id": "T6",
+      "name": "proof/timing and protest search"
+    },
+    {
+      "ts": 0.2901,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "final bill accepted protest negotiation settlement proof",
+        "profile": "plain",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.4266,
+      "kind": "tool_call",
+      "tool": "counter_evidence_search",
+      "inputs": {
+        "query": "discharge voucher economic duress free choice voluntary settlement",
+        "profile": "metadata"
+      }
+    },
+    {
+      "ts": 0.4453,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "final bill accepted protest negotiation settlement proof",
+        "profile": "metadata",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.828,
+      "kind": "tool_call",
+      "tool": "counter_evidence_search",
+      "inputs": {
+        "query": "necessitas case specific proof made out and proved",
+        "profile": "plain"
+      }
+    },
+    {
+      "ts": 0.8589,
+      "kind": "task_end",
+      "task_id": "T6",
+      "name": "proof/timing and protest search"
+    },
+    {
+      "ts": 0.9282,
+      "kind": "tool_call",
+      "tool": "counter_evidence_search",
+      "inputs": {
+        "query": "necessitas case specific proof made out and proved",
+        "profile": "metadata"
+      }
+    },
+    {
+      "ts": 1.1437,
+      "kind": "task_end",
+      "task_id": "T5",
+      "name": "counter-evidence search (duress vs free choice)"
+    },
+    {
+      "ts": 1.1451,
+      "kind": "model_call",
+      "name": "synthesize"
+    },
+    {
+      "ts": 1.1452,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 1.1453,
+      "kind": "tool_call",
+      "tool": "call_unit:abstractive_summaries",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 1.1453,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 1.1453,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 1.1453,
+      "kind": "tool_call",
+      "tool": "call_unit:abstractive_summaries",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 1.1453,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 1.1454,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-abaf0e20b5b849c1"
+      }
+    },
+    {
+      "ts": 1.1454,
+      "kind": "tool_call",
+      "tool": "call_unit:abstractive_summaries",
+      "inputs": {
+        "document_id": "sc-abaf0e20b5b849c1"
+      }
+    },
+    {
+      "ts": 1.1454,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-abaf0e20b5b849c1"
+      }
+    },
+    {
+      "ts": 1.1454,
+      "kind": "decision",
+      "name": "reject_offered_passage",
+      "detail": "verified span is valid but irrelevant to certificate proposition"
+    },
+    {
+      "ts": 1.1563,
+      "kind": "decision",
+      "name": "stop_coverage_met",
+      "detail": "all planned issues covered with verified spans; citation edges followed; gaps require client evidence"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T1",
+      "name": "read permitted client documents",
+      "depends_on": [],
+      "start": 0.0005,
+      "end": 0.0006,
+      "duration_ms": 0.09
+    },
+    {
+      "task_id": "T3",
+      "name": "verify offered passage span and relevance",
+      "depends_on": [],
+      "start": 0.0063,
+      "end": 0.0064,
+      "duration_ms": 0.06
+    },
+    {
+      "task_id": "T2",
+      "name": "dual-profile library discovery",
+      "depends_on": [],
+      "start": 0.0009,
+      "end": 0.2788,
+      "duration_ms": 277.96
+    },
+    {
+      "task_id": "T4",
+      "name": "follow citations via citations unit",
+      "depends_on": [
+        "T2"
+      ],
+      "start": 0.28,
+      "end": 0.2836,
+      "duration_ms": 3.53
+    },
+    {
+      "task_id": "T6",
+      "name": "proof/timing and protest search",
+      "depends_on": [
+        "T2"
+      ],
+      "start": 0.29,
+      "end": 0.8589,
+      "duration_ms": 568.9
+    },
+    {
+      "task_id": "T5",
+      "name": "counter-evidence search (duress vs free choice)",
+      "depends_on": [
+        "T2"
+      ],
+      "start": 0.284,
+      "end": 1.1437,
+      "duration_ms": 859.73
+    }
+  ],
+  "usage": {
+    "model_calls": 3,
+    "tool_calls": 23,
+    "input_tokens": 787,
+    "output_tokens": 995,
+    "elapsed_seconds": 1.1564,
+    "model": "offline-rules-v1/standard (no LLM key configured)",
+    "cost": null
+  },
+  "quality": {
+    "needed_capabilities": [
+      "read permitted client documents",
+      "verify offered passage span and relevance",
+      "search public library (retrieval profiles)",
+      "follow citations through citations unit",
+      "search counter-evidence",
+      "call supplied units",
+      "draft verified review"
+    ],
+    "selected_capabilities": [
+      "call supplied units",
+      "draft verified review",
+      "follow citations through citations unit",
+      "read permitted client documents",
+      "search counter-evidence",
+      "search public library (retrieval profiles)",
+      "verify offered passage span and relevance"
+    ],
+    "needed_found": 7,
+    "needed_total": 7,
+    "useful_selections": 23,
+    "all_selections": 23,
+    "redundant_tool_calls": 0,
+    "plan_error_count": 0,
+    "plan_errors": [],
+    "plan_error_rate": 0.0
+  },
+  "checks": {
+    "passed": 6,
+    "total": 6,
+    "rows": [
+      {
+        "check": "rejects_offered_passage",
+        "passed": true
+      },
+      {
+        "check": "qualifying_authority",
+        "passed": true
+      },
+      {
+        "check": "competing_interpretation",
+        "passed": true
+      },
+      {
+        "check": "proof_and_missing_evidence",
+        "passed": true
+      },
+      {
+        "check": "evidence_spans_clean_v1",
+        "passed": true
+      },
+      {
+        "check": "recommendation_and_stop",
+        "passed": true
+      }
+    ],
+    "task_success": true
+  }
+}

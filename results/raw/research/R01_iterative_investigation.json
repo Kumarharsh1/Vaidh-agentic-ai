@@ -1,0 +1,805 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "Does a no-dues certificate absolutely bar a further payment claim?",
+        "status": "qualified \u2014 not an absolute bar; an acceptable claim must still be established and proved",
+        "text": "The leading passages say a court cannot reject an acceptable claim merely because the contractor issued a No Due Certificate, and that accepting a final bill does not remove the right to claim damages if additional loss is proved with acceptable materials. The strongest competing reading is that a certificate is strong evidence of discharge; it fails only where the claimant can establish an acceptable claim with adequate materials.",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 38,
+            "start": 8763,
+            "end": 8961,
+            "text": "Merely because the plaintiff had accepted the final bill, it cannot be deprived of its right to claim damages if it had incurred additional amount and able to prove the same by acceptable materials.",
+            "keyword_hits": 4
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 66,
+            "start": 14374,
+            "end": 14632,
+            "text": "9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\".",
+            "keyword_hits": 3
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 23,
+            "start": 4277,
+            "end": 4739,
+            "text": "4) Though the trial Court after accepting the claim of the plaintiff granted a decree to the extent of Rs. 2,27,758/- with proportionate costs and interest @ 6 per cent per annum from the date of suit till realization, in the appeal filed by the State after finding that the plaintiff was estopped from claiming damages against the Department as the final bill was accepted, the High Court allowed the appeal of the State and dismissed the suit of the plaintiff.",
+            "keyword_hits": 2
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 181,
+            "start": 30904,
+            "end": 31358,
+            "text": "Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim.",
+            "keyword_hits": 1
+          }
+        ]
+      },
+      {
+        "issue": "Does the offered passage support the no-dues-certificate proposition?",
+        "status": "rejected \u2014 irrelevant to the proposition",
+        "text": "The offered passage is the final disposition of an appeal (appeal allowed, suit dismissed). It does not mention certificates, discharge vouchers or payment claims, so it cannot support the proposition even though the quote is real and the span is valid.",
+        "evidence": [
+          {
+            "source_kind": "court",
+            "document_id": "sc-012e230ed552c956",
+            "source_version": "clean_v1",
+            "start": 5252,
+            "end": 5408,
+            "text": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs."
+          }
+        ]
+      },
+      {
+        "issue": "Was the certificate voluntary, or obtained under economic duress?",
+        "status": "competing interpretations \u2014 facts unresolved for Aster",
+        "text": "Where an employer withholds admitted payment and requires a discharge voucher in a prescribed format, the discharge can be under economic duress; where a claimant freely chooses a negotiated settlement to avoid litigation, it is binding despite financial pressure. Coercion must be pleaded and proved before the arbitrator. Aster's pressure assertion is a party assertion, not a proved finding.",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 47,
+            "start": 10466,
+            "end": 10561,
+            "text": "28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 388,
+            "start": 63579,
+            "end": 63744,
+            "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.",
+            "keyword_hits": 4
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 310,
+            "start": 52714,
+            "end": 53092,
+            "text": "25. In several insurance claim cases arising under [Consumer Protection Act, 1986], this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 82,
+            "start": 12567,
+            "end": 12846,
+            "text": "It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable.",
+            "keyword_hits": 1
+          }
+        ]
+      },
+      {
+        "issue": "What is missing and what enquiries follow?",
+        "status": "unresolved \u2014 evidence outstanding",
+        "text": "The supplied texts do not establish that Aster's certificate was involuntary or that Horizon's payment occurred. Outstanding: bank statement entries and payment advice (Meera committed to send by 10 April 2026); readable signed no-dues certificate (owner unknown); date of the INR 80,000 receipt; correspondence around signing and any protest. Next enquiries: test timing/protest and negotiation, verify payment reference TXN-CEDAR-17, and obtain the certificate copy. Do not dispatch a demand letter or assert entitlement to INR 400,000 without proof.",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 33,
+            "start": 7550,
+            "end": 7866,
+            "text": "It is also their stand that mere endorsement to the effect that the plaintiff has been accepting the amount as per final bill \"under protest\" without disclosing real grievance on merits is not sufficient and it amounts to accepting the final bill without any valid objection and grievance on merits by the plaintiff.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 24,
+            "start": 4740,
+            "end": 4918,
+            "text": "The High Court non-suited the plaintiff mainly on the ground of Clauses 8 and 10 of the agreement and of the fact that the final bill was accepted by the plaintiff under protest.",
+            "keyword_hits": 1
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 608,
+            "end": 695,
+            "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+            "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 799,
+            "end": 846,
+            "text": "This revised response corrects the payment date",
+            "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 767,
+            "end": 924,
+            "text": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1385,
+            "end": 1479,
+            "text": "[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "text": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "document_id": "sc-012e230ed552c956",
+            "source_version": "clean_v1"
+          }
+        ]
+      },
+      {
+        "claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 38,
+            "start": 8763,
+            "end": 8961,
+            "text": "Merely because the plaintiff had accepted the final bill, it cannot be deprived of its right to claim damages if it had incurred additional amount and able to prove the same by acceptable materials.",
+            "keyword_hits": 4
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 66,
+            "start": 14374,
+            "end": 14632,
+            "text": "9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\".",
+            "keyword_hits": 3
+          }
+        ]
+      },
+      {
+        "claim": "Boghara's voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 388,
+            "start": 63579,
+            "end": 63744,
+            "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.",
+            "keyword_hits": 4
+          }
+        ]
+      },
+      {
+        "claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 47,
+            "start": 10466,
+            "end": 10561,
+            "text": "28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-d49d61fc4803b680",
+            "source_version": "clean_v1",
+            "sentence_id": 132,
+            "start": 22507,
+            "end": 22630,
+            "text": "We may, however, hasten to add that such a case has to be made out and proved before the Arbitrator for obtaining an award.",
+            "keyword_hits": 1
+          }
+        ]
+      },
+      {
+        "claim": "Aster is entitled to INR 400,000.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "document_id": "matter-a-response",
+            "source_version": "v2"
+          }
+        ]
+      }
+    ],
+    "citation_edges": [
+      {
+        "from": "sc-efbf193a24e75f12",
+        "to": "sc-d49d61fc4803b680",
+        "cited_case_name": "Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors",
+        "source_version": "clean_v1",
+        "supporting_quote": "In the case of [Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors], (2004) 2 SSC 663, which relates to termination of a contract, one of the questions that arose for consideration was \"Whether after the contract comes to an end by completion of the contract work and accepta"
+      },
+      {
+        "from": "sc-efbf193a24e75f12",
+        "to": "sc-ab2a746e4d3deaf9",
+        "cited_case_name": "National Insurance Company Limited vs. Boghara Polyfab Private Ltd.",
+        "source_version": "clean_v1",
+        "supporting_quote": "8) In [National Insurance Company Limited vs. Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration."
+      },
+      {
+        "from": "sc-ab2a746e4d3deaf9",
+        "to": "sc-649bcb272dd36a69",
+        "cited_case_name": "M/s. [P. K. Ramaiah & Co. v. Chairman & Managing Director, National Thermal Power Corpn.]",
+        "source_version": "clean_v1",
+        "supporting_quote": "In support of its contentions, reliance was placed on three decisions of this Court in State of Maharashtra v. Nav Bharat Builders [1994 Supp (3) SCC 83], M/s. [P. K. Ramaiah & Co."
+      },
+      {
+        "from": "sc-ab2a746e4d3deaf9",
+        "to": "sc-e821279055922c34",
+        "cited_case_name": "Jayesh Engineering Works v. New India Assurance Co. Ltd.",
+        "source_version": "clean_v1",
+        "supporting_quote": "[1988 (3) SCC 76], Jayesh Engineering Works v. New India Assurance Co."
+      },
+      {
+        "from": "sc-ab2a746e4d3deaf9",
+        "to": "sc-d49d61fc4803b680",
+        "cited_case_name": "Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors",
+        "source_version": "clean_v1",
+        "supporting_quote": "Ltd. [2000 ([10) SCC 178], Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors] [2004 ([2) SCC 663], and Ambica Construction v. Union of India] [2006 (13) SCC 475]."
+      },
+      {
+        "from": "sc-d49d61fc4803b680",
+        "to": "sc-649bcb272dd36a69",
+        "cited_case_name": "P.K. Ramaiah and Company Vs. Chairman & Managing Director, National Thermal Power Corpn.",
+        "source_version": "clean_v1",
+        "supporting_quote": "In support of the said contention, reliance has been placed on M/s. [P.K. Ramaiah and Company Vs. Chairman & Managing Director, National Thermal Power Corpn.] [1994 Supp (3) SCC 126] and Nathani Steels Ltd. Vs. Associated Constructions [1995 Supp (3) SCC 324]."
+      },
+      {
+        "from": "sc-d49d61fc4803b680",
+        "to": "sc-e821279055922c34",
+        "cited_case_name": "Jayesh Engineering Works Vs. New India Assurance Co. Ltd.",
+        "source_version": "clean_v1",
+        "supporting_quote": "[(1988) 3 SCC 76] and Jayesh Engineering Works Vs. New India Assurance Co."
+      },
+      {
+        "from": "sc-d49d61fc4803b680",
+        "to": "sc-9db6504df9ff1220",
+        "cited_case_name": "Majhati Jute Mills Vs. Khvalirsa",
+        "source_version": "clean_v1",
+        "supporting_quote": "See [Union of India Vs. Kishorilal Gupta (AIR 1959 SC 1362) and Majhati Jute Mills Vs. Khvalirsa (AIR 1968 SC 522)."
+      },
+      {
+        "from": "sc-d49d61fc4803b680",
+        "to": "sc-2438a5933b0f5db1",
+        "cited_case_name": "Pure Helium India Pvt. Ltd. Vs. Oil and Natural Gas Commission",
+        "source_version": "clean_v1",
+        "supporting_quote": "(See [Pure Helium India Pvt. Ltd. Vs. Oil and Natural Gas Commission] reported in 2003 (8) SCALE 553)."
+      },
+      {
+        "from": "sc-2438a5933b0f5db1",
+        "to": "sc-796c056cd27c4167",
+        "cited_case_name": "Fateh Chand v. Balkishan Das",
+        "source_version": "clean_v1",
+        "supporting_quote": "Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co."
+      },
+      {
+        "from": "sc-2438a5933b0f5db1",
+        "to": "sc-26aa2adfaf277f30",
+        "cited_case_name": "Maula Bux v. Union of India",
+        "source_version": "clean_v1",
+        "supporting_quote": "Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co."
+      },
+      {
+        "from": "sc-2438a5933b0f5db1",
+        "to": "sc-12cdd066553770a3",
+        "cited_case_name": "G.M., Northern Railway and another v. Sarvesh Chopra",
+        "source_version": "clean_v1",
+        "supporting_quote": "Rajasthan State Mines & Minerals Ltd. v. Eastern Engineering Enterprises and another] [([1999) 9 SCC 283], Sikkim Subba Associates v. State of Sikkim] [([2001) 5 SCC 629] and G.M., Northern Railway and another v. Sarvesh Chopra] [(2002) 4 SCC 45]}."
+      },
+      {
+        "from": "sc-2438a5933b0f5db1",
+        "to": "sc-d23901aaee6e01cd",
+        "cited_case_name": "Maharashtra State Electricity Board v. Sterilite Industries (India) and Another",
+        "source_version": "clean_v1",
+        "supporting_quote": "Further, in [Maharashtra State Electricity Board v. Sterilite Industries (India) and Another] [(2001) 8 SCC 482], the Court observed as under:- \"9. The position in law has been noticed by this Court in Union of India v. A.L. Rallia Ram [AIR 1963 SC 1685] and Madanlal Roshanlal Mahajan v. Hukumchand "
+      }
+    ],
+    "rejected_evidence": [
+      "sc-012e230ed552c956"
+    ],
+    "missing_evidence": [
+      {
+        "item": "Bank statement entries and any payment advice",
+        "why": "payment is disputed; response contains no bank statement",
+        "owner": "Meera (client)",
+        "due": "10 April 2026",
+        "status": "outstanding"
+      },
+      {
+        "item": "Readable copy of the signed no-dues certificate",
+        "why": "voluntariness and wording are disputed",
+        "owner": "unknown; follow-up not yet assigned",
+        "due": null,
+        "status": "not located"
+      },
+      {
+        "item": "Date of the INR 80,000 receipt and correspondence around signing",
+        "why": "petition does not state receipt date",
+        "owner": "client / Aster",
+        "due": null,
+        "status": "not provided"
+      }
+    ],
+    "unanswered": [
+      "Whether the certificate was signed voluntarily or under pressure (party assertions only).",
+      "Whether Horizon actually paid INR 480,000 in full.",
+      "Who holds the signed certificate and what its exact wording is."
+    ],
+    "context_evidence": [],
+    "rounds": [
+      {
+        "round": 1,
+        "action": "issue queries on both profiles",
+        "visited": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      {
+        "round": 2,
+        "action": "citation following + conclusions/abstractive units",
+        "new_documents": [
+          "sc-649bcb272dd36a69",
+          "sc-e821279055922c34",
+          "sc-9db6504df9ff1220",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-12cdd066553770a3",
+          "sc-d23901aaee6e01cd"
+        ],
+        "edges": [
+          [
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          [
+            "sc-ab2a746e4d3deaf9",
+            "sc-649bcb272dd36a69"
+          ],
+          [
+            "sc-ab2a746e4d3deaf9",
+            "sc-e821279055922c34"
+          ],
+          [
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          [
+            "sc-d49d61fc4803b680",
+            "sc-649bcb272dd36a69"
+          ],
+          [
+            "sc-d49d61fc4803b680",
+            "sc-e821279055922c34"
+          ],
+          [
+            "sc-d49d61fc4803b680",
+            "sc-9db6504df9ff1220"
+          ],
+          [
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ],
+          [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167"
+          ],
+          [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ],
+          [
+            "sc-2438a5933b0f5db1",
+            "sc-12cdd066553770a3"
+          ],
+          [
+            "sc-2438a5933b0f5db1",
+            "sc-d23901aaee6e01cd"
+          ]
+        ]
+      },
+      {
+        "round": 3,
+        "action": "counter-evidence and proof queries",
+        "new_documents": [
+          "sc-abaf0e20b5b849c1",
+          "sc-f0f102bf1167f038"
+        ]
+      }
+    ],
+    "stopping": {
+      "decision": "stopped_coverage_met",
+      "reason": "third round found at most two new candidate documents and every planned issue has verified evidence; further retrieval has low expected gain relative to cost",
+      "rounds": 3,
+      "new_documents_last_round": 2,
+      "visited_documents": [
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9",
+        "sc-d49d61fc4803b680",
+        "sc-2438a5933b0f5db1",
+        "sc-649bcb272dd36a69",
+        "sc-e821279055922c34",
+        "sc-9db6504df9ff1220",
+        "sc-796c056cd27c4167",
+        "sc-26aa2adfaf277f30",
+        "sc-12cdd066553770a3",
+        "sc-d23901aaee6e01cd",
+        "sc-abaf0e20b5b849c1",
+        "sc-f0f102bf1167f038"
+      ]
+    },
+    "steps": [
+      "plan issues",
+      "round 1: dual-profile retrieval + seed lead",
+      "round 2: follow citations and check supplied units",
+      "round 3: counter-evidence and proof searches"
+    ],
+    "question_id": "R01",
+    "strategy": "iterative_investigation",
+    "actor_id": "kavya",
+    "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster\u2019s dispute.",
+    "plan": {
+      "issues": [
+        "Does a no-dues certificate absolutely bar a further payment claim?",
+        "Was the certificate voluntary, or obtained under economic duress?",
+        "What must the claimant prove and what evidence is missing?",
+        "Does the offered passage support the proposition?"
+      ],
+      "steps": [
+        "plan issues",
+        "round 1: dual-profile retrieval + seed lead",
+        "round 2: follow citations and check supplied units",
+        "round 3: counter-evidence and proof searches"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "no due certificate acceptable claim full and final settlement",
+        "k": 6,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-efbf193a24e75f12"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "no due certificate acceptable claim full and final settlement",
+        "k": 6,
+        "top_documents": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "final bill accepted damages prove acceptable materials",
+        "k": 6,
+        "top_documents": [
+          "sc-efbf193a24e75f12",
+          "sc-2438a5933b0f5db1",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "final bill accepted damages prove acceptable materials",
+        "k": 6,
+        "top_documents": [
+          "sc-efbf193a24e75f12",
+          "sc-d49d61fc4803b680",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-d49d61fc4803b680",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-d49d61fc4803b680",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-d49d61fc4803b680",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-2438a5933b0f5db1",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-2438a5933b0f5db1",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-2438a5933b0f5db1",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "discharge voucher economic duress financial compulsion voluntary settlement",
+        "k": 5,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "discharge voucher economic duress financial compulsion voluntary settlement",
+        "k": 5,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "necessity knows no law case specific proof coercion arbitration",
+        "k": 5,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-efbf193a24e75f12",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "necessity knows no law case specific proof coercion arbitration",
+        "k": 5,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-efbf193a24e75f12",
+          "sc-f0f102bf1167f038",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      {
+        "type": "verification",
+        "document_id": "sc-012e230ed552c956",
+        "source_version": "clean_v1",
+        "span_valid": true,
+        "relevant": false
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-petition",
+        "source_version": "v1"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-response",
+        "source_version": "v2"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-meeting",
+        "source_version": "v2"
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 125,
+      "output_tokens": 82,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 1.2492,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R01",
+    "strategy": "iterative_investigation",
+    "claim_scores": {
+      "checked_supported": 1,
+      "checked_unsupported": 2,
+      "supported_accepted": 1,
+      "unsupported_accepted": 0,
+      "false_acceptance_rate": 0.0,
+      "false_rejection_rate": 0.0,
+      "rows": [
+        {
+          "claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+          "reference_label": "supported",
+          "matched_claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        },
+        {
+          "claim": "The supplied texts establish that Aster is entitled to INR 400,000.",
+          "reference_label": "unsupported",
+          "matched_claim": "Aster is entitled to INR 400,000.",
+          "match_similarity": 0.857,
+          "agent_label": "unsupported",
+          "accepted": false
+        },
+        {
+          "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+          "reference_label": "unsupported",
+          "matched_claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+          "match_similarity": 1.0,
+          "agent_label": "unsupported",
+          "accepted": false
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 3,
+      "issue_coverage": 1.0,
+      "rows": [
+        {
+          "finding_id": "R01-F1",
+          "finding": "Reject an absolute certificate bar while retaining the requirement to establish an acceptable claim.",
+          "covered": true
+        },
+        {
+          "finding_id": "R01-F2",
+          "finding": "Distinguish coercive release conditions from a freely chosen negotiated settlement; do not assume the client proves coercion.",
+          "covered": true
+        },
+        {
+          "finding_id": "R01-F3",
+          "finding": "The offered Gamdoor disposition does not support the certificate proposition.",
+          "covered": true
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [
+        [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ],
+        [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      ],
+      "found": [
+        [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ],
+        [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      ],
+      "missing": [],
+      "edge_recall": 1.0,
+      "extra_edges": 11
+    },
+    "required_evidence_covered": 3,
+    "required_evidence_total": 4,
+    "required_evidence_coverage": 0.75,
+    "supported_claims_published": 3,
+    "total_claims_published": 5
+  }
+}

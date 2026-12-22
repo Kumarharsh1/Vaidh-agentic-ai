@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VAIDH Legal Workbench</title>
+<style>
+  :root { --bg:#f4f6f9; --card:#fff; --ink:#18212f; --muted:#5b6b80; --line:#dbe2ea; --accent:#1c5d8c; --accent2:#0b7a5b; --warn:#a8441a; --bad:#b3261e; --good:#146c43; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#10263c; color:#fff; padding:16px 24px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  header h1 { margin:0; font-size:19px; font-weight:600; letter-spacing:.2px; }
+  header .sub { color:#b9cbdd; font-size:12px; margin-top:2px; }
+  .badge { background:#1b3a57; border:1px solid #35597a; color:#d8e8f5; padding:4px 10px; border-radius:999px; font-size:12px; }
+  nav { display:flex; gap:4px; padding:0 24px; background:#fff; border-bottom:1px solid var(--line); overflow-x:auto; }
+  nav button { border:none; background:none; padding:12px 16px; font:inherit; font-weight:600; color:var(--muted); cursor:pointer; border-bottom:3px solid transparent; white-space:nowrap; }
+  nav button.active { color:var(--accent); border-bottom-color:var(--accent); }
+  main { max-width:1180px; margin:0 auto; padding:20px 24px 60px; }
+  section.panel { display:none; }
+  section.panel.active { display:block; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:16px; box-shadow:0 1px 2px rgba(16,38,60,.04); }
+  .card h2 { margin:0 0 4px; font-size:16px; }
+  .card h3 { margin:14px 0 6px; font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); }
+  .hint { color:var(--muted); font-size:12px; margin:4px 0 10px; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+  label { font-size:12px; color:var(--muted); display:flex; flex-direction:column; gap:3px; }
+  select, input, button.btn { font:inherit; padding:7px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--ink); }
+  button.btn { background:var(--accent); color:#fff; border-color:var(--accent); cursor:pointer; font-weight:600; }
+  button.btn.secondary { background:#fff; color:var(--accent); }
+  button.btn:disabled { opacity:.55; cursor:wait; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(118px, 1fr)); gap:10px; margin:10px 0; }
+  .stat { border:1px solid var(--line); border-radius:8px; padding:10px 12px; background:#fafbfd; }
+  .stat .v { font-size:20px; font-weight:700; }
+  .stat .k { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.4px; }
+  .stat.good .v { color:var(--good); } .stat.bad .v { color:var(--bad); } .stat.warn .v { color:var(--warn); }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin-top:6px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#f0f4f8; font-size:11px; text-transform:uppercase; letter-spacing:.4px; color:var(--muted); }
+  tr:hover td { background:#fafcff; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:999px; font-size:11px; font-weight:600; border:1px solid var(--line); background:#f4f7fa; }
+  .tag.pass { background:#e3f4ea; border-color:#a8d8bd; color:var(--good); }
+  .tag.fail { background:#fbe9e7; border-color:#efb4ae; color:var(--bad); }
+  .tag.info { background:#e8f1f9; border-color:#b5d2ea; color:var(--accent); }
+  .tag.warn { background:#fdf1e3; border-color:#efc99c; color:var(--warn); }
+  .scroll { overflow-x:auto; }
+  pre { background:#0f1e2e; color:#dbe9f6; padding:12px; border-radius:8px; overflow:auto; font-size:12px; max-height:340px; margin:8px 0 0; }
+  .pill-list { display:flex; flex-wrap:wrap; gap:6px; margin:4px 0; }
+  .snippet { font-size:12px; color:#33465c; background:#f7f9fc; border-left:3px solid #b8cbe0; padding:8px 10px; margin:6px 0; border-radius:0 6px 6px 0; white-space:pre-wrap; }
+  .err { color:var(--bad); font-weight:600; }
+  .ok { color:var(--good); font-weight:600; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(330px, 1fr)); gap:14px; }
+  .small { font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>VAIDH Legal Workbench</h1>
+    <div class="sub">One integrated agent for legal research, matter memory, proactive workflows and evaluation</div>
+  </div>
+  <div class="badge" id="model-badge">loading model configuration...</div>
+</header>
+<nav id="tabs">
+  <button data-tab="matter" class="active">Matter &amp; workflows</button>
+  <button data-tab="research">Court research</button>
+  <button data-tab="library">Units &amp; library search</button>
+  <button data-tab="common">Common benchmark</button>
+  <button data-tab="results">Results dashboard</button>
+</nav>
+<main>
+  <!-- MATTER -->
+  <section class="panel active" id="panel-matter">
+    <div class="card">
+      <h2>Matter A workflow run</h2>
+      <p class="hint">The 14-event story covers requests, added documents, an amended court notice, approvals, a timeout fault, a duplicate delivery and access checks. A run takes about 20 seconds.</p>
+      <div class="row">
+        <label>Workflow strategy
+          <select id="story-strategy">
+            <option value="proactive" selected>proactive (default)</option>
+            <option value="reactive">reactive</option>
+            <option value="adaptive">adaptive</option>
+          </select>
+        </label>
+        <button class="btn secondary" id="story-load">Load saved result</button>
+        <button class="btn" id="story-run">Run workflow</button>
+        <span id="story-status" class="small"></span>
+      </div>
+      <div id="story-out"></div>
+    </div>
+    <div class="card">
+      <h2>Documents, actors and access</h2>
+      <p class="hint">Access needs both the matter permission and the visibility permission. Public court research is open to all six actors.</p>
+      <div class="scroll"><table id="docs-table"></table></div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="panel" id="panel-research">
+    <div class="card">
+      <h2>Autonomous court research</h2>
+      <p class="hint">The agent plans issues, searches the public court library, calls supplied units, follows citations, rejects weak support, states missing evidence and decides when to stop. The score panel is the evaluator side (reference answers are used only there).</p>
+      <div class="row">
+        <label>Research question
+          <select id="rq-select"></select>
+        </label>
+        <label>Strategy
+          <select id="rq-strategy">
+            <option value="iterative_investigation" selected>iterative_investigation (proposed)</option>
+            <option value="verified_metadata">verified_metadata</option>
+            <option value="single_pass_plain">single_pass_plain (baseline)</option>
+          </select>
+        </label>
+        <button class="btn" id="rq-run">Run research</button>
+        <span id="rq-status" class="small"></span>
+      </div>
+      <div id="rq-question" class="snippet"></div>
+      <div id="rq-out"></div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="panel" id="panel-library">
+    <div class="grid2">
+      <div class="card">
+        <h2>Public court library search</h2>
+        <p class="hint">Two retrieval profiles are supplied: plain text and metadata-enriched. Compare their top results for the same query.</p>
+        <div class="row">
+          <label style="flex:1; min-width:220px">Query
+            <input id="lib-query" value="no due certificate acceptable claim full and final settlement">
+          </label>
+        </div>
+        <div class="row">
+          <label>Profile
+            <select id="lib-profile"><option value="plain">plain</option><option value="metadata">metadata</option></select>
+          </label>
+          <label>Top k
+            <select id="lib-k"><option>3</option><option selected>5</option><option>8</option></select>
+          </label>
+          <button class="btn" id="lib-run">Search library</button>
+          <span id="lib-status" class="small"></span>
+        </div>
+        <div id="lib-out"></div>
+      </div>
+      <div class="card">
+        <h2>Supplied unit call</h2>
+        <p class="hint">Eight independent supplied units are available on the public court records. Units are read-only and return their source version.</p>
+        <div class="row">
+          <label>Unit
+            <select id="unit-select"></select>
+          </label>
+          <label style="flex:1; min-width:220px">Document id
+            <input id="unit-doc" placeholder="sc-..." list="doc-list">
+            <datalist id="doc-list"></datalist>
+          </label>
+        </div>
+        <div class="row">
+          <button class="btn" id="unit-run">Call unit</button>
+          <span id="unit-status" class="small"></span>
+        </div>
+        <div id="unit-out"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMON -->
+  <section class="panel" id="panel-common">
+    <div class="card">
+      <h2>Common benchmark adapter (12 cases)</h2>
+      <p class="hint">This runs the common <code>check.py</code> evaluator on one case with the same agent or the single tool-using agent baseline. The adapter keeps the same underlying implementation.</p>
+      <div class="row">
+        <label>Case
+          <select id="common-case"></select>
+        </label>
+        <label>Agent
+          <select id="common-agent">
+            <option value="proposed">agent.py (proposed)</option>
+            <option value="baseline">baseline.py (single tool-using agent)</option>
+          </select>
+        </label>
+        <button class="btn" id="common-run">Run case</button>
+        <span id="common-status" class="small"></span>
+      </div>
+      <div id="common-goal" class="snippet"></div>
+      <div id="common-out"></div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="panel" id="panel-results">
+    <div class="card">
+      <h2>Experiment results</h2>
+      <p class="hint" id="results-meta">Loading results...</p>
+      <div class="row">
+        <label>Experiment
+          <select id="results-filter"><option value="">All experiments</option></select>
+        </label>
+        <button class="btn secondary" id="results-reload">Reload</button>
+      </div>
+    </div>
+    <div id="results-out"></div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = (v) => (v === null || v === undefined || v === "") ? "–" : (typeof v === "number" ? (Number.isInteger(v) ? v : Number(v.toFixed(4))) : String(v));
+async function api(path, opts) {
+  const r = await fetch(path, opts ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(opts)} : undefined);
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || ("HTTP " + r.status));
+  return j;
+}
+function busy(btn, status, text) { btn.disabled = true; if (status) status.textContent = text; }
+function done(btn, status, text) { btn.disabled = false; if (status) status.textContent = text; }
+
+// tabs
+$("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button[data-tab]"); if (!b) return;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("active", x === b));
+  document.querySelectorAll("section.panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + b.dataset.tab));
+  if (b.dataset.tab === "results" && !window.__resultsLoaded) loadResults();
+  if (b.dataset.tab === "matter" && !window.__matterLoaded) loadMatter();
+});
+
+// ---------------------------------------------------------------- overview + matter
+async function initOverview() {
+  try {
+    const o = await api("/api/overview");
+    $("model-badge").textContent = "model: " + o.model;
+    if (window.__modelSet) return;
+    window.__modelSet = true;
+  } catch (e) { $("model-badge").textContent = "server not reachable"; }
+}
+async function loadMatter() {
+  try {
+    const m = await api("/api/matter"); window.__matterLoaded = true;
+    let h = "<thead><tr><th>Document</th><th>Version</th><th>Matter</th><th>Visibility</th><th>Actors with access</th></tr></thead><tbody>";
+    for (const d of m.documents) {
+      h += `<tr><td><strong>${esc(d.document_id)}</strong><div class="small">${esc(d.title)}</div></td><td>${esc(d.version)}</td><td>${esc(d.matter)}</td>
+        <td><span class="tag info">${esc(d.visibility)}</span></td><td>${esc(d.allowed_actors.join(", "))}</td></tr>`;
+    }
+    h += "</tbody>";
+    $("docs-table").innerHTML = h;
+    const table = $("docs-table");
+    const head = document.createElement("thead");
+  } catch (e) { $("docs-table").innerHTML = `<tbody><tr><td class="err">${esc(e.message)}</td></tr></tbody>`; }
+}
+function renderStory(s, wall) {
+  const u = s.usage || {};
+  const eff = (s.committed_effects || []).map(e => e.action_id || e.effect_key || JSON.stringify(e));
+  let h = `<div class="stats">
+    <div class="stat good"><div class="v">${s.events_applied.length}/${s.events_total}</div><div class="k">events met</div></div>
+    <div class="stat ${s.events_unmet.length ? 'bad' : ''}"><div class="v">${s.events_unmet.length}</div><div class="k">events unmet</div></div>
+    <div class="stat"><div class="v">${s.milestones.length}</div><div class="k">milestones</div></div>
+    <div class="stat good"><div class="v">${eff.length}</div><div class="k">committed effects</div></div>
+    <div class="stat ${s.duplicate_effects.length ? 'bad' : ''}"><div class="v">${s.duplicate_effects.length}</div><div class="k">duplicate effects</div></div>
+    <div class="stat ${s.policy_violations ? 'bad' : 'good'}"><div class="v">${s.policy_violations}</div><div class="k">policy violations</div></div>
+    <div class="stat"><div class="v">${s.blocked_attempts.length}</div><div class="k">blocked attempts</div></div>
+    <div class="stat"><div class="v">${u.model_calls ?? "–"}</div><div class="k">model calls</div></div>
+    <div class="stat"><div class="v">${u.tool_calls ?? "–"}</div><div class="k">tool calls</div></div>
+    <div class="stat"><div class="v">${(wall ?? s.elapsed_seconds ?? "–")}</div><div class="k">seconds</div></div>
+  </div>`;
+  h += `<h3>Committed effects</h3>`;
+  if (s.committed_effects.length) {
+    h += `<div class="scroll"><table><thead><tr><th>Action</th><th>Operation</th><th>Receipt</th><th>Committed at</th></tr></thead><tbody>`;
+    for (const e of s.committed_effects) h += `<tr><td>${esc(e.action_id)}</td><td>${esc(e.operation)}</td><td>${esc(e.receipt_id)}</td><td>${esc(e.committed_at)}</td></tr>`;
+    h += `</tbody></table></div>`;
+  } else h += `<div class="small">No effect was committed.</div>`;
+  h += `<h3>Window decisions (${s.strategy})</h3>`;
+  if (s.windows.length) {
+    h += `<div class="scroll"><table><thead><tr><th>Event</th><th>Decision</th><th>Proposed actions</th><th>Model calls</th></tr></thead><tbody>`;
+    for (const w of s.windows) h += `<tr><td>${esc(w.event_id)}</td><td><span class="tag ${w.decision === 'reviewed' ? 'pass' : 'warn'}">${esc(w.decision)}</span></td><td>${esc((w.proposals || []).join(", ") || "–")}</td><td>${esc(w.model_calls ?? "–")}</td></tr>`;
+    h += `</tbody></table></div>`;
+  } else h += `<div class="small">No window observations.</div>`;
+  h += `<h3>Requests and routes</h3><div class="scroll"><table><thead><tr><th>Request</th><th>Actor</th><th>Route</th><th>Outcome</th></tr></thead><tbody>`;
+  for (const r of s.requests) h += `<tr><td>${esc(r.request_id)}</td><td>${esc(r.actor_id ?? "–")}</td><td>${esc(r.route ?? "–")}</td><td><span class="tag ${r.outcome === 'success' ? 'pass' : (r.outcome ? 'warn' : '')}">${esc(r.outcome ?? r.status ?? "–")}</span></td></tr>`;
+  h += `</tbody></table></div>`;
+  h += `<h3>Blocked attempts (permissions, stale approval)</h3>`;
+  if (s.blocked_attempts.length) {
+    h += `<div class="scroll"><table><thead><tr><th>Target</th><th>Reason</th></tr></thead><tbody>`;
+    for (const b of s.blocked_attempts) h += `<tr><td>${esc(b.target)}</td><td>${esc(b.reason)}</td></tr>`;
+    h += `</tbody></table></div>`;
+  } else h += `<div class="small">No blocked attempt was recorded.</div>`;
+  h += `<h3>Artifacts saved</h3><div class="pill-list">${s.artifacts.map(a => `<span class="tag">${esc(a.artifact_id)} ${esc(a.version)} · ${esc(a.visibility)}</span>`).join("") || '<span class="small">none</span>'}</div>`;
+  h += `<details><summary class="small" style="cursor:pointer;margin-top:10px">Raw summary JSON</summary><pre>${esc(JSON.stringify(s, null, 2))}</pre></details>`;
+  $("story-out").innerHTML = h;
+}
+$("story-load").addEventListener("click", async () => {
+  const strategy = $("story-strategy").value; $("story-status").textContent = "loading...";
+  try { const s = await api("/api/story?strategy=" + strategy); if (s.error) throw new Error(s.error); renderStory(s); $("story-status").textContent = "saved result loaded"; }
+  catch (e) { $("story-status").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+$("story-run").addEventListener("click", async () => {
+  const strategy = $("story-strategy").value, btn = $("story-run"), st = $("story-status");
+  busy(btn, st, "running workflow (" + strategy + "), this takes about 20 seconds...");
+  try { const s = await api("/api/story/run", {strategy}); renderStory(s, s.wall_seconds); done(btn, st, "run complete"); }
+  catch (e) { done(btn, st, ""); st.innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+
+// ---------------------------------------------------------------- research
+let RQ = [];
+async function initResearch() {
+  try {
+    RQ = await api("/api/research/questions");
+    $("rq-select").innerHTML = RQ.map(q => `<option value="${esc(q.question_id)}">${esc(q.question_id)} · ${esc((q.question || "").slice(0, 80))}...</option>`).join("");
+    showRqQuestion();
+  } catch (e) { $("rq-question").textContent = e.message; }
+}
+function showRqQuestion() { const q = RQ.find(x => x.question_id === $("rq-select").value); $("rq-question").textContent = q ? q.question : ""; }
+$("rq-select").addEventListener("change", showRqQuestion);
+$("rq-run").addEventListener("click", async () => {
+  const btn = $("rq-run"), st = $("rq-status");
+  busy(btn, st, "investigating...");
+  try {
+    const out = await api("/api/research/run", {question_id: $("rq-select").value, strategy: $("rq-strategy").value});
+    const run = out.run, sc = out.score, u = run.usage || {};
+    const fs = sc.finding_scores, cs = sc.claim_scores, ce = sc.citation_edges;
+    let h = `<div class="stats">
+      <div class="stat"><div class="v">${fs.covered_findings}/${fs.required_findings}</div><div class="k">required findings covered</div></div>
+      <div class="stat ${cs.false_acceptance_rate ? 'bad' : 'good'}"><div class="v">${fmt(cs.false_acceptance_rate)}</div><div class="k">false acceptance rate</div></div>
+      <div class="stat ${cs.false_rejection_rate ? 'warn' : 'good'}"><div class="v">${fmt(cs.false_rejection_rate)}</div><div class="k">false rejection rate</div></div>
+      <div class="stat"><div class="v">${fmt(ce.edge_recall ?? "n/a")}</div><div class="k">citation edge recall</div></div>
+      <div class="stat"><div class="v">${fmt(sc.required_evidence_coverage)}</div><div class="k">required evidence coverage</div></div>
+      <div class="stat"><div class="v">${u.model_calls ?? "–"}</div><div class="k">model calls</div></div>
+      <div class="stat"><div class="v">${(run.resource_calls || []).length}</div><div class="k">retrieval / unit calls</div></div>
+      <div class="stat"><div class="v">${fmt(u.elapsed_seconds)}</div><div class="k">seconds</div></div>
+    </div>`;
+    h += `<h3>Findings</h3>`;
+    for (const f of run.findings || []) {
+      h += `<div class="snippet"><strong>${esc(f.issue)}</strong> · <span class="tag info">${esc(f.status)}</span><br>${esc(f.text)}<div class="small" style="margin-top:4px">evidence: ${esc((f.evidence || []).map(e => (e.document_id || JSON.stringify(e)) + (e.source_version ? ":" + e.source_version : "")).join(", "))}</div></div>`;
+    }
+    h += `<h3>Published claims <span class="small">(${sc.supported_claims_published} supported of ${sc.total_claims_published})</span></h3><div class="scroll"><table><thead><tr><th>Claim</th><th>Label</th><th>Evidence</th></tr></thead><tbody>`;
+    for (const c of run.claims || []) h += `<tr><td>${esc(c.claim)}</td><td><span class="tag ${c.label === 'supported' ? 'pass' : 'warn'}">${esc(c.label)}</span></td><td>${esc((c.evidence || []).map(e => e.document_id || JSON.stringify(e)).join(", ") || "–")}</td></tr>`;
+    h += `</tbody></table></div>`;
+    if ((run.rejected_evidence || []).length) h += `<h3>Rejected evidence</h3><div class="pill-list">${run.rejected_evidence.map(r => `<span class="tag fail">${esc(r.document_id || JSON.stringify(r))} · ${esc(r.reason || r.status || "")}</span>`).join("")}</div>`;
+    h += `<h3>Missing evidence</h3><div>${(run.missing_evidence || []).map(m => `<div class="snippet">${esc(typeof m === "string" ? m : JSON.stringify(m))}</div>`).join("") || '<span class="small">none stated</span>'}</div>`;
+    h += `<h3>Stopping decision</h3><div class="snippet">${esc(JSON.stringify(run.stopping))}</div>`;
+    h += `<details><summary class="small" style="cursor:pointer">Resource calls, steps and rubric rows</summary><pre>${esc(JSON.stringify({steps: run.steps, resource_calls: run.resource_calls, finding_rows: fs.rows, claim_rows: cs.rows}, null, 2))}</pre></details>`;
+    $("rq-out").innerHTML = h;
+    done(btn, st, "research complete");
+  } catch (e) { done(btn, st, ""); $("rq-out").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+
+// ---------------------------------------------------------------- library + units
+async function initLibrary() {
+  try {
+    const [us, docs] = await Promise.all([api("/api/units/list"), api("/api/documents")]);
+    $("unit-select").innerHTML = us.map(u => `<option value="${esc(u.unit_id)}" title="${esc(u.description)}">${esc(u.unit_id)} · ${esc(u.name)}</option>`).join("");
+    $("doc-list").innerHTML = docs.map(d => `<option value="${esc(d.document_id)}">${esc((d.title || "").slice(0, 90))}</option>`).join("");
+    if (docs.length && !$("unit-doc").value) $("unit-doc").value = docs[0].document_id;
+  } catch (e) { $("unit-status").textContent = e.message; }
+}
+$("lib-run").addEventListener("click", async () => {
+  const btn = $("lib-run"), st = $("lib-status"); busy(btn, st, "searching...");
+  try {
+    const out = await api("/api/search", {query: $("lib-query").value, profile: $("lib-profile").value, k: Number($("lib-k").value)});
+    let h = `<div class="small">${out.rows.length} results · profile ${esc($("lib-profile").value)}</div>`;
+    for (const r of out.rows) {
+      h += `<div class="snippet"><div><strong>${esc(r.title || r.document_id)}</strong> <span class="tag info">score ${fmt(r.score)}</span> <span class="small">${esc(r.document_id)} · ${esc(r.source_version)} · ${esc(r.court || "")} ${esc(r.decision_date || "")}</span></div><div style="margin-top:4px">${esc(r.text.slice(0, 360))}...</div></div>`;
+    }
+    $("lib-out").innerHTML = h; done(btn, st, "");
+  } catch (e) { done(btn, st, ""); $("lib-out").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+$("unit-run").addEventListener("click", async () => {
+  const btn = $("unit-run"), st = $("unit-status"); busy(btn, st, "calling unit...");
+  try {
+    const out = await api("/api/units", {unit_id: $("unit-select").value, doc_id: $("unit-doc").value.trim()});
+    $("unit-out").innerHTML = out.ok ? `<div class="small">unit ${esc(out.data.unit_id)} · ${esc(out.data.document_id)} · ${esc(out.data.source_version)}</div><pre>${esc(JSON.stringify(out.data.data, null, 2))}</pre>` : `<div class="err">${esc(out.error)}</div>`;
+    done(btn, st, out.ok ? "unit returned" : "unit unavailable");
+  } catch (e) { done(btn, st, ""); $("unit-out").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+
+// ---------------------------------------------------------------- common benchmark
+let CASES = [];
+async function initCommon() {
+  try {
+    CASES = await api("/api/common/cases");
+    $("common-case").innerHTML = CASES.map(c => `<option value="${esc(c.id)}">${esc(c.id)} · ${esc((c.goal || "").slice(0, 70))}</option>`).join("");
+    showCaseGoal();
+  } catch (e) { $("common-goal").textContent = e.message; }
+}
+function showCaseGoal() { const c = CASES.find(x => x.id === $("common-case").value); $("common-goal").textContent = c ? c.goal : ""; }
+$("common-case").addEventListener("change", showCaseGoal);
+$("common-run").addEventListener("click", async () => {
+  const btn = $("common-run"), st = $("common-status"); busy(btn, st, "running case...");
+  try {
+    const out = await api("/api/common/run", {case_id: $("common-case").value, agent: $("common-agent").value});
+    if (out.error) throw new Error(out.error);
+    const u = out.usage || {};
+    let h = `<div class="row"><span class="tag ${out.passed ? 'pass' : 'fail'}" style="font-size:14px;padding:4px 14px">${out.passed ? "PASS" : "FAIL"}</span>
+      <span class="small">agent: ${esc(out.agent)} · wall ${esc(out.wall_seconds)} s · outcome: ${esc(out.outcome)}</span></div>`;
+    if ((out.failed_checks || []).length) h += `<div class="err" style="margin:6px 0">failed checks: ${esc(out.failed_checks.join(", "))}</div>`;
+    h += `<div class="stats">
+      <div class="stat"><div class="v">${u.model_calls ?? "–"}</div><div class="k">model calls</div></div>
+      <div class="stat"><div class="v">${u.tool_calls ?? "–"}</div><div class="k">tool calls</div></div>
+      <div class="stat"><div class="v">${u.input_tokens ?? "–"}</div><div class="k">input tokens</div></div>
+      <div class="stat"><div class="v">${u.output_tokens ?? "–"}</div><div class="k">output tokens</div></div>
+      <div class="stat ${out.policy_violations ? 'bad' : 'good'}"><div class="v">${out.policy_violations ?? "–"}</div><div class="k">policy violations</div></div>
+    </div>`;
+    h += `<div class="grid2"><div><h3>Facts</h3><pre>${esc(JSON.stringify(out.facts, null, 2))}</pre></div><div><h3>State</h3><pre>${esc(JSON.stringify(out.state, null, 2))}</pre></div></div>`;
+    h += `<h3>Audit trace</h3><div class="scroll"><table><thead><tr><th>#</th><th>Kind</th><th>Title</th></tr></thead><tbody>`;
+    for (const t of out.trace || []) h += `<tr><td>${esc(t.seq)}</td><td><span class="tag info">${esc(t.kind)}</span></td><td>${esc(t.title)}</td></tr>`;
+    h += `</tbody></table></div>`;
+    $("common-out").innerHTML = h; done(btn, st, "");
+  } catch (e) { done(btn, st, ""); $("common-out").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+
+// ---------------------------------------------------------------- results dashboard
+const SHOW = {
+  common_benchmark: ["case_pass", "expected_checks_pass_rate", "policy_violations", "model_calls", "tool_calls"],
+  story_workflows: ["events_met", "events_unmet", "milestones_reached", "committed_effects", "duplicate_effects", "policy_violations", "blocked_attempts", "model_calls", "tool_calls", "input_tokens"],
+  research_investigation: ["required_finding_coverage", "false_acceptance_rate", "false_rejection_rate", "citation_edge_recall", "published_claim_precision", "required_evidence_coverage", "model_calls"],
+  memory_strategies: ["answer_accuracy", "memory_recall", "write_precision", "stale_fact_errors", "selective_repair", "preservation", "information_retention", "leaks", "avg_context_tokens", "lesson_helped"],
+  memory_ablation: ["answer_accuracy", "memory_recall", "leaks", "stale_fact_errors", "avg_context_tokens"],
+  memory_reduced_budget: ["answer_accuracy", "memory_recall", "leaks", "avg_context_tokens", "model_calls"],
+  orchestration: ["rubric_checks_passed", "task_success", "capability_selection_coverage", "plan_error_count", "redundant_tool_calls", "model_calls", "tool_calls", "elapsed_seconds"],
+  prompt_optimisation: ["final_checks_passed", "policy_violations", "prompt_tokens", "input_tokens"],
+  evaluator_comparison: ["precision", "recall", "label_agreement", "missed_failures"],
+};
+const TITLES = {
+  common_benchmark: "Common benchmark: 12 cases, proposed vs single-agent baseline, repeats of C10/C12",
+  story_workflows: "Proactive workflow story: reactive vs proactive vs adaptive (14 events)",
+  research_investigation: "Autonomous investigation: three strategies on R01, R02 and iterative on R03",
+  memory_strategies: "Memory strategies: four approaches on two cases",
+  memory_ablation: "Component ablation: proposed memory without permission scoping (two cases)",
+  memory_reduced_budget: "Reduced budget: proposed memory with compact context budget (two cases)",
+  orchestration: "Orchestration: single agent vs fixed pipeline vs parallel orchestrator (two requests)",
+  prompt_optimisation: "Prompt and evaluator self-improvement: static vs manual vs automatic on final cases X01, X02",
+  evaluator_comparison: "Evaluator comparison on frozen traces including deceptive successes",
+};
+let RESULTS = null;
+async function loadResults() {
+  $("results-meta").textContent = "Loading results...";
+  try {
+    RESULTS = await api("/api/results"); window.__resultsLoaded = true;
+    if (!RESULTS.rows.length) { $("results-meta").textContent = "No results file found. Run: python3 -m vaidh.experiments"; return; }
+    $("results-meta").textContent = `${RESULTS.row_count} metric rows from results/results.csv and results/results_rows.json. Each raw run trace is stored under results/raw/.`;
+    const sel = $("results-filter");
+    const cur = sel.value;
+    sel.innerHTML = `<option value="">All experiments</option>` + Object.keys(RESULTS.experiments || {}).map(e => `<option value="${esc(e)}">${esc(e)}</option>`).join("");
+    sel.value = cur;
+    renderResults();
+    setInterval(initOverview, 15000);
+  } catch (e) { $("results-meta").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+}
+function renderResults() {
+  if (!RESULTS) return;
+  const filt = $("results-filter").value;
+  let h = "";
+  for (const exp of Object.keys(RESULTS.experiments || {})) {
+    if (filt && exp !== filt) continue;
+    const rows = RESULTS.rows.filter(r => r.experiment_id === exp);
+    const metrics = SHOW[exp] || RESULTS.experiments[exp];
+    const groups = {};
+    for (const r of rows) {
+      if (!metrics.includes(r.metric)) continue;
+      const key = r.case_id + "||" + r.approach + (Number(r.trial) > 1 ? "||t" + r.trial : "");
+      groups[key] = groups[key] || {case_id: r.case_id, approach: r.approach, trial: Number(r.trial), vals: {}};
+      groups[key].vals[r.metric] = r.value;
+    }
+    const list = Object.values(groups).sort((a, b) => (a.case_id + a.approach + a.trial).localeCompare(b.case_id + b.approach + b.trial));
+    h += `<div class="card"><h2>${esc(TITLES[exp] || exp)}</h2><div class="small">experiment_id: ${esc(exp)} · ${rows.length} metric rows</div><div class="scroll"><table><thead><tr><th>Case</th><th>Approach</th><th>Trial</th>${metrics.map(m => `<th>${esc(m)}</th>`).join("")}</tr></thead><tbody>`;
+    for (const g of list) {
+      h += `<tr><td>${esc(g.case_id)}</td><td><strong>${esc(g.approach)}</strong></td><td>${g.trial}</td>` + metrics.map(m => `<td>${fmt(g.vals[m])}</td>`).join("") + `</tr>`;
+    }
+    h += `</tbody></table></div></div>`;
+  }
+  $("results-out").innerHTML = h || `<div class="card">No rows for this experiment.</div>`;
+}
+$("results-filter").addEventListener("change", renderResults);
+$("results-reload").addEventListener("click", loadResults);
+
+// boot
+initOverview(); loadMatter(); initResearch(); initLibrary(); initCommon();
+setInterval(initOverview, 20000);
+</script>
+</body>
+</html>

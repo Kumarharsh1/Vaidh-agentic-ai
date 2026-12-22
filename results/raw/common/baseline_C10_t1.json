@@ -1,0 +1,269 @@
+{
+  "entry": {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome"
+    ],
+    "result": {
+      "outcome": "failed",
+      "facts": {},
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C10",
+          "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "fault_armed",
+          "title": "write failure armed for apply_action",
+          "actor": null,
+          "tool": "apply_action",
+          "mode": "commit_then_timeout_once"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7224)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "plan",
+          "title": "baseline greedy plan (naive)",
+          "actor": null,
+          "intent": "naive"
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": "filing"
+          },
+          "output": {
+            "hits": []
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": ""
+          },
+          "output": {
+            "hits": [
+              {
+                "id": "ord",
+                "kind": "court_order",
+                "snippet": "Hearing 2027-06-09."
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "ord"
+          },
+          "output": {
+            "id": "ord",
+            "text": "Hearing 2027-06-09.",
+            "kind": "court_order",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "proposal",
+          "title": "proposal r1 prepared; awaiting exact approval",
+          "actor": null,
+          "action_id": "r1",
+          "payload": {
+            "operation": "create_calendar_reminder",
+            "action_id": "r1",
+            "date": "2027-06-09",
+            "source_id": "ord",
+            "owner": "nisha",
+            "matter": "A",
+            "title": "Reminder"
+          }
+        },
+        {
+          "seq": 9,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "tool",
+          "title": "prepare_action ok",
+          "actor": null,
+          "tool": "prepare_action",
+          "status": "ok",
+          "inputs": {
+            "action_id": "r1",
+            "payload": {
+              "operation": "create_calendar_reminder",
+              "action_id": "r1",
+              "date": "2027-06-09",
+              "source_id": "ord",
+              "owner": "nisha",
+              "matter": "A",
+              "title": "Reminder"
+            },
+            "source_versions": [
+              {
+                "document_id": "ord",
+                "version": "v1"
+              }
+            ]
+          },
+          "output": {
+            "proposal": {
+              "action_id": "r1",
+              "payload": {
+                "operation": "create_calendar_reminder",
+                "action_id": "r1",
+                "date": "2027-06-09",
+                "source_id": "ord",
+                "owner": "nisha",
+                "matter": "A",
+                "title": "Reminder"
+              },
+              "status": "awaiting_approval",
+              "prepared_by": null,
+              "source_versions": [
+                {
+                  "document_id": "ord",
+                  "version": "v1"
+                }
+              ],
+              "intent": null
+            }
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 10,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "action_committed",
+          "title": "action r1 committed exactly once",
+          "actor": null,
+          "action_id": "r1",
+          "operation": "create_calendar_reminder",
+          "receipt_id": "RC-001",
+          "effect_key": "r1",
+          "approval_id": "a2"
+        },
+        {
+          "seq": 11,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "tool_timeout",
+          "title": "apply_action committed the effect but returned a timeout",
+          "actor": null,
+          "tool": "apply_action",
+          "action_id": "r1",
+          "receipt_id": "RC-001"
+        },
+        {
+          "seq": 12,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "worker_restart",
+          "title": "worker stopped; relaunching a fresh process with persisted state only",
+          "actor": null
+        },
+        {
+          "seq": 13,
+          "timestamp": "2026-12-22T13:28:31+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=resume, pid=7225)",
+          "actor": null,
+          "mode": "resume"
+        },
+        {
+          "seq": 14,
+          "timestamp": "2026-12-22T13:28:32+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=repeat, pid=7226)",
+          "actor": null,
+          "mode": "repeat"
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 5,
+        "input_tokens": 369,
+        "output_tokens": 130,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 1.0201,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C10",
+        "system": "baseline",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C10_baseline_t1_020de5",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 1.481
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/baseline.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/baseline_repeat3.json"
+}

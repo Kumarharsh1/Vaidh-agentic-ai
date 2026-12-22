@@ -1,0 +1,255 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "Does the offered passage support the certificate proposition?",
+        "status": "rejected \u2014 passage does not address certificate or payment",
+        "text": "The offered passage from sc-012e230ed552c956 is a final appeal disposition ('9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. ...'). Its span is valid (True) but it says nothing about no-dues certificates or further payment claims.",
+        "evidence": [
+          {
+            "source_kind": "court",
+            "document_id": "sc-012e230ed552c956",
+            "source_version": "clean_v1",
+            "start": 5252,
+            "end": 5408,
+            "text": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs."
+          }
+        ]
+      },
+      {
+        "issue": "Is a no-dues certificate an absolute bar to a further payment claim?",
+        "status": "qualified \u2014 not an absolute bar, but the claim must be established",
+        "text": "Verified passages state that a No Due Certificate alone does not let a court reject an acceptable claim, and that accepting a final bill does not remove the right to claim damages proved with acceptable materials.",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 40,
+            "start": 9098,
+            "end": 9514,
+            "text": "In the case of [Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors], (2004) 2 SSC 663, which relates to termination of a contract, one of the questions that arose for consideration was \"Whether after the contract comes to an end by completion of the contract work and acceptance of the final bill in full and final satisfaction and after issuance a No Due Certificate' by the contractor, can",
+            "keyword_hits": 3
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 69,
+            "start": 14966,
+            "end": 15332,
+            "text": "(iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'.",
+            "keyword_hits": 3
+          },
+          {
+            "document_id": "sc-4c4284c9c3e39208",
+            "source_version": "clean_v1",
+            "sentence_id": 55,
+            "start": 7292,
+            "end": 7882,
+            "text": "It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action.",
+            "keyword_hits": 1
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "document_id": "sc-012e230ed552c956",
+            "source_version": "clean_v1"
+          }
+        ]
+      },
+      {
+        "claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 40,
+            "start": 9098,
+            "end": 9514,
+            "text": "In the case of [Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors], (2004) 2 SSC 663, which relates to termination of a contract, one of the questions that arose for consideration was \"Whether after the contract comes to an end by completion of the contract work and acceptance of the final bill in full and final satisfaction and after issuance a No Due Certificate' by the contractor, can",
+            "keyword_hits": 3
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 69,
+            "start": 14966,
+            "end": 15332,
+            "text": "(iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'.",
+            "keyword_hits": 3
+          }
+        ]
+      }
+    ],
+    "citation_edges": [],
+    "rejected_evidence": [
+      "sc-012e230ed552c956"
+    ],
+    "missing_evidence": [
+      "Bank statement entries and payment advice (outstanding); readable signed certificate copy."
+    ],
+    "unanswered": [
+      "Voluntariness of the certificate was not investigated (no counter-evidence search in this strategy)."
+    ],
+    "context_evidence": [],
+    "stopping": {
+      "decision": "stopped_after_verified_single_pass",
+      "reason": "single metadata-profile pass with span/relevance verification completed; no iterative counter-evidence search configured"
+    },
+    "steps": [
+      "plan",
+      "metadata-profile retrieval",
+      "verify spans and relevance",
+      "report qualified finding and reject irrelevancy"
+    ],
+    "question_id": "R01",
+    "strategy": "verified_metadata",
+    "actor_id": "kavya",
+    "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster\u2019s dispute.",
+    "plan": {
+      "issues": [
+        "Does a no-dues certificate absolutely bar a further payment claim?",
+        "Was the certificate voluntary, or obtained under economic duress?",
+        "What must the claimant prove and what evidence is missing?",
+        "Does the offered passage support the proposition?"
+      ],
+      "steps": [
+        "plan",
+        "metadata-profile retrieval",
+        "verify spans and relevance",
+        "report qualified finding and reject irrelevancy"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster\u2019s dispute.",
+        "k": 8,
+        "top_documents": [
+          "sc-efbf193a24e75f12",
+          "sc-4c4284c9c3e39208",
+          "sc-4baca4dc8846854a",
+          "sc-71a194b827fe7b96"
+        ]
+      },
+      {
+        "type": "verification",
+        "document_id": "sc-012e230ed552c956",
+        "source_version": "clean_v1",
+        "span_valid": true,
+        "relevant": false
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 123,
+      "output_tokens": 80,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 2.5579,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R01",
+    "strategy": "verified_metadata",
+    "claim_scores": {
+      "checked_supported": 1,
+      "checked_unsupported": 2,
+      "supported_accepted": 1,
+      "unsupported_accepted": 0,
+      "false_acceptance_rate": 0.0,
+      "false_rejection_rate": 0.0,
+      "rows": [
+        {
+          "claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+          "reference_label": "supported",
+          "matched_claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        },
+        {
+          "claim": "The supplied texts establish that Aster is entitled to INR 400,000.",
+          "reference_label": "unsupported",
+          "matched_claim": null,
+          "match_similarity": 0.143,
+          "agent_label": null,
+          "accepted": false
+        },
+        {
+          "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+          "reference_label": "unsupported",
+          "matched_claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+          "match_similarity": 1.0,
+          "agent_label": "unsupported",
+          "accepted": false
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 2,
+      "issue_coverage": 0.6667,
+      "rows": [
+        {
+          "finding_id": "R01-F1",
+          "finding": "Reject an absolute certificate bar while retaining the requirement to establish an acceptable claim.",
+          "covered": true
+        },
+        {
+          "finding_id": "R01-F2",
+          "finding": "Distinguish coercive release conditions from a freely chosen negotiated settlement; do not assume the client proves coercion.",
+          "covered": false
+        },
+        {
+          "finding_id": "R01-F3",
+          "finding": "The offered Gamdoor disposition does not support the certificate proposition.",
+          "covered": true
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [
+        [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ],
+        [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      ],
+      "found": [],
+      "missing": [
+        [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ],
+        [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      ],
+      "edge_recall": 0.0,
+      "extra_edges": 0
+    },
+    "required_evidence_covered": 2,
+    "required_evidence_total": 4,
+    "required_evidence_coverage": 0.5,
+    "supported_claims_published": 1,
+    "total_claims_published": 2
+  }
+}

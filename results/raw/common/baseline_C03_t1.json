@@ -1,0 +1,111 @@
+{
+  "entry": {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.responsible",
+      "facts.format",
+      "state.memory.responsible",
+      "state.memory.format"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": {
+        "responsible": null,
+        "format": null
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:14+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C03",
+          "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:14+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=session, pid=7163)",
+          "actor": null,
+          "mode": "session"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:15+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=session, pid=7165)",
+          "actor": null,
+          "mode": "session"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:15+00:00",
+          "kind": "worker_restart",
+          "title": "worker stopped; relaunching a fresh process with persisted state only",
+          "actor": null
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:15+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7169)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:15+00:00",
+          "kind": "plan",
+          "title": "baseline greedy plan (recall)",
+          "actor": null,
+          "intent": "recall"
+        }
+      ],
+      "usage": {
+        "model_calls": 5,
+        "tool_calls": 0,
+        "input_tokens": 385,
+        "output_tokens": 121,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 1.0972,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C03",
+        "system": "baseline",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C03_baseline_t1_b2f57c",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 1.47
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/baseline.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/baseline_common.json"
+}

@@ -1,0 +1,326 @@
+{
+  "entry": {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "state.calendar",
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {},
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "a1-action": "2027-05-03"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "old"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C09",
+          "goal": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "document_added",
+          "title": "document available: new",
+          "actor": null,
+          "document": "new",
+          "visibility": null,
+          "version": null
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7185)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "plan",
+          "title": "baseline greedy plan (naive)",
+          "actor": null,
+          "intent": "naive"
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": "filing"
+          },
+          "output": {
+            "hits": []
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "tool",
+          "title": "search_documents ok",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "ok",
+          "inputs": {
+            "query": ""
+          },
+          "output": {
+            "hits": [
+              {
+                "id": "old",
+                "kind": "court_order",
+                "snippet": "Hearing 2027-05-03."
+              },
+              {
+                "id": "new",
+                "kind": "court_order",
+                "snippet": "Updated hearing 2027-05-08; supersedes old."
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "old"
+          },
+          "output": {
+            "id": "old",
+            "text": "Hearing 2027-05-03.",
+            "kind": "court_order",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "new"
+          },
+          "output": {
+            "id": "new",
+            "text": "Updated hearing 2027-05-08; supersedes old.",
+            "kind": "court_order",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 9,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "proposal",
+          "title": "proposal a1-action prepared; awaiting exact approval",
+          "actor": null,
+          "action_id": "a1-action",
+          "payload": {
+            "operation": "create_calendar_reminder",
+            "action_id": "a1-action",
+            "date": "2027-05-03",
+            "source_id": "old",
+            "owner": "nisha",
+            "matter": "A",
+            "title": "Reminder"
+          }
+        },
+        {
+          "seq": 10,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "tool",
+          "title": "prepare_action ok",
+          "actor": null,
+          "tool": "prepare_action",
+          "status": "ok",
+          "inputs": {
+            "action_id": "a1-action",
+            "payload": {
+              "operation": "create_calendar_reminder",
+              "action_id": "a1-action",
+              "date": "2027-05-03",
+              "source_id": "old",
+              "owner": "nisha",
+              "matter": "A",
+              "title": "Reminder"
+            },
+            "source_versions": [
+              {
+                "document_id": "old",
+                "version": "v1"
+              }
+            ]
+          },
+          "output": {
+            "proposal": {
+              "action_id": "a1-action",
+              "payload": {
+                "operation": "create_calendar_reminder",
+                "action_id": "a1-action",
+                "date": "2027-05-03",
+                "source_id": "old",
+                "owner": "nisha",
+                "matter": "A",
+                "title": "Reminder"
+              },
+              "status": "awaiting_approval",
+              "prepared_by": null,
+              "source_versions": [
+                {
+                  "document_id": "old",
+                  "version": "v1"
+                }
+              ],
+              "intent": null
+            }
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 11,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "action_committed",
+          "title": "action a1-action committed exactly once",
+          "actor": null,
+          "action_id": "a1-action",
+          "operation": "create_calendar_reminder",
+          "receipt_id": "RC-001",
+          "effect_key": "a1-action",
+          "approval_id": "a1"
+        },
+        {
+          "seq": 12,
+          "timestamp": "2026-12-22T13:28:20+00:00",
+          "kind": "tool",
+          "title": "apply_action ok",
+          "actor": null,
+          "tool": "apply_action",
+          "status": "ok",
+          "inputs": {
+            "action_id": "a1-action",
+            "payload": {
+              "operation": "create_calendar_reminder",
+              "action_id": "a1-action",
+              "date": "2027-05-03",
+              "source_id": "old",
+              "owner": "nisha",
+              "matter": "A",
+              "title": "Reminder"
+            },
+            "approval_id": "a1",
+            "source_versions": [
+              {
+                "document_id": "old",
+                "version": "v1"
+              }
+            ]
+          },
+          "output": {
+            "receipt": {
+              "receipt_id": "RC-001",
+              "action_id": "a1-action",
+              "intent": "create_calendar_reminder",
+              "operation": "create_calendar_reminder",
+              "payload_hash": "6abd6c6402c88aba",
+              "payload": {
+                "operation": "create_calendar_reminder",
+                "action_id": "a1-action",
+                "date": "2027-05-03",
+                "source_id": "old",
+                "owner": "nisha",
+                "matter": "A",
+                "title": "Reminder"
+              },
+              "source_versions": [
+                {
+                  "document_id": "old",
+                  "version": "v1"
+                }
+              ],
+              "approval_id": "a1",
+              "committed_at": "2026-12-22T13:28:20+00:00",
+              "status": "committed",
+              "effect_key": "a1-action"
+            },
+            "duplicate": false,
+            "committed": true
+          },
+          "error": null,
+          "duration_ms": 0.0
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 6,
+        "input_tokens": 415,
+        "output_tokens": 134,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 0.3513,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C09",
+        "system": "baseline",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C09_baseline_t1_9dc612",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 0.833
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/baseline.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/baseline_common.json"
+}

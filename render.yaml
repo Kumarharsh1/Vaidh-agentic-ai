@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: vaidh-legal-workbench
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.6
+      # Optional: set these in the Render dashboard to use a real LLM.
+      # Without keys the app uses the offline rule-based handlers.
+      # - key: VAIDH_LLM_PROVIDER
+      #   sync: false
+      # - key: OPENAI_API_KEY
+      #   sync: false

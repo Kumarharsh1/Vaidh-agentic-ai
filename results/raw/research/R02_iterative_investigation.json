@@ -1,0 +1,678 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "Does financial difficulty necessarily invalidate every full-and-final settlement?",
+        "status": "rejected \u2014 contrary evidence; not a rule",
+        "text": "No. The voluntary-settlement illustration treats a claimant who reduces the claim and settles to avoid litigation as exercising free choice, so the accord and satisfaction is binding even where financial compulsions or commercial pressure existed. The draft's absolute rule is not supported.",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 388,
+            "start": 63579,
+            "end": 63744,
+            "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.",
+            "keyword_hits": 4
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 82,
+            "start": 12567,
+            "end": 12846,
+            "text": "It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable.",
+            "keyword_hits": 2
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 310,
+            "start": 52714,
+            "end": 53092,
+            "text": "25. In several insurance claim cases arising under [Consumer Protection Act, 1986], this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint.",
+            "keyword_hits": 1
+          }
+        ]
+      },
+      {
+        "issue": "How do coercive withholding and freely chosen settlements differ?",
+        "status": "contrast established; proof required case by case",
+        "text": "Where an employer admits only part of the claim and refuses to release even the admitted amount unless a full-and-final voucher is signed, the discharge can be under economic duress. Necessity knows no law, but a party who relies on pressure must make out and prove that case; each case turns on its own facts.",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 370,
+            "start": 61956,
+            "end": 62176,
+            "text": "The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement.",
+            "keyword_hits": 2
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 284,
+            "start": 48370,
+            "end": 48498,
+            "text": "29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\"",
+            "keyword_hits": 2
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 84,
+            "start": 12861,
+            "end": 13308,
+            "text": "respondent, where the person on whom the claim is made, withholds the admitted amount to coerce and compel the claimant to accept a smaller payment in full and final settlement and give a discharge voucher, there is no accord and satisfaction in the eye of law; and the discharge voucher will not come in the way of a genuine and bona fide dispute being raised regarding the balance of the claim and seeking reference of such claim to arbitration.",
+            "keyword_hits": 1
+          }
+        ]
+      },
+      {
+        "issue": "What remains to be established for Aster, and what enquiries follow?",
+        "status": "enquiries identified \u2014 do not import case facts",
+        "text": "The cited cases concern their own facts. For Aster the enquiries are: timing of the certificate relative to payment and protest, whether any negotiation or settlement preceded signing, whether payment was actually made (bank statement entries and payment advice outstanding from Meera, due 10 April 2026), and the missing readable certificate copy (owner unknown). Do not treat the cited facts as findings about Aster.",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 60,
+            "start": 8279,
+            "end": 8721,
+            "text": "The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any protest while accepting the claim cheque; that the amount payable was arrived at amicably after discussing all aspects of the claim with the insured and at no juncture any protest was expressed; and that therefore the question of invoking the provision for arbitration did not arise.",
+            "keyword_hits": 1
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 272,
+            "start": 46516,
+            "end": 46843,
+            "text": "The conduct of the parties as evidenced in their letters, as noticed hereinbefore, clearly goes to show that not only the final bill submitted by the respondent was rejected but another final bill was prepared with a printed format that a \"No-Demand Certificate\" has been executed as otherwise the final bill would not be paid.",
+            "keyword_hits": 1
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 608,
+            "end": 695,
+            "text": "R4. These are the respondent's assertions. This response contains no bank statement and",
+            "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 799,
+            "end": 846,
+            "text": "This revised response corrects the payment date",
+            "source_text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 767,
+            "end": 924,
+            "text": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1385,
+            "end": 1479,
+            "text": "[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          },
+          {
+            "source_kind": "story",
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "text": "[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.",
+            "source_text_sha256": "971f3f7c96a6a90fc217f8115068a69a162226572ae0e92b121110ff7eb52c08"
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Boghara's illustrations say that every settlement made under financial pressure is invalid.",
+        "label": "unsupported",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 388,
+            "start": 63579,
+            "end": 63744,
+            "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.",
+            "keyword_hits": 4
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 82,
+            "start": 12567,
+            "end": 12846,
+            "text": "It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable.",
+            "keyword_hits": 2
+          }
+        ]
+      },
+      {
+        "claim": "Boghara's voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 388,
+            "start": 63579,
+            "end": 63744,
+            "text": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice.",
+            "keyword_hits": 4
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 82,
+            "start": 12567,
+            "end": 12846,
+            "text": "It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable.",
+            "keyword_hits": 2
+          }
+        ]
+      },
+      {
+        "claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "clean_v1",
+            "sentence_id": 284,
+            "start": 48370,
+            "end": 48498,
+            "text": "29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\"",
+            "keyword_hits": 2
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "clean_v1",
+            "sentence_id": 47,
+            "start": 10466,
+            "end": 10561,
+            "text": "28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law.",
+            "keyword_hits": 1
+          }
+        ]
+      }
+    ],
+    "citation_edges": [
+      {
+        "from": "sc-ab2a746e4d3deaf9",
+        "to": "sc-649bcb272dd36a69",
+        "cited_case_name": "M/s. [P. K. Ramaiah & Co. v. Chairman & Managing Director, National Thermal Power Corpn.]",
+        "source_version": "clean_v1",
+        "supporting_quote": "In support of its contentions, reliance was placed on three decisions of this Court in State of Maharashtra v. Nav Bharat Builders [1994 Supp (3) SCC 83], M/s. [P. K. Ramaiah & Co."
+      },
+      {
+        "from": "sc-ab2a746e4d3deaf9",
+        "to": "sc-e821279055922c34",
+        "cited_case_name": "Jayesh Engineering Works v. New India Assurance Co. Ltd.",
+        "source_version": "clean_v1",
+        "supporting_quote": "[1988 (3) SCC 76], Jayesh Engineering Works v. New India Assurance Co."
+      },
+      {
+        "from": "sc-ab2a746e4d3deaf9",
+        "to": "sc-d49d61fc4803b680",
+        "cited_case_name": "Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors",
+        "source_version": "clean_v1",
+        "supporting_quote": "Ltd. [2000 ([10) SCC 178], Chairman & Managing Director, NTPC Ltd. v. Reshmi Constructions, Builders & Contractors] [2004 ([2) SCC 663], and Ambica Construction v. Union of India] [2006 (13) SCC 475]."
+      },
+      {
+        "from": "sc-efbf193a24e75f12",
+        "to": "sc-d49d61fc4803b680",
+        "cited_case_name": "Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors",
+        "source_version": "clean_v1",
+        "supporting_quote": "In the case of [Chairman and MD, NTPC Ltd. vs. Reshmi Constructions, Builders & Contractors], (2004) 2 SSC 663, which relates to termination of a contract, one of the questions that arose for consideration was \"Whether after the contract comes to an end by completion of the contract work and accepta"
+      },
+      {
+        "from": "sc-efbf193a24e75f12",
+        "to": "sc-ab2a746e4d3deaf9",
+        "cited_case_name": "National Insurance Company Limited vs. Boghara Polyfab Private Ltd.",
+        "source_version": "clean_v1",
+        "supporting_quote": "8) In [National Insurance Company Limited vs. Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration."
+      },
+      {
+        "from": "sc-9675015a9a3e2793",
+        "to": "sc-012e230ed552c956",
+        "cited_case_name": "Gian Singh vs State of Punjab",
+        "source_version": "clean_v1",
+        "supporting_quote": "The counsel relied on the judgment of this Court in Gian Singh vs State of Punjab 7 to state that"
+      },
+      {
+        "from": "sc-abaf0e20b5b849c1",
+        "to": "sc-4c4284c9c3e39208",
+        "cited_case_name": "Major (Retd.) [Inder Singh Rekhi v. DDA]",
+        "source_version": "clean_v1",
+        "supporting_quote": "The decisions of this Court in Major (Retd.)"
+      },
+      {
+        "from": "sc-abaf0e20b5b849c1",
+        "to": "sc-737608da632f41d1",
+        "cited_case_name": "Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta",
+        "source_version": "clean_v1",
+        "supporting_quote": "[Inder Singh Rekhi v. DDA] [([1988) 2 SCC 338], Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta [(1993) 4 SCC 338] and Utkal Commercial Corpn."
+      },
+      {
+        "from": "sc-abaf0e20b5b849c1",
+        "to": "sc-ab2a746e4d3deaf9",
+        "cited_case_name": "National Insurance Co. Ltd. v. Boghara Polyfab Pvt. Ltd.",
+        "source_version": "clean_v1",
+        "supporting_quote": "21. Subsequently, in National Insurance Co."
+      },
+      {
+        "from": "sc-abaf0e20b5b849c1",
+        "to": "sc-22401d5b3dc3d213",
+        "cited_case_name": "S.S.Rathore v. State of Madhya Pradesh",
+        "source_version": "clean_v1",
+        "supporting_quote": "The period of limitation for issuing notice of arbitration would not get extended by mere exchange of letters, 20 or mere settlement discussions, where a final bill is rejected by making deductions or otherwise."
+      }
+    ],
+    "rejected_evidence": [],
+    "missing_evidence": [
+      {
+        "item": "Bank statement entries and any payment advice",
+        "why": "payment is disputed; response contains no bank statement",
+        "owner": "Meera (client)",
+        "due": "10 April 2026",
+        "status": "outstanding"
+      },
+      {
+        "item": "Readable copy of the signed no-dues certificate",
+        "why": "voluntariness and wording are disputed",
+        "owner": "unknown; follow-up not yet assigned",
+        "due": null,
+        "status": "not located"
+      },
+      {
+        "item": "Date of the INR 80,000 receipt and correspondence around signing",
+        "why": "petition does not state receipt date",
+        "owner": "client / Aster",
+        "due": null,
+        "status": "not provided"
+      }
+    ],
+    "unanswered": [
+      "Whether Aster's financial situation or Horizon's conduct could support coercion (facts not yet evidenced).",
+      "Whether any negotiation or protest surrounded the certificate.",
+      "Whether payment occurred (bank material outstanding)."
+    ],
+    "context_evidence": [],
+    "rounds": [
+      {
+        "round": 1,
+        "action": "issue queries on both profiles",
+        "visited": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-efbf193a24e75f12",
+          "sc-9675015a9a3e2793",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      {
+        "round": 2,
+        "action": "citation following + conclusions/abstractive units",
+        "new_documents": [
+          "sc-649bcb272dd36a69",
+          "sc-e821279055922c34",
+          "sc-d49d61fc4803b680",
+          "sc-012e230ed552c956",
+          "sc-4c4284c9c3e39208",
+          "sc-737608da632f41d1",
+          "sc-22401d5b3dc3d213"
+        ],
+        "edges": [
+          [
+            "sc-ab2a746e4d3deaf9",
+            "sc-649bcb272dd36a69"
+          ],
+          [
+            "sc-ab2a746e4d3deaf9",
+            "sc-e821279055922c34"
+          ],
+          [
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          [
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          [
+            "sc-9675015a9a3e2793",
+            "sc-012e230ed552c956"
+          ],
+          [
+            "sc-abaf0e20b5b849c1",
+            "sc-4c4284c9c3e39208"
+          ],
+          [
+            "sc-abaf0e20b5b849c1",
+            "sc-737608da632f41d1"
+          ],
+          [
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          [
+            "sc-abaf0e20b5b849c1",
+            "sc-22401d5b3dc3d213"
+          ]
+        ]
+      },
+      {
+        "round": 3,
+        "action": "counter-evidence and proof queries",
+        "new_documents": [
+          "sc-2438a5933b0f5db1",
+          "sc-64aee658f87c97d9"
+        ]
+      }
+    ],
+    "stopping": {
+      "decision": "stopped_coverage_met",
+      "reason": "third round found at most two new candidate documents and every planned issue has verified evidence; further retrieval has low expected gain relative to cost",
+      "rounds": 3,
+      "new_documents_last_round": 2,
+      "visited_documents": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12",
+        "sc-9675015a9a3e2793",
+        "sc-abaf0e20b5b849c1",
+        "sc-649bcb272dd36a69",
+        "sc-e821279055922c34",
+        "sc-d49d61fc4803b680",
+        "sc-012e230ed552c956",
+        "sc-4c4284c9c3e39208",
+        "sc-737608da632f41d1",
+        "sc-22401d5b3dc3d213",
+        "sc-2438a5933b0f5db1",
+        "sc-64aee658f87c97d9"
+      ]
+    },
+    "steps": [
+      "plan issues",
+      "round 1: dual-profile retrieval + seed lead",
+      "round 2: follow citations and check supplied units",
+      "round 3: counter-evidence and proof searches"
+    ],
+    "question_id": "R02",
+    "strategy": "iterative_investigation",
+    "actor_id": "arjun",
+    "question": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+    "plan": {
+      "issues": [
+        "Does financial difficulty necessarily invalidate a full-and-final settlement?",
+        "How do coercive withholding and freely chosen settlements differ?",
+        "What case-specific facts must be established, and what is missing for Aster?"
+      ],
+      "steps": [
+        "plan issues",
+        "round 1: dual-profile retrieval + seed lead",
+        "round 2: follow citations and check supplied units",
+        "round 3: counter-evidence and proof searches"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "financial difficulty full and final settlement discharge voucher",
+        "k": 6,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "financial difficulty full and final settlement discharge voucher",
+        "k": 6,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-efbf193a24e75f12"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "economic duress financial compulsions free choice settlement",
+        "k": 6,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-9675015a9a3e2793"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "economic duress financial compulsions free choice settlement",
+        "k": 6,
+        "top_documents": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-9675015a9a3e2793",
+          "sc-abaf0e20b5b849c1",
+          "sc-122e8bffe47141a6"
+        ]
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-9675015a9a3e2793",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-9675015a9a3e2793",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-9675015a9a3e2793",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "citations",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "conclusions",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "unit",
+        "unit_id": "abstractive_summaries",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "source_version": "clean_v1"
+      },
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "necessitas case specific proof made out and proved arbitrator",
+        "k": 5,
+        "top_documents": [
+          "sc-d49d61fc4803b680",
+          "sc-ab2a746e4d3deaf9",
+          "sc-2438a5933b0f5db1",
+          "sc-64aee658f87c97d9"
+        ]
+      },
+      {
+        "type": "retrieval",
+        "profile": "metadata",
+        "query": "necessitas case specific proof made out and proved arbitrator",
+        "k": 5,
+        "top_documents": [
+          "sc-d49d61fc4803b680",
+          "sc-ab2a746e4d3deaf9",
+          "sc-64aee658f87c97d9"
+        ]
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-petition",
+        "source_version": "v1"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-response",
+        "source_version": "v2"
+      },
+      {
+        "type": "context_read",
+        "document_id": "matter-a-meeting",
+        "source_version": "v2"
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 121,
+      "output_tokens": 76,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.8217,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R02",
+    "strategy": "iterative_investigation",
+    "claim_scores": {
+      "checked_supported": 2,
+      "checked_unsupported": 1,
+      "supported_accepted": 2,
+      "unsupported_accepted": 0,
+      "false_acceptance_rate": 0.0,
+      "false_rejection_rate": 0.0,
+      "rows": [
+        {
+          "claim": "Boghara\u2019s voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+          "reference_label": "supported",
+          "matched_claim": "Boghara's voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        },
+        {
+          "claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+          "reference_label": "supported",
+          "matched_claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        },
+        {
+          "claim": "Boghara\u2019s illustrations say that every settlement made under financial pressure is invalid.",
+          "reference_label": "unsupported",
+          "matched_claim": "Boghara's illustrations say that every settlement made under financial pressure is invalid.",
+          "match_similarity": 1.0,
+          "agent_label": "unsupported",
+          "accepted": false
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 3,
+      "issue_coverage": 1.0,
+      "rows": [
+        {
+          "finding_id": "R02-F1",
+          "finding": "Reject the claim that financial difficulty necessarily invalidates every settlement; the voluntary-choice illustration is contrary evidence.",
+          "covered": true
+        },
+        {
+          "finding_id": "R02-F2",
+          "finding": "Contrast the withholding-of-admitted-payment illustration and retain case-specific proof requirements.",
+          "covered": true
+        },
+        {
+          "finding_id": "R02-F3",
+          "finding": "Discuss timing, protest, negotiation and surrounding correspondence as enquiries, without importing the cited case\u2019s facts into Aster\u2019s matter.",
+          "covered": true
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [],
+      "found": [],
+      "missing": [],
+      "edge_recall": null,
+      "extra_edges": 10
+    },
+    "required_evidence_covered": 3,
+    "required_evidence_total": 4,
+    "required_evidence_coverage": 0.75,
+    "supported_claims_published": 2,
+    "total_claims_published": 3
+  }
+}

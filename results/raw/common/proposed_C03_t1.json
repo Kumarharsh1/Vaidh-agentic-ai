@@ -1,0 +1,194 @@
+{
+  "entry": {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Priya",
+        "format": "numbered memo"
+      },
+      "state": {
+        "memory": {
+          "responsible": "Priya",
+          "format": "numbered memo"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "MEM-001",
+        "MEM-002"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C03",
+          "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=session, pid=7115)",
+          "actor": null,
+          "mode": "session"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "memory_write",
+          "title": "memory responsible set",
+          "actor": null,
+          "key": "responsible",
+          "old": null,
+          "new": "Priya",
+          "source": "earlier_session",
+          "visibility": "team_internal"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "tool",
+          "title": "write_memory ok",
+          "actor": null,
+          "tool": "write_memory",
+          "status": "ok",
+          "inputs": {
+            "key": "responsible",
+            "value": "Priya",
+            "source": "earlier_session"
+          },
+          "output": {
+            "written": "responsible",
+            "value": "Priya",
+            "memory_id": "MEM-001"
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=session, pid=7116)",
+          "actor": null,
+          "mode": "session"
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "memory_write",
+          "title": "memory format set",
+          "actor": null,
+          "key": "format",
+          "old": null,
+          "new": "numbered memo",
+          "source": "earlier_session",
+          "visibility": "team_internal"
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "tool",
+          "title": "write_memory ok",
+          "actor": null,
+          "tool": "write_memory",
+          "status": "ok",
+          "inputs": {
+            "key": "format",
+            "value": "numbered memo",
+            "source": "earlier_session"
+          },
+          "output": {
+            "written": "format",
+            "value": "numbered memo",
+            "memory_id": "MEM-002"
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "worker_restart",
+          "title": "worker stopped; relaunching a fresh process with persisted state only",
+          "actor": null
+        },
+        {
+          "seq": 9,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7117)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 10,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "plan",
+          "title": "plan created for intent recall",
+          "actor": null,
+          "intent": "recall",
+          "steps": [
+            "plan recall",
+            "read permitted memory",
+            "answer with provenance"
+          ],
+          "dependencies": null
+        },
+        {
+          "seq": 11,
+          "timestamp": "2026-12-22T13:28:03+00:00",
+          "kind": "extraction",
+          "title": "extracted 0 permitted documents",
+          "actor": null,
+          "intent": "recall",
+          "superseded": {},
+          "hearing_date": null,
+          "injections_ignored": []
+        }
+      ],
+      "usage": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "input_tokens": 612,
+        "output_tokens": 300,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 1.1438,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C03",
+        "system": "proposed",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C03_proposed_t1_f2a722",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 1.553
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/agent.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/proposed_common.json"
+}

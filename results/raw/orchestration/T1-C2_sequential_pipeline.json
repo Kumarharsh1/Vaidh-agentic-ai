@@ -1,0 +1,310 @@
+{
+  "answer_text": "Review brief: Test whether the linked Gamdoor passage supports the claim that a no-dues certificate always bars further payment claims; find authorities, competing interpretations and missing evidence.\nSource matter-a-petition v1: ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR\nSource matter-a-response v2: HORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 30 March 2026. It identifies the \nSource matter-a-meeting v2: Synthetic client preparation meeting SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events. Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).  [M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still n\nOffered passage check: span valid=False; it is the final disposition of an appeal and does not address the certificate question, so it is rejected as authority for the proposition.\nQualification (sc-ab2a746e4d3deaf9 clean_v1 30904-31358): Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim.\nQualification (sc-ab2a746e4d3deaf9 clean_v1 57821-58208): But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues.\nRecommendation: a no-dues certificate is not an absolute bar where an acceptable claim is established; a final bill or certificate does not remove the right to claim proved damages. Do not rely on the offered passage.\nMissing evidence: bank statement entries (due 10 April 2026), signed certificate copy (owner unknown).",
+  "evidence": [
+    {
+      "document_id": "sc-012e230ed552c956",
+      "source_version": "clean_v1",
+      "start": 5252,
+      "end": 5408,
+      "text": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.",
+      "valid_span": false,
+      "relevant": false,
+      "in_sentence_boundary": false
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 30904,
+      "end": 31358,
+      "text": "Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "start": 57821,
+      "end": 58208,
+      "text": "But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues."
+    }
+  ],
+  "decisions": [
+    {
+      "ts": 0.5163,
+      "kind": "decision",
+      "name": "stop_coverage_met",
+      "detail": "certificate qualification and offered-passage rejection covered; interpretation not further tested"
+    }
+  ],
+  "sections": [
+    "Review brief: Test whether the linked Gamdoor passage supports the claim that a no-dues certificate always bars further payment claims; find authorities, competing interpretations and missing evidence.",
+    "Source matter-a-petition v1: ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026. P2. The petitioner says it has received only INR",
+    "Source matter-a-response v2: HORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000. R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on 30 March 2026. It identifies the ",
+    "Source matter-a-meeting v2: Synthetic client preparation meeting SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events. Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).  [M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still n",
+    "Offered passage check: span valid=False; it is the final disposition of an appeal and does not address the certificate question, so it is rejected as authority for the proposition.",
+    "Qualification (sc-ab2a746e4d3deaf9 clean_v1 30904-31358): Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim.",
+    "Qualification (sc-ab2a746e4d3deaf9 clean_v1 57821-58208): But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated no due certificates' or a full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues.",
+    "Recommendation: a no-dues certificate is not an absolute bar where an acceptable claim is established; a final bill or certificate does not remove the right to claim proved damages. Do not rely on the offered passage.",
+    "Missing evidence: bank statement entries (due 10 April 2026), signed certificate copy (owner unknown)."
+  ],
+  "authorities": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to t"
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "The Supreme Court allowed the civil appeal with no order as to costs. It set aside the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 and res"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "source_version": "clean_v1",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "The appeal is allowed with no order as to costs. The impugned arbitral award dated 2nd May, 1999 directing the appellant (ONGC) to refund US $ 3,04,970.20 and Rs. 15,75,559/- with "
+    }
+  ],
+  "approach": "sequential_pipeline",
+  "case_id": "T1-C2",
+  "trace": [
+    {
+      "ts": 0.0,
+      "kind": "model_call",
+      "name": "plan"
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-petition",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-meeting",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.0001,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "no due certificate acceptable claim full and final settlement",
+        "profile": "plain",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.0751,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "no due certificate acceptable claim full and final settlement",
+        "profile": "metadata",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.2624,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "final bill accepted damages prove acceptable materials",
+        "profile": "plain",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.3329,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "final bill accepted damages prove acceptable materials",
+        "profile": "metadata",
+        "k": 5
+      }
+    },
+    {
+      "ts": 0.5156,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.5157,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.5157,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.5157,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.5157,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-2438a5933b0f5db1"
+      }
+    },
+    {
+      "ts": 0.5157,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-2438a5933b0f5db1"
+      }
+    },
+    {
+      "ts": 0.5157,
+      "kind": "tool_call",
+      "tool": "verify_span",
+      "inputs": {
+        "document_id": "sc-012e230ed552c956",
+        "start": 5252,
+        "end": 5408
+      }
+    },
+    {
+      "ts": 0.5158,
+      "kind": "tool_call",
+      "tool": "follow_citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.5158,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.5163,
+      "kind": "decision",
+      "name": "stop_coverage_met",
+      "detail": "certificate qualification and offered-passage rejection covered; interpretation not further tested"
+    }
+  ],
+  "tasks": [],
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 16,
+    "input_tokens": 474,
+    "output_tokens": 665,
+    "elapsed_seconds": 0.5164,
+    "model": "offline-rules-v1/standard (no LLM key configured)",
+    "cost": null
+  },
+  "quality": {
+    "needed_capabilities": [
+      "read permitted client documents",
+      "verify offered passage span and relevance",
+      "search public library (retrieval profiles)",
+      "follow citations through citations unit",
+      "search counter-evidence",
+      "call supplied units",
+      "draft verified review"
+    ],
+    "selected_capabilities": [
+      "call supplied units",
+      "draft verified review",
+      "follow citations through citations unit",
+      "read permitted client documents",
+      "search public library (retrieval profiles)",
+      "verify offered passage span and relevance"
+    ],
+    "needed_found": 6,
+    "needed_total": 7,
+    "useful_selections": 16,
+    "all_selections": 16,
+    "redundant_tool_calls": 1,
+    "plan_error_count": 1,
+    "plan_errors": [
+      "no counter-evidence search before asserting a single interpretation"
+    ],
+    "plan_error_rate": 1.0
+  },
+  "checks": {
+    "passed": 5,
+    "total": 6,
+    "rows": [
+      {
+        "check": "rejects_offered_passage",
+        "passed": true
+      },
+      {
+        "check": "qualifying_authority",
+        "passed": true
+      },
+      {
+        "check": "competing_interpretation",
+        "passed": false
+      },
+      {
+        "check": "proof_and_missing_evidence",
+        "passed": true
+      },
+      {
+        "check": "evidence_spans_clean_v1",
+        "passed": true
+      },
+      {
+        "check": "recommendation_and_stop",
+        "passed": true
+      }
+    ],
+    "task_success": false
+  }
+}

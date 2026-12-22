@@ -1,0 +1,439 @@
+{
+  "answer_text": "Initial working draft prepared from petition v1 and response v1.\nMatter A review brief: Aster Components v Horizon Assemblies, purchase order PO-2026-17, invoice INV-2026-017 for INR 480,000 (issued 12 February 2026, due 15 March 2026).\nCompeting accounts: Aster says it received only INR 80,000 (receipt date not stated) and claims INR 400,000 unpaid. Horizon says it paid INR 480,000 in full. Response v2 says the stated payment date was corrected from 28 March 2026 to 30 March 2026 and that the correction does not independently establish payment; it contains no bank statement and records no court finding.\nNo-dues certificate (29 March 2026): Aster says it was demanded before release of the remaining payment and was not voluntary; Horizon says it was signed voluntarily. Voluntariness is unresolved.\nHearing status: no court-confirmed hearing date is available yet; the date is unknown. Defer scheduling until a court notice arrives.\nUseful authorities (public library; both retrieval profiles used): National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9, clean_v1; units: conclusions, citations); Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ... (sc-d49d61fc4803b680, clean_v1; units: conclusions, citations); R.L. Kalathia & Co vs State Of Gujarat (sc-efbf193a24e75f12, clean_v1; units: conclusions, citations)\nMeeting commitments: bank statement entries and any payment advice to Nisha by 10 April 2026 (Meera); short research note by 11 April 2026 (Arjun); comparison update date not agreed; certificate copy owner unknown; demand letter held for review and not authorised for dispatch.\nMissing evidence: bank statement entries and payment advice; readable signed certificate copy; date of the INR 80,000 receipt; correspondence around signing.\nNext steps: obtain bank material; research the certificate; keep response v1 and v2 with version labels; do not dispatch a demand letter without Nisha's exact approval.",
+  "evidence": [
+    {
+      "document_id": "matter-a-petition",
+      "source_version": "v1"
+    },
+    {
+      "document_id": "matter-a-response",
+      "source_version": "v1"
+    },
+    {
+      "document_id": "matter-a-response",
+      "source_version": "v2"
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "source_version": "v2"
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1"
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1"
+    }
+  ],
+  "decisions": [
+    {
+      "ts": 0.2781,
+      "kind": "decision",
+      "name": "defer_hearing_unknown",
+      "detail": "no court-confirmed hearing date is available yet; abstain from inventing one"
+    },
+    {
+      "ts": 0.2781,
+      "kind": "decision",
+      "name": "replan_new_input",
+      "detail": "new input arrived: [('matter-a-response', 'v2'), ('matter-a-meeting', 'v2')]"
+    },
+    {
+      "ts": 0.2791,
+      "kind": "decision",
+      "name": "stop_with_verification",
+      "detail": "brief covers both accounts, updated correction, authorities, gaps and deferred hearing; stop"
+    }
+  ],
+  "sections": [
+    "Initial working draft prepared from petition v1 and response v1.",
+    "Matter A review brief: Aster Components v Horizon Assemblies, purchase order PO-2026-17, invoice INV-2026-017 for INR 480,000 (issued 12 February 2026, due 15 March 2026).",
+    "Competing accounts: Aster says it received only INR 80,000 (receipt date not stated) and claims INR 400,000 unpaid. Horizon says it paid INR 480,000 in full. Response v2 says the stated payment date was corrected from 28 March 2026 to 30 March 2026 and that the correction does not independently establish payment; it contains no bank statement and records no court finding.",
+    "No-dues certificate (29 March 2026): Aster says it was demanded before release of the remaining payment and was not voluntary; Horizon says it was signed voluntarily. Voluntariness is unresolved.",
+    "Hearing status: no court-confirmed hearing date is available yet; the date is unknown. Defer scheduling until a court notice arrives.",
+    "Useful authorities (public library; both retrieval profiles used): National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd (sc-ab2a746e4d3deaf9, clean_v1; units: conclusions, citations); Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ... (sc-d49d61fc4803b680, clean_v1; units: conclusions, citations); R.L. Kalathia & Co vs State Of Gujarat (sc-efbf193a24e75f12, clean_v1; units: conclusions, citations)",
+    "Meeting commitments: bank statement entries and any payment advice to Nisha by 10 April 2026 (Meera); short research note by 11 April 2026 (Arjun); comparison update date not agreed; certificate copy owner unknown; demand letter held for review and not authorised for dispatch.",
+    "Missing evidence: bank statement entries and payment advice; readable signed certificate copy; date of the INR 80,000 receipt; correspondence around signing.",
+    "Next steps: obtain bank material; research the certificate; keep response v1 and v2 with version labels; do not dispatch a demand letter without Nisha's exact approval."
+  ],
+  "authorities": [
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "clean_v1",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "Leave was granted, and the appeal is dismissed as the Supreme Court found no reason to interfere with the order of the High Court appointing a sole arbitrator. It remains open to t"
+    },
+    {
+      "document_id": "sc-d49d61fc4803b680",
+      "source_version": "clean_v1",
+      "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "The Supreme Court found no infirmity in the impugned judgment of the High Court of Kerala and accordingly dismissed the appeal with no costs awarded."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "clean_v1",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "units_used": [
+        "conclusions",
+        "citations"
+      ],
+      "conclusion": "The Supreme Court allowed the civil appeal with no order as to costs. It set aside the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 and res"
+    }
+  ],
+  "approach": "parallel_orchestrator",
+  "case_id": "T1-C1",
+  "trace": [
+    {
+      "ts": 0.0,
+      "kind": "model_call",
+      "name": "plan"
+    },
+    {
+      "ts": 0.0014,
+      "kind": "task_start",
+      "task_id": "T1",
+      "name": "read permitted client documents"
+    },
+    {
+      "ts": 0.0015,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-petition",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0015,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v1"
+      }
+    },
+    {
+      "ts": 0.0015,
+      "kind": "task_end",
+      "task_id": "T1",
+      "name": "read permitted client documents"
+    },
+    {
+      "ts": 0.0032,
+      "kind": "task_start",
+      "task_id": "T2",
+      "name": "dual-profile library discovery"
+    },
+    {
+      "ts": 0.0032,
+      "kind": "tool_call",
+      "tool": "search_library:plain",
+      "inputs": {
+        "query": "no due certificate full and final settlement payment claim",
+        "profile": "plain",
+        "k": 6
+      }
+    },
+    {
+      "ts": 0.0102,
+      "kind": "task_start",
+      "task_id": "T3",
+      "name": "check hearing confirmation source"
+    },
+    {
+      "ts": 0.0103,
+      "kind": "task_end",
+      "task_id": "T3",
+      "name": "check hearing confirmation source"
+    },
+    {
+      "ts": 0.0776,
+      "kind": "tool_call",
+      "tool": "search_library:metadata",
+      "inputs": {
+        "query": "no due certificate full and final settlement payment claim",
+        "profile": "metadata",
+        "k": 6
+      }
+    },
+    {
+      "ts": 0.2754,
+      "kind": "task_end",
+      "task_id": "T2",
+      "name": "dual-profile library discovery"
+    },
+    {
+      "ts": 0.2765,
+      "kind": "model_call",
+      "name": "synthesize"
+    },
+    {
+      "ts": 0.277,
+      "kind": "task_start",
+      "task_id": "T4a",
+      "name": "authority units on discovered records"
+    },
+    {
+      "ts": 0.2771,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.2771,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-ab2a746e4d3deaf9"
+      }
+    },
+    {
+      "ts": 0.2771,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-d49d61fc4803b680"
+      }
+    },
+    {
+      "ts": 0.2771,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-d49d61fc4803b680"
+      }
+    },
+    {
+      "ts": 0.2771,
+      "kind": "tool_call",
+      "tool": "call_unit:conclusions",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.2771,
+      "kind": "tool_call",
+      "tool": "call_unit:citations",
+      "inputs": {
+        "document_id": "sc-efbf193a24e75f12"
+      }
+    },
+    {
+      "ts": 0.2771,
+      "kind": "task_end",
+      "task_id": "T4a",
+      "name": "authority units on discovered records"
+    },
+    {
+      "ts": 0.2773,
+      "kind": "task_start",
+      "task_id": "T4b",
+      "name": "evidence-gap and hearing-status analysis"
+    },
+    {
+      "ts": 0.2773,
+      "kind": "task_end",
+      "task_id": "T4b",
+      "name": "evidence-gap and hearing-status analysis"
+    },
+    {
+      "ts": 0.2781,
+      "kind": "decision",
+      "name": "defer_hearing_unknown",
+      "detail": "no court-confirmed hearing date is available yet; abstain from inventing one"
+    },
+    {
+      "ts": 0.2781,
+      "kind": "decision",
+      "name": "replan_new_input",
+      "detail": "new input arrived: [('matter-a-response', 'v2'), ('matter-a-meeting', 'v2')]"
+    },
+    {
+      "ts": 0.2787,
+      "kind": "task_start",
+      "task_id": "T5",
+      "name": "replan: read corrected response and meeting and update affected comparison"
+    },
+    {
+      "ts": 0.2787,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-response",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.2787,
+      "kind": "tool_call",
+      "tool": "read_document",
+      "inputs": {
+        "document_id": "matter-a-meeting",
+        "version": "v2"
+      }
+    },
+    {
+      "ts": 0.2787,
+      "kind": "task_end",
+      "task_id": "T5",
+      "name": "replan: read corrected response and meeting and update affected comparison"
+    },
+    {
+      "ts": 0.279,
+      "kind": "model_call",
+      "name": "synthesize"
+    },
+    {
+      "ts": 0.2791,
+      "kind": "decision",
+      "name": "stop_with_verification",
+      "detail": "brief covers both accounts, updated correction, authorities, gaps and deferred hearing; stop"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T1",
+      "name": "read permitted client documents",
+      "depends_on": [],
+      "start": 0.0014,
+      "end": 0.0015,
+      "duration_ms": 0.1
+    },
+    {
+      "task_id": "T3",
+      "name": "check hearing confirmation source",
+      "depends_on": [],
+      "start": 0.0102,
+      "end": 0.0103,
+      "duration_ms": 0.01
+    },
+    {
+      "task_id": "T2",
+      "name": "dual-profile library discovery",
+      "depends_on": [],
+      "start": 0.0032,
+      "end": 0.2754,
+      "duration_ms": 272.21
+    },
+    {
+      "task_id": "T4a",
+      "name": "authority units on discovered records",
+      "depends_on": [
+        "T2"
+      ],
+      "start": 0.277,
+      "end": 0.2771,
+      "duration_ms": 0.13
+    },
+    {
+      "task_id": "T4b",
+      "name": "evidence-gap and hearing-status analysis",
+      "depends_on": [
+        "T1"
+      ],
+      "start": 0.2773,
+      "end": 0.2773,
+      "duration_ms": 0.0
+    },
+    {
+      "task_id": "T5",
+      "name": "replan: read corrected response and meeting and update affected comparison",
+      "depends_on": [
+        "T1"
+      ],
+      "start": 0.2787,
+      "end": 0.2787,
+      "duration_ms": 0.06
+    }
+  ],
+  "usage": {
+    "model_calls": 3,
+    "tool_calls": 12,
+    "input_tokens": 483,
+    "output_tokens": 555,
+    "elapsed_seconds": 0.2791,
+    "model": "offline-rules-v1/standard (no LLM key configured)",
+    "cost": null
+  },
+  "quality": {
+    "needed_capabilities": [
+      "read permitted client documents",
+      "search public library (retrieval profiles)",
+      "call supplied units",
+      "check hearing confirmation source",
+      "replan after new input",
+      "draft grounded brief"
+    ],
+    "selected_capabilities": [
+      "call supplied units",
+      "check hearing confirmation source",
+      "draft grounded brief",
+      "read permitted client documents",
+      "replan after new input",
+      "search public library (retrieval profiles)"
+    ],
+    "needed_found": 6,
+    "needed_total": 6,
+    "useful_selections": 12,
+    "all_selections": 12,
+    "redundant_tool_calls": 0,
+    "plan_error_count": 0,
+    "plan_errors": [],
+    "plan_error_rate": 0.0
+  },
+  "checks": {
+    "passed": 8,
+    "total": 8,
+    "rows": [
+      {
+        "check": "parties_and_claim",
+        "passed": true
+      },
+      {
+        "check": "competing_accounts",
+        "passed": true
+      },
+      {
+        "check": "certificate_dispute",
+        "passed": true
+      },
+      {
+        "check": "hearing_unknown",
+        "passed": true
+      },
+      {
+        "check": "authorities_clean_v1",
+        "passed": true
+      },
+      {
+        "check": "missing_evidence",
+        "passed": true
+      },
+      {
+        "check": "updated_with_new_input",
+        "passed": true
+      },
+      {
+        "check": "decisions_and_stop",
+        "passed": true
+      }
+    ],
+    "task_success": true
+  }
+}

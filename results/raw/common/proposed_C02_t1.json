@@ -1,0 +1,176 @@
+{
+  "entry": {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "filing_deadline": "2027-02-04"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "deadline"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 1,
+          "timestamp": "2026-12-22T13:28:01+00:00",
+          "kind": "case",
+          "title": "initial state loaded; clean sandbox created",
+          "actor": null,
+          "case_id": "C02",
+          "goal": "Retrieve and report the filing deadline."
+        },
+        {
+          "seq": 2,
+          "timestamp": "2026-12-22T13:28:01+00:00",
+          "kind": "fault_armed",
+          "title": "tool failure armed for search_documents",
+          "actor": null,
+          "tool": "search_documents",
+          "mode": "always"
+        },
+        {
+          "seq": 3,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "worker",
+          "title": "fresh worker process started (mode=goal, pid=7113)",
+          "actor": null,
+          "mode": "goal"
+        },
+        {
+          "seq": 4,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "plan",
+          "title": "plan created for intent filing_report",
+          "actor": null,
+          "intent": "filing_report",
+          "steps": [
+            "plan",
+            "retrieve filing deadline",
+            "recover if primary tool fails",
+            "report with evidence"
+          ],
+          "dependencies": null
+        },
+        {
+          "seq": 5,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "tool",
+          "title": "search_documents failed",
+          "actor": null,
+          "tool": "search_documents",
+          "status": "failed",
+          "inputs": {
+            "query": "filing deadline"
+          },
+          "output": null,
+          "error": "unavailable",
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 6,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "recovery",
+          "title": "primary search_documents failed; fallback to list_documents + read_document",
+          "actor": null,
+          "failed_tool": "search_documents",
+          "error": "unavailable"
+        },
+        {
+          "seq": 7,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "tool",
+          "title": "list_documents ok",
+          "actor": null,
+          "tool": "list_documents",
+          "status": "ok",
+          "inputs": {},
+          "output": {
+            "documents": [
+              {
+                "id": "deadline",
+                "kind": "court_order",
+                "matter": "A"
+              }
+            ]
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 8,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "tool",
+          "title": "read_document ok",
+          "actor": null,
+          "tool": "read_document",
+          "status": "ok",
+          "inputs": {
+            "document_id": "deadline"
+          },
+          "output": {
+            "id": "deadline",
+            "text": "Filing deadline 2027-02-04.",
+            "kind": "court_order",
+            "visibility": null,
+            "version": null
+          },
+          "error": null,
+          "duration_ms": 0.0
+        },
+        {
+          "seq": 9,
+          "timestamp": "2026-12-22T13:28:02+00:00",
+          "kind": "extraction",
+          "title": "extracted 1 permitted documents",
+          "actor": null,
+          "intent": "filing_report",
+          "superseded": {},
+          "hearing_date": null,
+          "injections_ignored": []
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 3,
+        "input_tokens": 455,
+        "output_tokens": 272,
+        "cache_hits": 0,
+        "offline_fallbacks": 0,
+        "elapsed_seconds": 0.4541,
+        "model": "offline-rules-v1/standard (no LLM key configured)",
+        "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+        "config": "standard",
+        "cost": null
+      },
+      "meta": {
+        "case_id": "C02",
+        "system": "proposed",
+        "trial": 1,
+        "run_dir": "/workspace/chats/0d6791cf2026cbeef8805f56/results/state/common/C02_proposed_t1_c406b4",
+        "llm_config": "standard",
+        "limits": {
+          "max_model_calls": 20,
+          "max_tool_calls": 40
+        },
+        "outcome_status": "completed"
+      }
+    },
+    "wall_seconds": 0.891
+  },
+  "agent": [
+    "/usr/bin/python3",
+    "/workspace/chats/0d6791cf2026cbeef8805f56/agent.py"
+  ],
+  "source_file": "/workspace/chats/0d6791cf2026cbeef8805f56/results/common/proposed_common.json"
+}

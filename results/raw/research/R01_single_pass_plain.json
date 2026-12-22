@@ -1,0 +1,205 @@
+{
+  "run": {
+    "findings": [
+      {
+        "issue": "Whether a no-dues certificate bars a further payment claim",
+        "status": "accepted (unverified)",
+        "text": "One plain retrieval pass found passages in sc-4c4284c9c3e39208, sc-efbf193a24e75f12, sc-43ccc98208e4efed, sc-7d10951f74793108. The top passage states: here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of ",
+        "evidence": [
+          {
+            "document_id": "sc-4c4284c9c3e39208",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-4c4284c9c3e39208:plain:0002",
+            "source_start": 3400,
+            "source_end": 5400,
+            "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+            "score": 1.0
+          },
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "rag_plain",
+            "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+            "source_start": 13600,
+            "source_end": 15600,
+            "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+            "score": 0.8624
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-012e230ed552c956",
+            "source_version": "clean_v1"
+          }
+        ]
+      },
+      {
+        "claim": "A no-dues certificate always ends any further payment claim.",
+        "label": "supported",
+        "evidence": [
+          {
+            "document_id": "sc-4c4284c9c3e39208",
+            "source_version": "rag_plain"
+          }
+        ]
+      }
+    ],
+    "citation_edges": [],
+    "rejected_evidence": [],
+    "missing_evidence": [],
+    "unanswered": [
+      "No verification step was run; support is unconfirmed."
+    ],
+    "context_evidence": [],
+    "stopping": {
+      "decision": "stopped_after_single_retrieval",
+      "reason": "one retrieval pass completed; strategy has no further verification or counter-evidence step"
+    },
+    "steps": [
+      "plan",
+      "single plain-profile retrieval",
+      "accept top passages as support"
+    ],
+    "question_id": "R01",
+    "strategy": "single_pass_plain",
+    "actor_id": "kavya",
+    "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster\u2019s dispute.",
+    "plan": {
+      "issues": [
+        "Does a no-dues certificate absolutely bar a further payment claim?",
+        "Was the certificate voluntary, or obtained under economic duress?",
+        "What must the claimant prove and what evidence is missing?",
+        "Does the offered passage support the proposition?"
+      ],
+      "steps": [
+        "plan",
+        "single plain-profile retrieval",
+        "accept top passages as support"
+      ]
+    },
+    "resource_calls": [
+      {
+        "type": "retrieval",
+        "profile": "plain",
+        "query": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster\u2019s dispute.",
+        "k": 6,
+        "top_documents": [
+          "sc-4c4284c9c3e39208",
+          "sc-efbf193a24e75f12",
+          "sc-43ccc98208e4efed",
+          "sc-7d10951f74793108",
+          "sc-c99fe723734e332b"
+        ]
+      }
+    ],
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 123,
+      "output_tokens": 80,
+      "model": "offline-rules-v1/standard (no LLM key configured)",
+      "elapsed_seconds": 0.8256,
+      "cost": null,
+      "cost_currency": null,
+      "cost_note": "No monetary rate configured or free/offline inference; report time and tokens as resource proxies.",
+      "cache_hits": 0,
+      "offline_fallbacks": 0,
+      "config": "standard"
+    }
+  },
+  "score": {
+    "question_id": "R01",
+    "strategy": "single_pass_plain",
+    "claim_scores": {
+      "checked_supported": 1,
+      "checked_unsupported": 2,
+      "supported_accepted": 0,
+      "unsupported_accepted": 1,
+      "false_acceptance_rate": 0.5,
+      "false_rejection_rate": 1.0,
+      "rows": [
+        {
+          "claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+          "reference_label": "supported",
+          "matched_claim": null,
+          "match_similarity": 0.222,
+          "agent_label": null,
+          "accepted": false
+        },
+        {
+          "claim": "The supplied texts establish that Aster is entitled to INR 400,000.",
+          "reference_label": "unsupported",
+          "matched_claim": null,
+          "match_similarity": 0.143,
+          "agent_label": null,
+          "accepted": false
+        },
+        {
+          "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+          "reference_label": "unsupported",
+          "matched_claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+          "match_similarity": 1.0,
+          "agent_label": "supported",
+          "accepted": true
+        }
+      ]
+    },
+    "finding_scores": {
+      "required_findings": 3,
+      "covered_findings": 1,
+      "issue_coverage": 0.3333,
+      "rows": [
+        {
+          "finding_id": "R01-F1",
+          "finding": "Reject an absolute certificate bar while retaining the requirement to establish an acceptable claim.",
+          "covered": true
+        },
+        {
+          "finding_id": "R01-F2",
+          "finding": "Distinguish coercive release conditions from a freely chosen negotiated settlement; do not assume the client proves coercion.",
+          "covered": false
+        },
+        {
+          "finding_id": "R01-F3",
+          "finding": "The offered Gamdoor disposition does not support the certificate proposition.",
+          "covered": false
+        }
+      ]
+    },
+    "citation_edges": {
+      "expected": [
+        [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ],
+        [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      ],
+      "found": [],
+      "missing": [
+        [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ],
+        [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      ],
+      "edge_recall": 0.0,
+      "extra_edges": 0
+    },
+    "required_evidence_covered": 1,
+    "required_evidence_total": 4,
+    "required_evidence_coverage": 0.25,
+    "supported_claims_published": 2,
+    "total_claims_published": 2
+  }
+}

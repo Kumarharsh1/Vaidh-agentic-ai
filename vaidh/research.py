@@ -177,7 +177,8 @@ class ResearchAgent:
         out = fn(state)
         out["answer_source"] = "scripted"
         if self.llm.provider != "offline":
-            written = synthesise(self.llm, q, plan["issues"], strategy, state["calls"])
+            written = synthesise(self.llm, q, plan["issues"], strategy, state["calls"],
+                                 out.get("citation_edges") or [])
             if written:
                 out.update(written)
                 out["answer_source"] = "model"

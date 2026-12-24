@@ -183,7 +183,7 @@ class ResearchAgent:
                 out.update(written)
                 out["answer_source"] = "model"
             else:
-                out["answer_source"] = "scripted (model reply unavailable or invalid)"
+                out["answer_source"] = f"scripted (model step failed: {self.usage.last_error or 'unknown'})"
         out.update({"question_id": question_id, "strategy": strategy, "actor_id": q.get("actor_id"),
                     "question": q["question"], "plan": {"issues": plan["issues"], "steps": out.get("steps", [])},
                     "resource_calls": state["calls"]})

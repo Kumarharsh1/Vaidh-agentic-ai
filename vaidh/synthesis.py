@@ -28,7 +28,7 @@ def _add(passages, rows, limit=14):
     for r in rows:
         if len(passages) >= limit:
             return
-        text = r["text"][:1400]
+        text = r["text"][:1100]
         if text not in seen:
             seen.add(text)
             passages[f"P{len(passages) + 1}"] = {"document_id": r["document_id"], "source_version": r.get("source_version"),
@@ -87,7 +87,7 @@ def synthesise(llm, question, issues, strategy, calls, edges=()):
             _add(passages, search(query=str(query), profile="plain", k=2), limit=20)
     reply = llm.ask("research_write", {"question": question["question"], "issues": issues, "passages": passages}, WRITE)
     if not reply:
-        return None
+        return None  # llm.usage.last_error says why
 
     def evidence(pid):
         return {"passage_id": pid, **passages[pid]}
@@ -113,6 +113,7 @@ def synthesise(llm, question, issues, strategy, calls, edges=()):
         claims.append({"claim": str(c["claim"]), "label": label, "quote_checked": bool(quoted),
                        "evidence": [evidence(pid)] if known else []})
     if not findings:
+        llm._failed("research_write", "no finding pointed to a retrieved passage")
         return None
     return {"findings": findings, "claims": claims,
             "missing_evidence": [str(x) for x in reply.get("missing_evidence") or []],

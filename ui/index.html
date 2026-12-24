@@ -378,7 +378,7 @@ $("rq-run").addEventListener("click", async () => {
       <div class="stat"><div class="v">${(run.resource_calls || []).length}</div><div class="k">retrieval / unit calls</div></div>
       <div class="stat"><div class="v">${fmt(u.elapsed_seconds)}</div><div class="k">seconds</div></div>
     </div>`;
-    h += `<div class="snippet"><strong>Who wrote this answer:</strong> ${run.answer_source === "model" ? "the language model, from retrieved passages" : "built-in rules (scripted demo), not a language model"}</div>`;
+    h += `<div class="snippet"><strong>Who wrote this answer:</strong> ${run.answer_source === "model" ? "the language model, from retrieved passages" : "built-in rules (scripted demo), not a language model"}${run.answer_source && run.answer_source !== "model" && run.answer_source !== "scripted" ? `<br><span class="err">${esc(run.answer_source)}. The scores above are NOT the model's results.</span>` : ""}</div>`;
     h += `<h3>Findings</h3>`;
     for (const f of run.findings || []) {
       h += `<div class="snippet"><strong>${esc(f.issue)}</strong> · <span class="tag info">${esc(f.status)}</span><br>${esc(f.text)}<div class="small" style="margin-top:4px">evidence: ${esc((f.evidence || []).map(e => (e.document_id || JSON.stringify(e)) + (e.source_version ? ":" + e.source_version : "")).join(", "))}</div></div>`;

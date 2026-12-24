@@ -34,7 +34,7 @@ def _fetch_json(req, waits=(2, 6)):
     """Send one model request. A busy server (500, 502, 503, 504) is retried; other errors are not."""
     for wait in (*waits, None):
         try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with urllib.request.urlopen(req, timeout=90) as resp:
                 return json.loads(resp.read().decode())
         except urllib.error.HTTPError as exc:
             if wait is None or exc.code not in (500, 502, 503, 504):
@@ -53,6 +53,7 @@ class Usage:
         self.cache_hits = 0
         self.fallbacks = 0
         self.invalid_replies = 0
+        self.last_error = ""
         self.config_name = config_name
         self.model = config.model_label(config_name)
         self.cost = None
@@ -160,7 +161,7 @@ class LLMClient:
             else:
                 text = self._call_openai_compatible(instruction, content)
             if not text:
-                return None
+                return self._failed(task, "empty reply")
             text = text.strip()
             if text.startswith("```"):
                 text = text.strip("`")
@@ -168,12 +169,19 @@ class LLMClient:
                     text = text[4:]
             start, end = text.find("{"), text.rfind("}")
             if start < 0 or end < 0:
-                return None
+                return self._failed(task, "reply was not JSON")
             return json.loads(text[start:end + 1])
         except Exception as exc:  # never crash a case on provider errors; fall back and record
             with self.usage.lock:
                 self.usage.cost_note = f"provider error: {type(exc).__name__} {getattr(exc, 'code', '')}; deterministic fallback used"
-            return None
+            # Type and status code only: the request URL contains the API key.
+            return self._failed(task, f"{type(exc).__name__} {getattr(exc, 'code', '')}".strip())
+
+    def _failed(self, task, reason):
+        with self.usage.lock:
+            self.usage.last_error = reason
+        print(f"[llm] {task} failed: {reason}", flush=True)
+        return None
 
     def _call_openai_compatible(self, system, user):
         if self.provider == "ollama":

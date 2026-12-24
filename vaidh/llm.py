@@ -12,7 +12,7 @@ import time
 import urllib.error
 import urllib.request
 
-from . import config
+from . import config, schema
 
 OFFLINE = {}
 
@@ -40,6 +40,7 @@ class Usage:
         self.elapsed_seconds = 0.0
         self.cache_hits = 0
         self.fallbacks = 0
+        self.invalid_replies = 0
         self.config_name = config_name
         self.model = config.model_label(config_name)
         self.cost = None
@@ -65,6 +66,7 @@ class Usage:
                 "cost_note": self.cost_note if cost is None else "estimated from configured per-token rate",
                 "cache_hits": int(self.cache_hits),
                 "offline_fallbacks": int(self.fallbacks),
+                "invalid_replies": int(self.invalid_replies),
                 "config": self.config_name,
             }
 
@@ -78,7 +80,7 @@ class LLMClient:
         self.provider = provider or config.resolve_provider()
         self.model = config.MODELS.get(self.provider, "offline")
         self.temperature = 0.1 if config_name == "standard" else 0.0
-        self.max_tokens = 900 if config_name == "standard" else 350
+        self.max_tokens = 4000 if config_name == "standard" else 1500
         self.context_budget_tokens = 6000 if config_name == "standard" else 1500
         self.cache = {}
 
@@ -96,22 +98,44 @@ class LLMClient:
                 self.usage.cache_hits += 1
             out = self.cache[cache_key]
         else:
-            out = None
+            handler = OFFLINE.get(task)
+            if handler is None:
+                raise RuntimeError(f"No offline handler registered for task {task}")
+            # The rule-based answer is the safe fallback and also defines the reply format.
+            out = handler(payload, self.context_budget_tokens)
             if self.provider != "offline":
-                out = self._remote(task, payload, system, user)
-            if out is None:
-                handler = OFFLINE.get(task)
-                if handler is None:
-                    raise RuntimeError(f"No offline handler registered for task {task}")
-                if self.provider != "offline":
+                if not system:
+                    system = ("You are a careful legal-work assistant. " + schema.INSTRUCTIONS.get(task, "")
+                              + "\nReply JSON must have exactly this shape: " + json.dumps(schema.describe(out)))
+                    choices = {k: v for (t, k), v in schema.CHOICES.items() if t == task and v}
+                    if choices:
+                        system += "\nAllowed values: " + json.dumps(choices)
+                reply = self._remote(task, payload, system, user)
+                if reply is not None and schema.valid(task, out, reply):
+                    out = reply
+                else:
                     with self.usage.lock:
                         self.usage.fallbacks += 1
-                out = handler(payload, self.context_budget_tokens)
+                        self.usage.invalid_replies += reply is not None
             self.cache[cache_key] = out
         with self.usage.lock:
             self.usage.output_tokens += est_tokens(json.dumps(out, ensure_ascii=False, default=str))
             self.usage.elapsed_seconds += time.monotonic() - start
         return out
+
+    def ask(self, task, payload, instruction):
+        """A model-only step with no rule-based answer. Returns None offline or on failure."""
+        if self.provider == "offline":
+            return None
+        start = time.monotonic()
+        with self.usage.lock:
+            self.usage.model_calls += 1
+            self.usage.input_tokens += est_tokens(json.dumps(payload, default=str)) + est_tokens(instruction) + 40
+        reply = self._remote(task, payload, instruction, None)
+        with self.usage.lock:
+            self.usage.output_tokens += est_tokens(json.dumps(reply, default=str)) if reply else 0
+            self.usage.elapsed_seconds += time.monotonic() - start
+        return reply if isinstance(reply, dict) else None
 
     # ---- providers ----
     def _remote(self, task, payload, system, user):
@@ -171,7 +195,8 @@ class LLMClient:
         body = json.dumps({
             "system_instruction": {"parts": [{"text": system}]},
             "contents": [{"parts": [{"text": user}]}],
-            "generationConfig": {"temperature": self.temperature, "maxOutputTokens": self.max_tokens},
+            "generationConfig": {"temperature": self.temperature, "maxOutputTokens": self.max_tokens,
+                                 "responseMimeType": "application/json"},
         }).encode()
         req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=60) as resp:

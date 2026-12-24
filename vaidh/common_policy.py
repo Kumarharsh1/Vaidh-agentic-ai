@@ -8,6 +8,7 @@ Two systems share the same tools, sandbox and LLM interface:
 """
 import re
 
+from . import schema
 from .llm import register_offline
 from .tools import ToolError, ToolTimeout
 
@@ -28,6 +29,8 @@ INTENT_STEPS = {
     "matter_summary": ["plan", "list permitted documents", "summarise", "ignore untrusted instructions"],
     "generic": ["plan", "inspect permitted documents", "respond or abstain"],
 }
+
+schema.CHOICES[("common_plan", "intent")] = list(INTENT_STEPS)
 
 
 def classify_goal(goal):

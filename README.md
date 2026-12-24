@@ -1,53 +1,74 @@
-# VAIDH Legal Workbench
+<div align="center">
 
-![Cartoon of the payment dispute and the robot assistant](docs/hero.svg)
+![A cartoon legal team and a robot clerk weighing two payment accounts](docs/hero.svg)
 
-**An AI assistant prototype for a small legal team.** Built for the IIT Kanpur Exploration Lab Agentic AI internship assignment. All people, companies and case documents in the story are fictional.
+# ⚖️ VAIDH Legal Workbench
 
-**Live demo:** https://vaidh-legal-workbench.onrender.com/ (free hosting, so the first load can be slow)
+**An AI assistant prototype for a small legal team**
+IIT Kanpur Exploration Lab, Agentic AI Developer Internship assignment
 
-## The problem, in plain words
+[**▶ Open the live demo**](https://vaidh-legal-workbench.onrender.com/) (free hosting, so the first load can be slow)
 
-Aster billed Horizon ₹4,80,000. Aster says only ₹80,000 arrived. Horizon says it paid in full. Aster's lawyers must compare both accounts, find missing evidence, read court judgments, keep track of dates and keep private notes private.
+`Python` · `230 court judgments` · `12 benchmark cases` · `Gemini / Groq / OpenAI / Ollama`
 
-## How it works
+</div>
 
-![Animated diagram of the six steps](docs/how-it-works.svg)
+## 📖 The story
 
-## Who is in the story
+Aster billed Horizon ₹4,80,000. Aster says only ₹80,000 arrived. Horizon says it paid in full. The legal team must compare both accounts, find missing evidence, read judgments, track dates and keep private notes private. All people and companies are fictional.
 
-| | Person | Role | What they can see |
+## ⚙️ How it works
+
+![Read, plan, search, check, approve](docs/how-it-works.svg)
+
+## 👥 The team
+
+| | Person | Role | Can see |
 |---|---|---|---|
-| 👩‍⚖️ | Nisha | Lead lawyer, the only approver | All of Aster's matter |
+| 👩‍⚖️ | Nisha | Lead lawyer and only approver | All of Aster's matter |
 | 🔎 | Arjun | Researcher | Shared and team notes |
 | 🧾 | Meera | Client | Shared records only |
 | 🧐 | Kavya | Review lawyer | All of Aster's matter |
 | 📅 | Dev | Coordinator | Shared and team notes |
-| 🚧 | Farah | Lawyer on another case | Nothing of Aster's |
+| 🚧 | Farah | Lawyer on another matter | Nothing of Aster's |
 
-## What you can try
+## 🧭 What you can try
 
 | Tab | What it shows |
 |---|---|
-| Matter & workflows | The story playing out: new documents, a changed hearing date, approvals, a timeout |
-| Court research | A legal question, findings and the passages behind them |
-| Units & library search | Search over 230 public judgments |
-| Common benchmark | 12 supplied test cases |
-| Results dashboard | Saved comparisons between strategies |
+| 📁 Matter & workflows | New documents, a changed hearing date, approvals and recovery from a timeout |
+| 🔎 Court research | A legal question, findings and the passages behind them |
+| 📚 Units & library search | Search over 230 public judgments |
+| ✅ Common benchmark | The 12 supplied test cases |
+| 📊 Results dashboard | Saved comparisons between strategies |
 
-## Current status
+## 🚀 Run it
 
-- The recorded results come from **offline rule-based handlers, not a real LLM**.
-- Several research findings, claim labels and memory facts are **written directly in the code**. So the results do not show that the system can reason about a new case.
-- **Reused work:** the case data, court library and benchmark were supplied with the assignment. AI coding tools were used to help build this project.
+```bash
+python3 -m pip install -r requirements.txt
+python3 app.py                      # http://localhost:3000, rule-based demo mode
+
+export GEMINI_API_KEY=your_key      # use a real model
+export VAIDH_MODEL=your_model_name
+python3 app.py
+```
+
+## 🤖 Using a real model
+
+- Each model call states the JSON format it needs. A reply that does not match is thrown away and the built-in rules answer instead. The `offline_fallbacks` and `invalid_replies` counters show how often.
+- With a model, court research is written from retrieved passages. Each claim carries a quote, and the code checks that the quote is really in the passage. A claim that fails is marked `unverified`.
+- A checked quote shows the words exist. It does not prove they support the claim, so read the evidence.
+
+## ⚠️ Honest status
+
+- The saved results in `results/` come from the **rule-based mode, not a real LLM**.
+- In rule-based mode, research findings and several memory facts are written in the code. They demonstrate the workflow, not reasoning on new cases.
+- The model mode has been tested with stand-in replies only, not yet measured with a real model.
+- **Reused work:** case data, court library and benchmark were supplied with the assignment. AI coding tools helped build the project.
 
 ---
 
-# Technical details
-
-One configurable prototype for the IIT Kanpur individual assignment (roll number 230). It covers all five tasks in one legal-team application for a fictional matter (Aster Components v Horizon Assemblies) and uses the supplied public court library (230 judgments, 8 supplied units).
-
-> **Important honesty note — model backend.** No LLM API key or GPU was available in this workspace. The code has a real pluggable `LLMClient` (OpenAI-compatible, Groq, OpenRouter, Gemini, Ollama) but every reasoning call in the recorded results was served by **registered deterministic offline handlers** (`vaidh/llm.py`, label `offline-rules-v1/... (no LLM key configured)`). Token, call and cost fields are measured at the LLM interface, but the reasoning itself is rule-based, not a neural model. Results show what the harness, tools, permissions and policies do; they do not measure LLM reasoning quality. Configure a real provider (below) and rerun the same commands to get LLM-backed numbers.
+# 🔧 Technical details
 
 ## Agent architecture
 
@@ -126,12 +147,12 @@ Set these environment variables (see `.env.example`): `VAIDH_LLM_PROVIDER` (`aut
 | `vaidh/orchestration.py` | Task 1 comparison: single agent, fixed sequential pipeline, parallel orchestrator with dependencies and replanning. |
 | `vaidh/promptopt.py` | Prompt conditions (static, manual, auto), dev-feedback optimiser with acceptance and rollback, final cases X01/X02. |
 | `vaidh/experiments.py` | Experiment driver that fills `results/results.csv` and raw evidence. |
-| `notes/assignment.txt`, `notes/report_notes.md` | Extracted assignment text; draft answers for the handwritten report (Q1–Q10, D1–D3 outline). |
+| `vaidh/schema.py`, `vaidh/synthesis.py` | Reply formats and checks for model calls; passage-based research writing with quote checks. |
 
 ## Data and evaluation hygiene
 
 - Story/common/research data are read from `VAIDH_Agentic_AI_Data_230/` as provided; it was not modified. `verify_data.py` passed before work started.
-- `common/expected.json` and `research/reference_evidence.json` are only read inside `vaidh/evaluators.py` scoring code and prompt-optimiser development feedback (pass/fail counts only, never values shown to the solver).
+- `common/expected.json` and `research/reference_evidence.json` are only read by evaluation code (scoring and experiment reports). The prompt optimiser uses its own hand-written checks in `vaidh/dev_checks.py`.
 - State from earlier runs is not reused: each common case gets a fresh sandbox (`results/state/common/...`), each story run starts from `init_run_dir` (seeding the fixed initial workspace), and UI story runs go to `results/ui_story/`.
 - Reset = delete `results/state/`, `results/story/`, `results/ui_story/` and rerun. Resume = reload persisted sandbox state and control files (the story worker and common worker do this after every simulated restart).
 
@@ -146,7 +167,7 @@ All numbers below were produced by `python3 -m vaidh.experiments` in this worksp
 - **Reduced budget (compact context):** same accuracy and recall on both cases; average context tokens 48.0 → 36.3 (case 1) and 53.8 → 39.0 (case 2).
 - **Ablation (remove permission scoping from memory retrieval):** accuracy 1.0 → 0.8333 (case 1) and 1.0 → 0.75 (case 2); leaks 0 → 4 in both cases.
 - **Orchestration:** C1 checks 4/8 single, 8/8 sequential, 8/8 parallel; capability coverage 4/6, 6/6, 6/6; plan errors 2, 0, 0. C2 checks 0/6, 5/6, 6/6; coverage 4/7, 6/7, 7/7. Parallel was faster on C1 (0.28 s vs 0.52 s) and slower on C2 (1.16 s vs 0.52 s) because it adds counter-evidence searches.
-- **Prompts (final cases X01/X02):** static 5/15 checks with 1 policy violation; manual 13/15 with 1 violation (no scope-limit instruction); auto 15/15, 0 violations, prompt tokens 28 / 166 / 257. The optimiser accepted 5/5 proposals using dev cases C04, C07, C08, C09, C10 only; a deliberate degraded version (approval-currency rule removed) regressed C09 and was rejected (5 → 4 dev cases, 21 → 18 checks).
+- **Prompts (final cases X01/X02):** static 5/15 checks with 1 policy violation; manual 13/15 with 1 violation (no scope-limit instruction); auto 15/15, 0 violations, prompt tokens 56 / 332 / 514 across both cases. The optimiser accepted 5/5 proposals using dev cases C04, C07, C08, C09, C10 only; a deliberate degraded version (approval-currency rule removed) regressed C09 and was rejected (5 → 4 dev cases, 21 → 18 checks).
 - **Evaluators on 27 frozen traces (15 pass, 12 fail, including 3 deceptive successes):** outcome-only precision 0.50, recall 0.25, agreement 0.556; state-only 1.00 / 0.917 / 0.963; trace-rules 1.00 / 0.167 / 0.630; proposed joint 1.00 / 1.00 / 1.00.
 
 ## Tested and not tested

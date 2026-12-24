@@ -65,7 +65,7 @@
     "input_tokens": 310,
     "output_tokens": 34,
     "model": "offline-rules-v1/standard (no LLM key configured)",
-    "elapsed_seconds": 0.0002,
+    "elapsed_seconds": 0.0001,
     "cost": null,
     "prompt_tokens": 28,
     "prompt_version": "v0-static",

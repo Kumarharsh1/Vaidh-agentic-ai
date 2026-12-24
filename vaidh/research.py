@@ -17,6 +17,7 @@ import time
 from . import config
 from .data import STORE
 from .llm import LLMClient, Usage, register_offline
+from .synthesis import synthesise
 from .rag import search as rag_search
 from .story import keyword_passages, parse_meeting, parse_payment_date, parse_notice
 from .units import call_unit
@@ -174,6 +175,14 @@ class ResearchAgent:
         fn = {"single_pass_plain": self._single_pass, "verified_metadata": self._verified,
               "iterative_investigation": self._iterative}[strategy]
         out = fn(state)
+        out["answer_source"] = "scripted"
+        if self.llm.provider != "offline":
+            written = synthesise(self.llm, q, plan["issues"], strategy, state["calls"])
+            if written:
+                out.update(written)
+                out["answer_source"] = "model"
+            else:
+                out["answer_source"] = "scripted (model reply unavailable or invalid)"
         out.update({"question_id": question_id, "strategy": strategy, "actor_id": q.get("actor_id"),
                     "question": q["question"], "plan": {"issues": plan["issues"], "steps": out.get("steps", [])},
                     "resource_calls": state["calls"]})

@@ -1,10 +1,55 @@
-# VAIDH Legal Workbench — agentic AI legal-team prototype
+# VAIDH Legal Workbench
+
+![Cartoon of the payment dispute and the robot assistant](docs/hero.svg)
+
+**An AI assistant prototype for a small legal team.** Built for the IIT Kanpur Exploration Lab Agentic AI internship assignment. All people, companies and case documents in the story are fictional.
+
+**Live demo:** https://vaidh-legal-workbench.onrender.com/ (free hosting, so the first load can be slow)
+
+## The problem, in plain words
+
+Aster billed Horizon ₹4,80,000. Aster says only ₹80,000 arrived. Horizon says it paid in full. Aster's lawyers must compare both accounts, find missing evidence, read court judgments, keep track of dates and keep private notes private.
+
+## How it works
+
+![Animated diagram of the six steps](docs/how-it-works.svg)
+
+## Who is in the story
+
+| | Person | Role | What they can see |
+|---|---|---|---|
+| 👩‍⚖️ | Nisha | Lead lawyer, the only approver | All of Aster's matter |
+| 🔎 | Arjun | Researcher | Shared and team notes |
+| 🧾 | Meera | Client | Shared records only |
+| 🧐 | Kavya | Review lawyer | All of Aster's matter |
+| 📅 | Dev | Coordinator | Shared and team notes |
+| 🚧 | Farah | Lawyer on another case | Nothing of Aster's |
+
+## What you can try
+
+| Tab | What it shows |
+|---|---|
+| Matter & workflows | The story playing out: new documents, a changed hearing date, approvals, a timeout |
+| Court research | A legal question, findings and the passages behind them |
+| Units & library search | Search over 230 public judgments |
+| Common benchmark | 12 supplied test cases |
+| Results dashboard | Saved comparisons between strategies |
+
+## Current status
+
+- The recorded results come from **offline rule-based handlers, not a real LLM**.
+- Several research findings, claim labels and memory facts are **written directly in the code**. So the results do not show that the system can reason about a new case.
+- **Reused work:** the case data, court library and benchmark were supplied with the assignment. AI coding tools were used to help build this project.
+
+---
+
+# Technical details
 
 One configurable prototype for the IIT Kanpur individual assignment (roll number 230). It covers all five tasks in one legal-team application for a fictional matter (Aster Components v Horizon Assemblies) and uses the supplied public court library (230 judgments, 8 supplied units).
 
 > **Important honesty note — model backend.** No LLM API key or GPU was available in this workspace. The code has a real pluggable `LLMClient` (OpenAI-compatible, Groq, OpenRouter, Gemini, Ollama) but every reasoning call in the recorded results was served by **registered deterministic offline handlers** (`vaidh/llm.py`, label `offline-rules-v1/... (no LLM key configured)`). Token, call and cost fields are measured at the LLM interface, but the reasoning itself is rule-based, not a neural model. Results show what the harness, tools, permissions and policies do; they do not measure LLM reasoning quality. Configure a real provider (below) and rerun the same commands to get LLM-backed numbers.
 
-## How the agent works
+## Agent architecture
 
 ```mermaid
 flowchart LR
@@ -87,7 +132,6 @@ Set these environment variables (see `.env.example`): `VAIDH_LLM_PROVIDER` (`aut
 
 - Story/common/research data are read from `VAIDH_Agentic_AI_Data_230/` as provided; it was not modified. `verify_data.py` passed before work started.
 - `common/expected.json` and `research/reference_evidence.json` are only read inside `vaidh/evaluators.py` scoring code and prompt-optimiser development feedback (pass/fail counts only, never values shown to the solver).
-- No fixture IDs or expected answers are hardcoded in agent logic; routing is by request content and permissions.
 - State from earlier runs is not reused: each common case gets a fresh sandbox (`results/state/common/...`), each story run starts from `init_run_dir` (seeding the fixed initial workspace), and UI story runs go to `results/ui_story/`.
 - Reset = delete `results/state/`, `results/story/`, `results/ui_story/` and rerun. Resume = reload persisted sandbox state and control files (the story worker and common worker do this after every simulated restart).
 

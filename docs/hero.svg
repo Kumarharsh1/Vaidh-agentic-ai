@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-label="Cartoon: Aster says it received only 80,000 rupees, Horizon says it paid 4,80,000 rupees, and a robot assistant examines the documents">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}
+.b1,.b2{animation:pop 6s ease-in-out infinite}.b2{animation-delay:-3s}@keyframes pop{0%,45%{opacity:1}55%,90%{opacity:.35}}
+.scan{animation:scan 4s ease-in-out infinite}@keyframes scan{0%,100%{transform:translateX(-24px)}50%{transform:translateX(24px)}}
+.eyes{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.ant{animation:glow 1.4s ease-in-out infinite}@keyframes glow{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="400" rx="20" fill="#0e2b2c"/><text x="450" y="30" font-size="17" fill="#ecd08a" font-weight="700">A payment dispute, and an AI assistant for the legal team</text><g transform="translate(150,190)">
+<path d="M-55 130 Q-55 45 0 45 Q55 45 55 130Z" fill="#c99b3f"/>
+<circle r="42" fill="#f2c79b"/><path d="M-42 -8 Q-40 -52 0 -48 Q42 -50 42 -8 Q20 -32 -42 -8Z" fill="#2b1d16"/>
+<g class="eyes"><circle cx="-14" cy="-4" r="4.5"/><circle cx="14" cy="-4" r="4.5"/></g>
+<path d="M-13 20 Q0 10 13 20" stroke="#2b1d16" stroke-width="3.5" fill="none" stroke-linecap="round"/></g><g transform="translate(750,190)">
+<path d="M-55 130 Q-55 45 0 45 Q55 45 55 130Z" fill="#b4382c"/>
+<circle r="42" fill="#f2c79b"/><path d="M-44 0 Q-52 -55 0 -50 Q52 -55 44 0 Q38 -34 0 -30 Q-38 -34 -44 0Z" fill="#2b1d16"/>
+<g class="eyes"><circle cx="-14" cy="-4" r="4.5"/><circle cx="14" cy="-4" r="4.5"/></g>
+<path d="M-13 15 L13 15" stroke="#2b1d16" stroke-width="3.5" fill="none" stroke-linecap="round"/></g><g class="b1"><rect x="45" y="44" width="210" height="72" rx="18" fill="#fff"/><path d="M140 114 l10 20 l12 -20Z" fill="#fff"/><text x="150" y="74" font-size="15" fill="#14262b">Aster says: we only got</text><text x="150" y="100" font-size="19" fill="#b4382c" font-weight="700">₹80,000</text></g><g class="b2"><rect x="645" y="44" width="210" height="72" rx="18" fill="#fff"/><path d="M740 114 l10 20 l12 -20Z" fill="#fff"/><text x="750" y="74" font-size="15" fill="#14262b">Horizon says: we paid</text><text x="750" y="100" font-size="19" fill="#b4382c" font-weight="700">₹4,80,000</text></g><text x="150" y="345" font-size="15" fill="#eef3f1">Aster (our client)</text><text x="750" y="345" font-size="15" fill="#eef3f1">Horizon (other side)</text><g class="bob"><line x1="450" y1="100" x2="450" y2="124" stroke="#eef3f1" stroke-width="4"/><circle class="ant" cx="450" cy="94" r="8" fill="#ecd08a"/>
+<rect x="398" y="122" width="104" height="80" rx="22" fill="#eef3f1"/><rect x="412" y="138" width="76" height="44" rx="14" fill="#14262b"/>
+<g class="eyes" fill="#6fe0bd"><circle cx="433" cy="156" r="7"/><circle cx="467" cy="156" r="7"/></g>
+<path d="M437 170 Q450 178 463 170" stroke="#6fe0bd" stroke-width="3" fill="none"/>
+<rect x="410" y="208" width="80" height="70" rx="18" fill="#1f7a66"/>
+<g class="scan"><rect x="382" y="262" width="54" height="66" rx="5" fill="#fff"/><path d="M392 278h34M392 290h34M392 302h24" stroke="#9aaeab" stroke-width="4"/>
+<circle cx="476" cy="286" r="24" fill="#cfe9ff" fill-opacity=".6" stroke="#ecd08a" stroke-width="7"/><line x1="493" y1="304" x2="512" y2="325" stroke="#ecd08a" stroke-width="9" stroke-linecap="round"/></g></g><text x="450" y="372" font-size="15" fill="#b9cdc9">The assistant reads the documents and shows the evidence. It does not decide who is right.</text>
+</svg>

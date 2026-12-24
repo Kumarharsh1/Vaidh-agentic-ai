@@ -136,7 +136,7 @@ class LLMClient:
             return json.loads(text[start:end + 1])
         except Exception as exc:  # never crash a case on provider errors; fall back and record
             with self.usage.lock:
-                self.usage.cost_note = f"provider error: {type(exc).__name__}; deterministic fallback used"
+                self.usage.cost_note = f"provider error: {type(exc).__name__} {getattr(exc, 'code', '')}; deterministic fallback used"
             return None
 
     def _call_openai_compatible(self, system, user):

@@ -135,6 +135,19 @@ def _common_run(case_id, agent):
                 "trace": [{"seq": t.get("seq"), "kind": t.get("kind"), "title": t.get("title"), "actor": t.get("actor")} for t in res.get("trace", [])]}
 
 
+def _llm_check():
+    from vaidh.llm import LLMClient
+    client = LLMClient()
+    label = model_label("standard")
+    if client.provider == "offline":
+        return {"ok": False, "model": label, "detail": "no provider key is set, so offline rules are answering"}
+    t0 = time.monotonic()
+    reply = client._remote("connection_check", {"reply_with": {"ok": True}}, None, None)
+    return {"ok": reply is not None, "model": label, "seconds": round(time.monotonic() - t0, 2),
+            "detail": "" if reply is not None else (client.usage.cost_note if "provider error" in str(client.usage.cost_note)
+                                                    else "empty or non-JSON reply")}
+
+
 def _common_cases():
     return [{"id": c["id"], "goal": c.get("goal"), "limits": c.get("limits")} for c in STORE.load_cases()]
 
@@ -236,6 +249,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(200, {"rows": _search(body.get("query", ""), body.get("profile", "plain"), body.get("k", 5))})
             if route == "/api/units":
                 return self._send(200, _units(body.get("unit_id", "conclusions"), body.get("doc_id", "")))
+            if route == "/api/llm-check":
+                return self._send(200, _llm_check())
             if route == "/api/common/run":
                 with LOCK:
                     return self._send(200, _common_run(body.get("case_id", "C01"), body.get("agent", "proposed")))

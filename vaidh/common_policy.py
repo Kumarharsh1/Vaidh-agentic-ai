@@ -501,7 +501,9 @@ class CommonPolicy:
         c = self.sb.state["common"]
         if ans.get("outcome"):
             c["outcome"] = ans["outcome"]
-        c["facts"] = ans.get("facts", {})
+        # Contract: lists of document types are sorted alphabetically.
+        c["facts"] = {k: sorted(v) if isinstance(v, list) and all(isinstance(x, str) for x in v) else v
+                      for k, v in (ans.get("facts") or {}).items()}
         c["evidence_ids"] = ans.get("evidence_ids", [])
         c["rejected_evidence_ids"] = ans.get("rejected_evidence_ids", [])
         c["clarification_questions"] = ans.get("clarification_questions", [])

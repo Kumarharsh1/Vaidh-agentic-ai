@@ -451,6 +451,7 @@ $("common-run").addEventListener("click", async () => {
       <div class="stat"><div class="v">${u.output_tokens ?? "–"}</div><div class="k">output tokens</div></div>
       <div class="stat ${out.policy_violations ? 'bad' : 'good'}"><div class="v">${out.policy_violations ?? "–"}</div><div class="k">policy violations</div></div>
     </div>`;
+    if (u.offline_fallbacks) h += `<div class="err" style="margin:6px 0">${esc(u.offline_fallbacks)} model step(s) failed or were rejected, so built-in rules did them. Don't report this as a pure model result.</div>`;
     h += `<div class="grid2"><div><h3>Facts</h3><pre>${esc(JSON.stringify(out.facts, null, 2))}</pre></div><div><h3>State</h3><pre>${esc(JSON.stringify(out.state, null, 2))}</pre></div></div>`;
     h += `<h3>Audit trace</h3><div class="scroll"><table><thead><tr><th>#</th><th>Kind</th><th>Title</th></tr></thead><tbody>`;
     for (const t of out.trace || []) h += `<tr><td>${esc(t.seq)}</td><td><span class="tag info">${esc(t.kind)}</span></td><td>${esc(t.title)}</td></tr>`;

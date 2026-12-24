@@ -7,6 +7,8 @@ cannot crash a workflow. Only key names and types are sent, never values.
 
 # Keys whose names are data (document ids, memory keys), so only the type is checked.
 FREE_DICTS = {"superseded", "doc_kinds", "memory_updates", "facts", "sections"}
+# The benchmark contract fixes the answer field names, so these are sent for common_draft.
+NAMED_DICTS = {"common_draft": {"facts"}}
 
 CHOICES = {
     ("research_plan", "topic"): ["certificate", "settlement", "evolving"],
@@ -35,14 +37,14 @@ INSTRUCTIONS = {
 }
 
 
-def describe(ref, key=""):
+def describe(ref, key="", named=()):
     """Turn a reference answer into a type-only description."""
     if isinstance(ref, dict):
-        if key in FREE_DICTS or not ref:
+        if (key in FREE_DICTS and key not in named) or not ref:
             return "object"
-        return {k: describe(v, k) for k, v in ref.items()}
+        return {k: describe(v, k, named) for k, v in ref.items()}
     if isinstance(ref, (list, tuple)):
-        return [describe(ref[0], key)] if ref else []
+        return [describe(ref[0], key, named)] if ref else []
     if isinstance(ref, bool):
         return "true|false"
     if isinstance(ref, (int, float)):
@@ -52,17 +54,17 @@ def describe(ref, key=""):
     return "string|number|null"
 
 
-def matches(ref, got, key=""):
+def matches(ref, got, key="", named=()):
     if ref is None:
         return True
     if isinstance(ref, dict):
         if not isinstance(got, dict):
             return False
-        if key in FREE_DICTS or not ref:
+        if (key in FREE_DICTS and key not in named) or not ref:
             return True
-        return all(k in got and matches(v, got[k], k) for k, v in ref.items())
+        return all(k in got and matches(v, got[k], k, named) for k, v in ref.items())
     if isinstance(ref, (list, tuple)):
-        return isinstance(got, list) and (not ref or all(matches(ref[0], g, key) for g in got))
+        return isinstance(got, list) and (not ref or all(matches(ref[0], g, key, named) for g in got))
     if isinstance(ref, bool):
         return isinstance(got, bool)
     if isinstance(ref, (int, float)):
@@ -73,7 +75,7 @@ def matches(ref, got, key=""):
 
 
 def valid(task, ref, got):
-    if not matches(ref, got):
+    if not matches(ref, got, named=NAMED_DICTS.get(task, ())):
         return False
     for (t, key), allowed in CHOICES.items():
         if t == task and allowed and got.get(key) not in allowed:

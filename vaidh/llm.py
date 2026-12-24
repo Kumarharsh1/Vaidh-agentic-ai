@@ -119,7 +119,7 @@ class LLMClient:
             if self.provider != "offline":
                 if not system:
                     system = ("You are a careful legal-work assistant. " + schema.INSTRUCTIONS.get(task, "")
-                              + "\nReply JSON must have exactly this shape: " + json.dumps(schema.describe(out)))
+                              + "\nReply JSON must have exactly this shape: " + json.dumps(schema.describe(out, named=schema.NAMED_DICTS.get(task, ()))))
                     choices = {k: v for (t, k), v in schema.CHOICES.items() if t == task and v}
                     if choices:
                         system += "\nAllowed values: " + json.dumps(choices)

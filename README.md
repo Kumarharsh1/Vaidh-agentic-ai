@@ -174,7 +174,7 @@ All numbers below were produced by `python3 -m vaidh.experiments` in this worksp
 
 - Tested: `check.py` for proposed (12/12), baseline (3/12) and repeats; all experiment groups ran to completion and wrote the CSV; UI server started on port 3000 and every GET/POST API endpoint returned expected JSON; a UI-triggered adaptive story run completed (14/14 events, 1 effect, 0 duplicates); JS syntax check passed.
 - Not tested: a real LLM provider (no key); the UI in a real browser — the cloud browser was blocked by an administrator policy in this workspace, so the layout and click flows were not visually inspected. API responses and JS syntax were checked.
-- Not done here (assignment requires them from you): handwritten report with diagrams (scanned single PDF), 3–5 minute demo video with your face/voice, and submission through the Agentic AI form. `notes/report_notes.md` drafts all answers with measured numbers and diagram outlines.
+- Not done here (assignment requires them from you): handwritten report with diagrams (scanned single PDF), 3–5 minute demo video with your face/voice, and submission through the Agentic AI form.
 
 ## Deploy (Render)
 

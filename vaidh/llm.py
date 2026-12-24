@@ -30,6 +30,18 @@ def est_tokens(text):
     return max(1, int(len(str(text)) / 4))
 
 
+def _fetch_json(req, waits=(2, 6)):
+    """Send one model request. A busy server (500, 502, 503, 504) is retried; other errors are not."""
+    for wait in (*waits, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as exc:
+            if wait is None or exc.code not in (500, 502, 503, 504):
+                raise
+            time.sleep(wait)
+
+
 class Usage:
     def __init__(self, config_name="standard"):
         self.lock = threading.Lock()
@@ -185,8 +197,7 @@ class LLMClient:
         }).encode()
         req = urllib.request.Request(url, data=body, headers={
             "Content-Type": "application/json", "Authorization": "Bearer " + key})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            data = json.loads(resp.read().decode())
+        data = _fetch_json(req)
         return data["choices"][0]["message"]["content"]
 
     def _call_gemini(self, system, user):
@@ -199,8 +210,7 @@ class LLMClient:
                                  "responseMimeType": "application/json"},
         }).encode()
         req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            data = json.loads(resp.read().decode())
+        data = _fetch_json(req)
         return data["candidates"][0]["content"]["parts"][0]["text"]
 
 
